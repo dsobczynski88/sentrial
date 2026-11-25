@@ -1,0 +1,201 @@
+table,table_group,grain,column,type,description
+dim_study,Dimension,One row per study,study_id,string,Study identifier (fictitious).
+dim_study,Dimension,One row per study,study_title,string,Fictitious study title.
+dim_study,Dimension,One row per study,phase,string,Clinical phase.
+dim_study,Dimension,One row per study,therapeutic_area,string,Therapeutic area.
+dim_study,Dimension,One row per study,indication,string,Indication.
+dim_study,Dimension,One row per study,first_patient_in,date,Date of the first screening.
+dim_study,Dimension,One row per study,data_cut,date,Data cut-off date; nothing after it is included.
+dim_study,Dimension,One row per study,protocol_amendment_2,date,Effective date of protocol amendment 2 (new Kt/V sampling procedure).
+dim_study,Dimension,One row per study,planned_randomized,int64,Planned number of randomized subjects.
+dim_study,Dimension,One row per study,synthetic,string,"Always 'SYNTHETIC': the data are generated, not real."
+dim_country,Dimension,One row per country,country_code,string,ISO 3166 alpha-3 code.
+dim_country,Dimension,One row per country,country,string,Country name.
+dim_country,Dimension,One row per country,region,string,Region.
+dim_site,Dimension,One row per site,site_id,string,Site number (fictitious).
+dim_site,Dimension,One row per site,site_label,string,Display label 'Site <number>'.
+dim_site,Dimension,One row per site,country_code,string,Country of the site (dim_country).
+dim_site,Dimension,One row per site,investigator_id,string,Placeholder principal investigator ID (no names).
+dim_site,Dimension,One row per site,site_type,string,Dialysis centre or hospital nephrology unit.
+dim_site,Dimension,One row per site,activation_date,date,Site initiation (first screening possible).
+dim_site,Dimension,One row per site,planned_randomized,int64,Planned randomized subjects at the site.
+dim_month,Dimension,One row per calendar month of the study,month,date,First day of the month (relationship key).
+dim_month,Dimension,One row per calendar month of the study,month_label,string,"Label, e.g. 'Nov 2024'."
+dim_month,Dimension,One row per calendar month of the study,month_index,int64,1 = first study month.
+dim_month,Dimension,One row per calendar month of the study,month_end,date,Last day of the month.
+dim_month,Dimension,One row per calendar month of the study,is_latest,string,'Y' for the data-cut month.
+dim_metric,Dimension,One row per QTL or KRI,metric_id,string,QTL-xxx (study level) or KRI-xx (site level).
+dim_metric,Dimension,One row per QTL or KRI,level,string,'Study QTL' or 'Site KRI'.
+dim_metric,Dimension,One row per QTL or KRI,metric_name,string,Display name.
+dim_metric,Dimension,One row per QTL or KRI,short_name,string,Short column header for heatmaps.
+dim_metric,Dimension,One row per QTL or KRI,rbqm_category,string,"RBQM risk area (Subject safety, Data integrity, Trial conduct, Enrollment)."
+dim_metric,Dimension,One row per QTL or KRI,numerator,string,What is counted.
+dim_metric,Dimension,One row per QTL or KRI,denominator,string,What it is divided by.
+dim_metric,Dimension,One row per QTL or KRI,unit,string,"'%', 'per 100 visits' or 'ratio'."
+dim_metric,Dimension,One row per QTL or KRI,direction,string,"'up' = high values are a risk, 'down' = low values are a risk."
+dim_metric,Dimension,One row per QTL or KRI,window,string,"Monthly + cumulative (QTLs); cumulative, trailing 3 / 6 months or snapshot (KRIs)."
+dim_metric,Dimension,One row per QTL or KRI,method,string,Statistical model used for the limits.
+dim_metric,Dimension,One row per QTL or KRI,min_denominator,int64,Below this the status is 'Insufficient'.
+dim_metric,Dimension,One row per QTL or KRI,warning_rule,string,When the metric is Warning / Amber.
+dim_metric,Dimension,One row per QTL or KRI,action_rule,string,When the metric is Action / Red.
+dim_metric,Dimension,One row per QTL or KRI,method_rationale,string,"Why this method suits the metric, in plain language."
+subjects,Record,One row per screened subject,subject_id,string,Subject number '<site>-<seq>'.
+subjects,Record,One row per screened subject,site_id,string,Site (dim_site).
+subjects,Record,One row per screened subject,consent_date,date,Informed consent signed.
+subjects,Record,One row per screened subject,icf_version,string,ICF version signed.
+subjects,Record,One row per screened subject,screening_date,date,Screening visit.
+subjects,Record,One row per screened subject,screening_month,date,First day of the screening month (dim_month).
+subjects,Record,One row per screened subject,screening_outcome_date,date,Date the eligibility decision was made.
+subjects,Record,One row per screened subject,screening_outcome,string,'Randomized' or 'Screen failure'.
+subjects,Record,One row per screened subject,screen_fail_reason,string,Main screen-failure reason (blank if randomized).
+subjects,Record,One row per screened subject,screen_fail_criterion,string,Criterion number behind the screen failure.
+subjects,Record,One row per screened subject,randomized,string,'Y' / 'N'.
+subjects,Record,One row per screened subject,randomization_date,date,Randomization (Day 1).
+subjects,Record,One row per screened subject,arm,string,Blinded arm label.
+subjects,Record,One row per screened subject,dialysis_modality,string,Peritoneal dialysis modality at baseline.
+subjects,Record,One row per screened subject,subject_status,string,"Screen failure, Ongoing, Completed or Discontinued (at the data cut)."
+subjects,Record,One row per screened subject,discontinuation_date,date,Early discontinuation date.
+subjects,Record,One row per screened subject,discontinuation_reason,string,Early discontinuation reason.
+subjects,Record,One row per screened subject,completion_date,date,Week 52 completion date.
+subjects,Record,One row per screened subject,funnel_stage,string,"Furthest stage reached: Screened, Randomized, Week 24 reached, Completed."
+visits,Record,One row per scheduled visit due by the data cut,visit_id,string,Visit identifier.
+visits,Record,One row per scheduled visit due by the data cut,subject_id,string,Subject.
+visits,Record,One row per scheduled visit due by the data cut,site_id,string,Site (dim_site).
+visits,Record,One row per scheduled visit due by the data cut,visit_name,string,"Visit name, e.g. 'Week 24'."
+visits,Record,One row per scheduled visit due by the data cut,visit_week,int64,Planned study week.
+visits,Record,One row per scheduled visit due by the data cut,target_date,date,Planned date.
+visits,Record,One row per scheduled visit due by the data cut,visit_month,date,First day of the target month (dim_month).
+visits,Record,One row per scheduled visit due by the data cut,window_days,int64,Allowed window (+/- days).
+visits,Record,One row per scheduled visit due by the data cut,actual_date,date,Date the visit took place (blank if missed).
+visits,Record,One row per scheduled visit due by the data cut,days_from_target,int64,Actual minus target date.
+visits,Record,One row per scheduled visit due by the data cut,visit_status,string,"'In window', 'Out of window' or 'Missed'."
+visits,Record,One row per scheduled visit due by the data cut,ecrf_entry_date,date,Date the eCRF was entered (blank if not entered by the cut).
+visits,Record,One row per scheduled visit due by the data cut,entry_lag_days,int64,eCRF entry minus visit date.
+visits,Record,One row per scheduled visit due by the data cut,entered_late,string,'Y' when entered more than 5 days after the visit.
+visits,Record,One row per scheduled visit due by the data cut,crf_pages,int64,eCRF pages for the visit.
+visits,Record,One row per scheduled visit due by the data cut,primary_endpoint_visit,string,'Y' for Week 24 (primary endpoint: weekly Kt/V).
+visits,Record,One row per scheduled visit due by the data cut,primary_endpoint_collected,string,'Y' / 'N' for the primary endpoint visit.
+protocol_deviations,Record,One row per protocol deviation,pd_id,string,Deviation identifier.
+protocol_deviations,Record,One row per protocol deviation,subject_id,string,Subject.
+protocol_deviations,Record,One row per protocol deviation,site_id,string,Site (dim_site).
+protocol_deviations,Record,One row per protocol deviation,visit_id,string,Visit the deviation relates to (blank for consent deviations).
+protocol_deviations,Record,One row per protocol deviation,pd_date,date,Date of the deviation.
+protocol_deviations,Record,One row per protocol deviation,pd_month,date,First day of the deviation month (dim_month).
+protocol_deviations,Record,One row per protocol deviation,category,string,Deviation category.
+protocol_deviations,Record,One row per protocol deviation,description,string,"Standard description (template text, synthetic)."
+protocol_deviations,Record,One row per protocol deviation,important,string,'Y' for important deviations (ICH E3).
+protocol_deviations,Record,One row per protocol deviation,informed_consent,string,'Y' for informed-consent deviations.
+protocol_deviations,Record,One row per protocol deviation,amendment_period,string,'Pre amendment 2' or 'Post amendment 2'.
+adverse_events,Record,One row per adverse event,ae_id,string,AE identifier.
+adverse_events,Record,One row per adverse event,subject_id,string,Subject.
+adverse_events,Record,One row per adverse event,site_id,string,Site (dim_site).
+adverse_events,Record,One row per adverse event,onset_date,date,Onset.
+adverse_events,Record,One row per adverse event,awareness_date,date,Site became aware.
+adverse_events,Record,One row per adverse event,awareness_month,date,First day of the awareness month (dim_month).
+adverse_events,Record,One row per adverse event,report_date,date,Reported in the safety database (blank if not yet reported).
+adverse_events,Record,One row per adverse event,report_delay_hours,double,Hours from awareness to report.
+adverse_events,Record,One row per adverse event,serious,string,'Y' for SAEs.
+adverse_events,Record,One row per adverse event,reported_late,string,'Y' for SAEs reported more than 24 h after awareness.
+adverse_events,Record,One row per adverse event,soc,string,"System organ class (MedDRA-like, synthetic list)."
+adverse_events,Record,One row per adverse event,preferred_term,string,"Preferred term (MedDRA-like, synthetic list)."
+adverse_events,Record,One row per adverse event,severity,string,"Mild, Moderate or Severe."
+adverse_events,Record,One row per adverse event,related,string,Investigator causality.
+queries,Record,One row per data query,query_id,string,Query identifier.
+queries,Record,One row per data query,subject_id,string,Subject.
+queries,Record,One row per data query,site_id,string,Site (dim_site).
+queries,Record,One row per data query,visit_id,string,Visit.
+queries,Record,One row per data query,query_type,string,'Automatic' (edit check) or 'Manual' (data review).
+queries,Record,One row per data query,opened_date,date,Opened.
+queries,Record,One row per data query,opened_month,date,First day of the opening month (dim_month).
+queries,Record,One row per data query,closed_date,date,Closed (blank if open at the data cut).
+queries,Record,One row per data query,query_status,string,'Closed' or 'Open'.
+queries,Record,One row per data query,age_days,int64,"Days open (to closure, or to the data cut if open)."
+queries,Record,One row per data query,aged_over_30,string,'Y' when open more than 30 days at the data cut.
+enrollment_tracking,Record,One row per site and month,site_id,string,Site (dim_site).
+enrollment_tracking,Record,One row per site and month,month,date,Month (dim_month).
+enrollment_tracking,Record,One row per site and month,screened,int64,Subjects screened in the month.
+enrollment_tracking,Record,One row per site and month,randomized,int64,Subjects randomized in the month.
+enrollment_tracking,Record,One row per site and month,planned_randomized_cum,double,Planned cumulative randomized by month end.
+enrollment_tracking,Record,One row per site and month,actual_randomized_cum,int64,Actual cumulative randomized by month end.
+enrollment_tracking,Record,One row per site and month,actual_vs_plan,double,Actual / planned cumulative (blank before the site has a plan).
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",historical_study_id,string,Completed prior study (fictitious).
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",metric_id,string,QTL (dim_metric).
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",study_month_index,int64,Month of that study (1 = first).
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",x,int64,Numerator.
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",n,int64,Denominator.
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",rate_pct,double,x / n in %.
+historical_qtl_monthly,Phase I baseline,"One row per prior study, QTL and month",used_in_baseline,string,'Y' when n reaches the minimum denominator.
+qtl_baseline,Result,One row per study QTL,study_id,string,Study.
+qtl_baseline,Result,One row per study QTL,metric_id,string,QTL (dim_metric).
+qtl_baseline,Result,One row per study QTL,points,int64,Historical study-months used.
+qtl_baseline,Result,One row per study QTL,baseline_pct,double,Pooled rate m (in %).
+qtl_baseline,Result,One row per study QTL,phi,double,Over-dispersion: Pearson chi-square / df.
+qtl_baseline,Result,One row per study QTL,phi_ci_low,double,95% CI of phi (low).
+qtl_baseline,Result,One row per study QTL,phi_ci_high,double,95% CI of phi (high).
+qtl_baseline,Result,One row per study QTL,p_overdispersion,double,Chi-square test of binomial dispersion.
+qtl_baseline,Result,One row per study QTL,rho,double,Intra-class correlation (beta-binomial).
+qtl_baseline,Result,One row per study QTL,se_baseline_pct,double,Standard error of m (in % points).
+qtl_baseline,Result,One row per study QTL,drift_p,double,Weighted drift test across the historical points.
+qtl_baseline,Result,One row per study QTL,baseline_months_note,string,How the baseline was formed.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",study_id,string,Study.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",metric_id,string,QTL (dim_metric).
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",month,date,Month (dim_month).
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",series,string,'Monthly' (the month alone) or 'Cumulative' (study start to month end).
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",x,int64,Numerator.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",n,int64,Denominator.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",rate_pct,double,x / n in %.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",baseline_pct,double,Historical baseline m in %.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",ratio_to_baseline,double,rate / baseline (1 = at baseline).
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",warning_limit_pct,double,"Warning limit at this n, in % (exact beta-binomial tail 0.05)."
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",action_limit_pct,double,"Action limit at this n, in % (tail 0.005)."
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",tail_p,double,One-sided tail probability of x at this n.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",status,string,"OK, Warning, Action or Insufficient."
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",status_rule,string,"Why (warning tail, action tail, two consecutive warnings)."
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",status_score,int64,"0 OK, 1 Warning, 2 Action, -1 Insufficient."
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",ewma_pct,double,EWMA of the monthly rate (advisory; Monthly series only).
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",ewma_limit2_pct,double,EWMA 2-SD limit on the risk side.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",ewma_limit3_pct,double,EWMA 3-SD limit on the risk side.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",ewma_signal,string,'Y' when the EWMA is beyond its 2-SD limit.
+qtl_monthly,Result,"One row per QTL, series (Monthly / Cumulative) and month",is_latest,string,'Y' for the data-cut month.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",site_id,string,Site (dim_site).
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",metric_id,string,KRI (dim_metric).
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",month,date,Snapshot month (dim_month).
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",numerator,double,Site numerator in the KRI window.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",denominator,double,Site denominator in the KRI window.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",site_value,double,Site value in the KRI unit.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",reference_value,double,Other sites' pooled value in the KRI unit (leave-one-out).
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",expected,double,Expected numerator at the reference value.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",observed_to_expected,double,numerator / expected.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",z_score,double,Standardised difference (over-dispersion adjusted).
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",tail_p,double,One-sided tail in the risk direction.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",q_value,double,Benjamini-Hochberg q-value across sites for this KRI and month.
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",rag,string,"Green, Amber, Red or Insufficient."
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",rag_score,int64,"0 Green, 1 Amber, 2 Red, -1 Insufficient."
+kri_site_monthly,Result,"One row per site, KRI and month (snapshot at month end)",is_latest,string,'Y' for the data-cut month.
+site_risk_summary,Result,One row per site at the data cut,site_id,string,Site (dim_site).
+site_risk_summary,Result,One row per site at the data cut,red_kris,int64,KRIs in Red.
+site_risk_summary,Result,One row per site at the data cut,amber_kris,int64,KRIs in Amber.
+site_risk_summary,Result,One row per site at the data cut,risk_score,int64,3 x red + 1 x amber.
+site_risk_summary,Result,One row per site at the data cut,risk_rank,int64,1 = highest risk.
+site_risk_summary,Result,One row per site at the data cut,overall_rag,string,"Red if any red KRI, Amber if any amber, else Green."
+site_risk_summary,Result,One row per site at the data cut,top_kri,string,KRI with the smallest tail probability.
+signals_answer_key,Answer key,One row per injected signal,signal_id,string,Signal identifier.
+signals_answer_key,Answer key,One row per injected signal,signal_name,string,What was injected.
+signals_answer_key,Answer key,One row per injected signal,scope,string,'Study' or 'Site'.
+signals_answer_key,Answer key,One row per injected signal,site_id,string,Affected site (blank for study-wide).
+signals_answer_key,Answer key,One row per injected signal,start_month,date,First affected month.
+signals_answer_key,Answer key,One row per injected signal,mechanism,string,Generating parameter that was changed.
+signals_answer_key,Answer key,One row per injected signal,effect_size,string,Size of the change.
+signals_answer_key,Answer key,One row per injected signal,expected_metrics,string,Metrics expected to detect it (comma separated).
+signals_answer_key,Answer key,One row per injected signal,story,string,Operational story for the demo.
+signal_detection,Answer key,One row per injected signal and detecting metric,signal_id,string,Signal (signals_answer_key).
+signal_detection,Answer key,One row per injected signal and detecting metric,signal_name,string,What was injected.
+signal_detection,Answer key,One row per injected signal and detecting metric,metric_id,string,Metric expected to detect it (dim_metric).
+signal_detection,Answer key,One row per injected signal and detecting metric,site_id,string,Site evaluated (blank for study QTLs).
+signal_detection,Answer key,One row per injected signal and detecting metric,start_month,date,First affected month.
+signal_detection,Answer key,One row per injected signal and detecting metric,first_flag_month,date,First month at Warning/Amber or worse on or after the start.
+signal_detection,Answer key,One row per injected signal and detecting metric,first_action_month,date,First month at Action/Red on or after the start.
+signal_detection,Answer key,One row per injected signal and detecting metric,months_to_flag,int64,Months from start to the first flag (0 = same month).
+signal_detection,Answer key,One row per injected signal and detecting metric,months_to_action,int64,Months from start to the first Action/Red.
+signal_detection,Answer key,One row per injected signal and detecting metric,detected,string,'Y' when flagged by the data cut.
+signal_detection,Answer key,One row per injected signal and detecting metric,latest_status,string,Status at the data cut.

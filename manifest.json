@@ -1,0 +1,86 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC DATA generated for an RBQM demonstration. No real study, site, subject or person.",
+  "study_id": "RENAL-PD-301",
+  "data_cut": "2026-10-31",
+  "seed": 301,
+  "generated_at": "2026-11-25T17:23:46+00:00",
+  "generator": "generate.py",
+  "statistics": "rbqm_stats.py",
+  "row_counts": {
+    "dim_study": 1,
+    "dim_country": 4,
+    "dim_site": 40,
+    "dim_month": 24,
+    "dim_metric": 18,
+    "subjects": 1212,
+    "visits": 6110,
+    "protocol_deviations": 818,
+    "adverse_events": 1534,
+    "queries": 6805,
+    "enrollment_tracking": 960,
+    "historical_qtl_monthly": 450,
+    "qtl_baseline": 5,
+    "qtl_monthly": 240,
+    "kri_site_monthly": 12480,
+    "site_risk_summary": 40,
+    "signals_answer_key": 4,
+    "signal_detection": 5
+  },
+  "csv_sha256": {
+    "dim_study": "cc86ac5d44092a78bec8e21173a5c46f32973da4fafdf8f1d95483a11bebdd7b",
+    "dim_country": "11eec192cb16d11f29d234c82677cc12e26e82014206aefb08ebaeb7d2c55e62",
+    "dim_site": "cf82a0519932f670c29d65d992df709e60f76f0e88e758efd94065b2372f8ee7",
+    "dim_month": "24c20e51fb841276a49c91a647aeeaf8d69797c70404edf9c599abc0561c77ee",
+    "dim_metric": "224803f660bb932d596bdf9f199f4e9bf1f2602a2c8bf97d3e53408c1716dd02",
+    "subjects": "acbe0304f371150fd1fd88b92f6644dc217a118a8d70bea0a9a1c71337297a40",
+    "visits": "11eade53459e6773eac8680470256e913cbd06ad80fabda3ff780bbecadc2ffe",
+    "protocol_deviations": "d554e033cfe07b91bcb78577e2304e34a12dc8f0644d44b35adb563cd6c72e13",
+    "adverse_events": "bfb96ef434604fd1aba36afa4485e4d7d73b21ea56b802c863c9492428400d3b",
+    "queries": "d9edf4ccab16d1f63f414b58f2b0498a29ecc5379e8e9608cfbd695f71170cba",
+    "enrollment_tracking": "97440fdb8a544c09f2fdd4dc3b5bb10536e55e2cc903a2c8d6868cc655e8dcaf",
+    "historical_qtl_monthly": "94ad87c10bc004490bcd3da78e91cc1f1303ad08e90d27590272b9f8497b217e",
+    "qtl_baseline": "f99f69ae950d1041f258daa6e8203e0b7adbf974f6431778b7bae5d47072bd7b",
+    "qtl_monthly": "33a51e52d2ef74a129f75fd5063d729528b07d33f6604d0acabc129d37252977",
+    "kri_site_monthly": "1caa2250de8e82716c5acd53f0a775a8cf53f14bde962f1fc5e28d66ae5303f5",
+    "site_risk_summary": "223c343213241db96bc4b6fef6da87cd7e822c81bef8c962ea9075f3dec54667",
+    "signals_answer_key": "5a8bb85d2793522c03031e9afa76bd2499861084b3b24abda9ff28aff544d102",
+    "signal_detection": "98e35edb05811813228ce3fa9fd8a9710ace5bebd414b5b45aae443876e3d2a6"
+  },
+  "summary": {
+    "subjects_screened": 1212,
+    "subjects_randomized": 833,
+    "qtl_status_at_cut": {
+      "QTL-SFR (Monthly)": "Insufficient",
+      "QTL-SFR (Cumulative)": "OK",
+      "QTL-IPD (Monthly)": "Action",
+      "QTL-IPD (Cumulative)": "Action",
+      "QTL-DISC (Monthly)": "OK",
+      "QTL-DISC (Cumulative)": "OK",
+      "QTL-PEM (Monthly)": "OK",
+      "QTL-PEM (Cumulative)": "OK",
+      "QTL-SAE (Monthly)": "Insufficient",
+      "QTL-SAE (Cumulative)": "OK"
+    },
+    "signals_detected": {
+      "S1 KRI-01": "2026-02-01",
+      "S2 QTL-IPD": "2025-11-01",
+      "S3 KRI-06": "2025-05-01",
+      "S4 KRI-09": "2026-03-01",
+      "S4 KRI-08": "2026-05-01"
+    },
+    "site_kri_flag_rate_outside_signals": {
+      "evaluations": 6306,
+      "amber_or_red_pct": 6.04,
+      "red_pct": 1.97,
+      "note": "Non-signal site-KRI-months flagged. Includes the study-wide amendment effect on KRI-03 and real site-to-site differences from the site random effects."
+    }
+  },
+  "pbip": {
+    "tables": 19,
+    "relationships": 22,
+    "measures": 14,
+    "pages": 7,
+    "visuals": 49
+  }
+}

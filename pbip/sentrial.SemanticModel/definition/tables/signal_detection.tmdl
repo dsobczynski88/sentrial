@@ -1,0 +1,125 @@
+table signal_detection
+	lineageTag: ec9de064-9353-523f-a80f-4a0c494936b2
+
+	/// Signal (signals_answer_key).
+	column signal_id
+		dataType: string
+		lineageTag: 97c25b14-9d7c-532d-9ca0-5d29cfd4c6ef
+		summarizeBy: none
+		sourceColumn: signal_id
+
+		annotation SummarizationSetBy = User
+
+	/// What was injected.
+	column signal_name
+		dataType: string
+		lineageTag: e8c69132-b4ac-51dc-a565-6983a382f46d
+		summarizeBy: none
+		sourceColumn: signal_name
+
+		annotation SummarizationSetBy = User
+
+	/// Metric expected to detect it (dim_metric).
+	column metric_id
+		dataType: string
+		lineageTag: c3f11bda-3ffb-588b-aee3-8e44e8581a2e
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Site evaluated (blank for study QTLs).
+	column site_id
+		dataType: string
+		lineageTag: aa829a2c-7138-5152-924b-1f3791269b0e
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// First affected month.
+	column start_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: cde3f13b-6af3-51c3-b3e2-0aae9e513a3f
+		summarizeBy: none
+		sourceColumn: start_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First month at Warning/Amber or worse on or after the start.
+	column first_flag_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 8aff4b73-4c8f-56b1-8681-e8c81efac6e3
+		summarizeBy: none
+		sourceColumn: first_flag_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First month at Action/Red on or after the start.
+	column first_action_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b2c9103d-44d9-528c-9c0c-ddec6cca10a0
+		summarizeBy: none
+		sourceColumn: first_action_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Months from start to the first flag (0 = same month).
+	column months_to_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: d8068c17-fccd-56f7-936d-1910608c3c70
+		summarizeBy: none
+		sourceColumn: months_to_flag
+
+		annotation SummarizationSetBy = User
+
+	/// Months from start to the first Action/Red.
+	column months_to_action
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a9d13d7-cfc8-5b0f-a143-faa67671d410
+		summarizeBy: none
+		sourceColumn: months_to_action
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' when flagged by the data cut.
+	column detected
+		dataType: string
+		lineageTag: abad451f-1579-5007-8582-c83ce0d65f7a
+		summarizeBy: none
+		sourceColumn: detected
+
+		annotation SummarizationSetBy = User
+
+	/// Status at the data cut.
+	column latest_status
+		dataType: string
+		lineageTag: ca9bf34b-6858-51f4-aa2c-34611ccf0fbe
+		summarizeBy: none
+		sourceColumn: latest_status
+
+		annotation SummarizationSetBy = User
+
+	partition signal_detection = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\signal_detection.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"start_month", "first_flag_month", "first_action_month", "months_to_flag", "months_to_action"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"signal_id", type text}, {"signal_name", type text}, {"metric_id", type text}, {"site_id", type text}, {"start_month", type date}, {"first_flag_month", type date}, {"first_action_month", type date}, {"months_to_flag", Int64.Type}, {"months_to_action", Int64.Type}, {"detected", type text}, {"latest_status", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

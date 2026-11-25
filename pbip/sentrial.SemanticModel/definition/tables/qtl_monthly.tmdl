@@ -1,0 +1,201 @@
+table qtl_monthly
+	lineageTag: 121233d1-95e2-5428-97e8-6973aa7ff3cf
+
+	/// Study.
+	column study_id
+		dataType: string
+		lineageTag: 7719ab49-db7b-58a0-8228-1ffe0d72f4fc
+		summarizeBy: none
+		sourceColumn: study_id
+
+		annotation SummarizationSetBy = User
+
+	/// QTL (dim_metric).
+	column metric_id
+		dataType: string
+		lineageTag: 84334983-3b44-56f5-bef4-ebfc978a6c6a
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Month (dim_month).
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 2d78e96b-e4df-55ea-949a-58b8d5efa766
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// 'Monthly' (the month alone) or 'Cumulative' (study start to month end).
+	column series
+		dataType: string
+		lineageTag: cefa9a87-7d72-51c9-8943-4ebc886d5cb6
+		summarizeBy: none
+		sourceColumn: series
+
+		annotation SummarizationSetBy = User
+
+	/// Numerator.
+	column x
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e8fa2ea-3708-5b34-92dc-5886a3d598da
+		summarizeBy: none
+		sourceColumn: x
+
+		annotation SummarizationSetBy = User
+
+	/// Denominator.
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: b9a0cd11-7433-5f39-919c-2abea8a074cc
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	/// x / n in %.
+	column rate_pct
+		dataType: double
+		lineageTag: 3ba2abe5-15ac-5ca1-abe1-931c76e02670
+		summarizeBy: none
+		sourceColumn: rate_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Historical baseline m in %.
+	column baseline_pct
+		dataType: double
+		lineageTag: 57dab385-a6e5-5d9c-9ac1-ae362f9358aa
+		summarizeBy: none
+		sourceColumn: baseline_pct
+
+		annotation SummarizationSetBy = User
+
+	/// rate / baseline (1 = at baseline).
+	column ratio_to_baseline
+		dataType: double
+		lineageTag: 5daa7ed1-9785-56e7-b032-fbf8fbcd16a2
+		summarizeBy: none
+		sourceColumn: ratio_to_baseline
+
+		annotation SummarizationSetBy = User
+
+	/// Warning limit at this n, in % (exact beta-binomial tail 0.05).
+	column warning_limit_pct
+		dataType: double
+		lineageTag: 1f9a9c1d-259b-5bcb-8569-89e88b43db7c
+		summarizeBy: none
+		sourceColumn: warning_limit_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Action limit at this n, in % (tail 0.005).
+	column action_limit_pct
+		dataType: double
+		lineageTag: 82c0d58e-19a7-5c15-bb98-40f234c025d0
+		summarizeBy: none
+		sourceColumn: action_limit_pct
+
+		annotation SummarizationSetBy = User
+
+	/// One-sided tail probability of x at this n.
+	column tail_p
+		dataType: double
+		lineageTag: 02335abf-92d5-5fe0-a022-769533264582
+		summarizeBy: none
+		sourceColumn: tail_p
+
+		annotation SummarizationSetBy = User
+
+	/// OK, Warning, Action or Insufficient.
+	column status
+		dataType: string
+		lineageTag: 1bc9e727-e665-5818-944f-e4e4ca8ab9a2
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	/// Why (warning tail, action tail, two consecutive warnings).
+	column status_rule
+		dataType: string
+		lineageTag: cf90e04a-0925-510b-94fe-c84bb5175c6f
+		summarizeBy: none
+		sourceColumn: status_rule
+
+		annotation SummarizationSetBy = User
+
+	/// 0 OK, 1 Warning, 2 Action, -1 Insufficient.
+	column status_score
+		dataType: int64
+		formatString: 0
+		lineageTag: c88a830d-8da7-5b5c-bc52-e0e9c3d60ea5
+		summarizeBy: none
+		sourceColumn: status_score
+
+		annotation SummarizationSetBy = User
+
+	/// EWMA of the monthly rate (advisory; Monthly series only).
+	column ewma_pct
+		dataType: double
+		lineageTag: d95ec791-dd82-5919-ad83-ed9d0c5a0427
+		summarizeBy: none
+		sourceColumn: ewma_pct
+
+		annotation SummarizationSetBy = User
+
+	/// EWMA 2-SD limit on the risk side.
+	column ewma_limit2_pct
+		dataType: double
+		lineageTag: e9482855-7d46-52ef-b896-d28248881d28
+		summarizeBy: none
+		sourceColumn: ewma_limit2_pct
+
+		annotation SummarizationSetBy = User
+
+	/// EWMA 3-SD limit on the risk side.
+	column ewma_limit3_pct
+		dataType: double
+		lineageTag: 137cd6c8-309b-56d0-ad90-99387981560f
+		summarizeBy: none
+		sourceColumn: ewma_limit3_pct
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' when the EWMA is beyond its 2-SD limit.
+	column ewma_signal
+		dataType: string
+		lineageTag: ec558f4c-2fba-5d8e-8fa4-5a461fcbdcdb
+		summarizeBy: none
+		sourceColumn: ewma_signal
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' for the data-cut month.
+	column is_latest
+		dataType: string
+		lineageTag: 9d1bf0cc-422d-5501-9842-2571e8606c89
+		summarizeBy: none
+		sourceColumn: is_latest
+
+		annotation SummarizationSetBy = User
+
+	partition qtl_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\qtl_monthly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"month", "x", "n", "rate_pct", "baseline_pct", "ratio_to_baseline", "warning_limit_pct", "action_limit_pct", "tail_p", "status_score", "ewma_pct", "ewma_limit2_pct", "ewma_limit3_pct"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"study_id", type text}, {"metric_id", type text}, {"month", type date}, {"series", type text}, {"x", Int64.Type}, {"n", Int64.Type}, {"rate_pct", type number}, {"baseline_pct", type number}, {"ratio_to_baseline", type number}, {"warning_limit_pct", type number}, {"action_limit_pct", type number}, {"tail_p", type number}, {"status", type text}, {"status_rule", type text}, {"status_score", Int64.Type}, {"ewma_pct", type number}, {"ewma_limit2_pct", type number}, {"ewma_limit3_pct", type number}, {"ewma_signal", type text}, {"is_latest", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

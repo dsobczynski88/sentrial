@@ -1,0 +1,33 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder","dim_study","dim_country","dim_site","dim_month","dim_metric","subjects","visits","protocol_deviations","adverse_events","queries","enrollment_tracking","historical_qtl_monthly","qtl_baseline","qtl_monthly","kri_site_monthly","site_risk_summary","signals_answer_key","signal_detection","_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_study
+ref table dim_country
+ref table dim_site
+ref table dim_month
+ref table dim_metric
+ref table subjects
+ref table visits
+ref table protocol_deviations
+ref table adverse_events
+ref table queries
+ref table enrollment_tracking
+ref table historical_qtl_monthly
+ref table qtl_baseline
+ref table qtl_monthly
+ref table kri_site_monthly
+ref table site_risk_summary
+ref table signals_answer_key
+ref table signal_detection
+ref table _Measures

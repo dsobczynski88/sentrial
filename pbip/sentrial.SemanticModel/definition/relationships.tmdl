@@ -1,0 +1,87 @@
+relationship d72d7634-7376-5053-bdbd-67876a14f027
+	fromColumn: dim_site.country_code
+	toColumn: dim_country.country_code
+
+relationship 8a04dca7-1d20-5ef1-9f75-a1d24b031f12
+	fromColumn: subjects.site_id
+	toColumn: dim_site.site_id
+
+relationship c5f27ae3-259c-5f60-9596-3589d539180d
+	fromColumn: subjects.screening_month
+	toColumn: dim_month.month
+
+relationship 0a53a009-c82f-5603-989f-ed3435e8b5e6
+	fromColumn: visits.site_id
+	toColumn: dim_site.site_id
+
+relationship 515c76fb-4969-56fb-aca2-650c7888b2b9
+	fromColumn: visits.visit_month
+	toColumn: dim_month.month
+
+relationship 8b8b9ced-35c0-558a-aa76-66b36660e74f
+	fromColumn: protocol_deviations.site_id
+	toColumn: dim_site.site_id
+
+relationship 081fe88a-8d75-5e6d-91fa-2da69bca6d36
+	fromColumn: protocol_deviations.pd_month
+	toColumn: dim_month.month
+
+relationship b33e339d-4840-5674-9eaf-b3ef7060d69f
+	fromColumn: adverse_events.site_id
+	toColumn: dim_site.site_id
+
+relationship 33c5eb0d-f773-59a8-908a-2993dbe89bb5
+	fromColumn: adverse_events.awareness_month
+	toColumn: dim_month.month
+
+relationship f93f9fe3-8966-5960-8fc5-0fbdeb964222
+	fromColumn: queries.site_id
+	toColumn: dim_site.site_id
+
+relationship 08207d77-faa5-5627-b325-75af3c19557c
+	fromColumn: queries.opened_month
+	toColumn: dim_month.month
+
+relationship 5e7e396e-5a7e-5e85-b2f8-f4b37d14579d
+	fromColumn: enrollment_tracking.site_id
+	toColumn: dim_site.site_id
+
+relationship e9b45da8-b91f-59b1-b4eb-e1e81f8a87a5
+	fromColumn: enrollment_tracking.month
+	toColumn: dim_month.month
+
+relationship a7a64565-2deb-5b72-bf0c-25a7e27b48ad
+	fromColumn: historical_qtl_monthly.metric_id
+	toColumn: dim_metric.metric_id
+
+relationship 80ffe8a5-eaf1-5197-8cf0-84c9e3ebe636
+	fromColumn: qtl_baseline.metric_id
+	toColumn: dim_metric.metric_id
+
+relationship c5e97d56-7588-50b0-a87e-61b32c703f40
+	fromColumn: qtl_monthly.metric_id
+	toColumn: dim_metric.metric_id
+
+relationship 9abb49d2-3dcb-5d69-aea6-55060c9076bd
+	fromColumn: qtl_monthly.month
+	toColumn: dim_month.month
+
+relationship 42866753-3af5-502e-8086-dce25c7d1217
+	fromColumn: kri_site_monthly.site_id
+	toColumn: dim_site.site_id
+
+relationship ab2c66ff-3626-52e7-8a17-b1207c22fbd0
+	fromColumn: kri_site_monthly.metric_id
+	toColumn: dim_metric.metric_id
+
+relationship 7bfc5743-256c-5618-94cd-1b6377d56761
+	fromColumn: kri_site_monthly.month
+	toColumn: dim_month.month
+
+relationship 04df62e0-5982-5d5f-9eef-664f56dc2f34
+	fromColumn: site_risk_summary.site_id
+	toColumn: dim_site.site_id
+
+relationship c4ba9647-f76b-583c-b35d-ae2cc585f2d1
+	fromColumn: signal_detection.metric_id
+	toColumn: dim_metric.metric_id

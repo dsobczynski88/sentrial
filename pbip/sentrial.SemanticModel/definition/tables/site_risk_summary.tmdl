@@ -1,0 +1,82 @@
+table site_risk_summary
+	lineageTag: 8de577a9-3445-5aa0-8bee-177b41490a1a
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: 8c276ac4-ebf4-50ed-a295-afb1aa0eba85
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// KRIs in Red.
+	column red_kris
+		dataType: int64
+		formatString: 0
+		lineageTag: c78d31e2-9944-5460-bcd8-a841932aa05d
+		summarizeBy: none
+		sourceColumn: red_kris
+
+		annotation SummarizationSetBy = User
+
+	/// KRIs in Amber.
+	column amber_kris
+		dataType: int64
+		formatString: 0
+		lineageTag: 21e572ef-d833-5436-abd1-969601c3da70
+		summarizeBy: none
+		sourceColumn: amber_kris
+
+		annotation SummarizationSetBy = User
+
+	/// 3 x red + 1 x amber.
+	column risk_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d1d8e43-20d6-502f-a29b-c9cf043d6f3f
+		summarizeBy: none
+		sourceColumn: risk_score
+
+		annotation SummarizationSetBy = User
+
+	/// 1 = highest risk.
+	column risk_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 983cde80-afcc-5e8c-a6da-ebe74c0c3050
+		summarizeBy: none
+		sourceColumn: risk_rank
+
+		annotation SummarizationSetBy = User
+
+	/// Red if any red KRI, Amber if any amber, else Green.
+	column overall_rag
+		dataType: string
+		lineageTag: bb675d04-714f-5c14-998c-e6a92e95d432
+		summarizeBy: none
+		sourceColumn: overall_rag
+
+		annotation SummarizationSetBy = User
+
+	/// KRI with the smallest tail probability.
+	column top_kri
+		dataType: string
+		lineageTag: 879dc348-6f12-51f0-9336-0c2b6e338387
+		summarizeBy: none
+		sourceColumn: top_kri
+
+		annotation SummarizationSetBy = User
+
+	partition site_risk_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\site_risk_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"red_kris", "amber_kris", "risk_score", "risk_rank"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"site_id", type text}, {"red_kris", Int64.Type}, {"amber_kris", Int64.Type}, {"risk_score", Int64.Type}, {"risk_rank", Int64.Type}, {"overall_rag", type text}, {"top_kri", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,68 @@
+table dim_month
+	lineageTag: d208abe8-708d-56b1-9122-f412fbb78c9c
+
+	/// First day of the month (relationship key).
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c163f509-75ed-5001-9d74-64bb9e79c251
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Label, e.g. 'Nov 2024'.
+	column month_label
+		dataType: string
+		lineageTag: 796e3943-3b10-56d9-8ad3-5e9f9096112f
+		summarizeBy: none
+		sourceColumn: month_label
+		sortByColumn: month
+
+		annotation SummarizationSetBy = User
+
+	/// 1 = first study month.
+	column month_index
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a4b48c7-de3f-5763-af61-c4687453556e
+		summarizeBy: none
+		sourceColumn: month_index
+
+		annotation SummarizationSetBy = User
+
+	/// Last day of the month.
+	column month_end
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ced5b3f5-db4b-54d8-a90c-dc7705701b2c
+		summarizeBy: none
+		sourceColumn: month_end
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// 'Y' for the data-cut month.
+	column is_latest
+		dataType: string
+		lineageTag: e7e5d9f3-8d4d-5254-9ffa-f6c601d1a2c8
+		summarizeBy: none
+		sourceColumn: is_latest
+
+		annotation SummarizationSetBy = User
+
+	partition dim_month = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_month.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"month", "month_index", "month_end"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"month", type date}, {"month_label", type text}, {"month_index", Int64.Type}, {"month_end", type date}, {"is_latest", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

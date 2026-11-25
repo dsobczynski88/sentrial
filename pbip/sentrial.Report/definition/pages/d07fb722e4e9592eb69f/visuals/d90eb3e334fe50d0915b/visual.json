@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "d90eb3e334fe50d0915b",
+  "position": {
+    "x": 16,
+    "y": 8,
+    "z": 1000,
+    "height": 250,
+    "width": 1248,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Methodology: risk-based quality management with QTLs and KRIs",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Study QTLs: a Phase I baseline is fitted on 3 completed prior studies and frozen before the study starts; each month the observed count is judged by its exact beta-binomial tail. Over-dispersion (phi) widens the limits so month-to-month noise is not flagged.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Warning: tail p < 0.05. Action: tail p < 0.005, or two Monthly warnings in a row. EWMA is advisory. Months with fewer observations than the minimum are Insufficient, not OK.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Site KRIs compare each site with the other sites (leave-one-out): beta-binomial for proportions, Poisson or negative binomial for rates when the sites are over-dispersed. Amber p < 0.05, Red p < 0.005; BH q-values per KRI and month show how many flags chance alone explains. Cumulative KRIs are autocorrelated, so the two-in-a-row rule is not applied to them.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Caveats: small denominators; 13 KRIs x 40 sites means about 1 in 20 Amber flags are expected by chance; all data are SYNTHETIC.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

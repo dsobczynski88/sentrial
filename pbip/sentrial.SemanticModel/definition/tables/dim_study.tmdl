@@ -1,0 +1,115 @@
+table dim_study
+	lineageTag: f7b0eba8-061a-58dc-8773-6ba610a71084
+
+	/// Study identifier (fictitious).
+	column study_id
+		dataType: string
+		lineageTag: db902ab9-327b-5e58-8615-75e410b21241
+		summarizeBy: none
+		sourceColumn: study_id
+
+		annotation SummarizationSetBy = User
+
+	/// Fictitious study title.
+	column study_title
+		dataType: string
+		lineageTag: 8fd40ed1-9dde-5e7f-8f22-99cbf361ebc2
+		summarizeBy: none
+		sourceColumn: study_title
+
+		annotation SummarizationSetBy = User
+
+	/// Clinical phase.
+	column phase
+		dataType: string
+		lineageTag: 28aa7260-ff16-555c-9fd2-116b0a2b86e6
+		summarizeBy: none
+		sourceColumn: phase
+
+		annotation SummarizationSetBy = User
+
+	/// Therapeutic area.
+	column therapeutic_area
+		dataType: string
+		lineageTag: 8dd4a0dc-c294-5f0f-b704-472056f3e620
+		summarizeBy: none
+		sourceColumn: therapeutic_area
+
+		annotation SummarizationSetBy = User
+
+	/// Indication.
+	column indication
+		dataType: string
+		lineageTag: b9852f53-73fb-5ad4-9e6a-67007ba19456
+		summarizeBy: none
+		sourceColumn: indication
+
+		annotation SummarizationSetBy = User
+
+	/// Date of the first screening.
+	column first_patient_in
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: e6c9df63-ff62-548c-8e57-c01b4b95be0c
+		summarizeBy: none
+		sourceColumn: first_patient_in
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Data cut-off date; nothing after it is included.
+	column data_cut
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7100d4a6-f3fe-5d4d-bf63-4044daf2a34d
+		summarizeBy: none
+		sourceColumn: data_cut
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Effective date of protocol amendment 2 (new Kt/V sampling procedure).
+	column protocol_amendment_2
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 2d003964-b4b7-5aa7-a0f4-35962c4ced15
+		summarizeBy: none
+		sourceColumn: protocol_amendment_2
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Planned number of randomized subjects.
+	column planned_randomized
+		dataType: int64
+		formatString: 0
+		lineageTag: 97cd0b08-06a2-52ab-b88d-8bbdcd7ce3f8
+		summarizeBy: none
+		sourceColumn: planned_randomized
+
+		annotation SummarizationSetBy = User
+
+	/// Always 'SYNTHETIC': the data are generated, not real.
+	column synthetic
+		dataType: string
+		lineageTag: 249e6801-abc1-5fea-ae8f-74503f0a194c
+		summarizeBy: none
+		sourceColumn: synthetic
+
+		annotation SummarizationSetBy = User
+
+	partition dim_study = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_study.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"first_patient_in", "data_cut", "protocol_amendment_2", "planned_randomized"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"study_id", type text}, {"study_title", type text}, {"phase", type text}, {"therapeutic_area", type text}, {"indication", type text}, {"first_patient_in", type date}, {"data_cut", type date}, {"protocol_amendment_2", type date}, {"planned_randomized", Int64.Type}, {"synthetic", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

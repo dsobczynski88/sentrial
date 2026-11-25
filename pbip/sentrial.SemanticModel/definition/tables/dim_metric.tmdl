@@ -1,0 +1,157 @@
+table dim_metric
+	lineageTag: e410ea71-21e3-51e3-a967-758b9a91630d
+
+	/// QTL-xxx (study level) or KRI-xx (site level).
+	column metric_id
+		dataType: string
+		lineageTag: a123c6e7-ac2b-5b4b-842a-bfcb92b57e9b
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// 'Study QTL' or 'Site KRI'.
+	column level
+		dataType: string
+		lineageTag: 615c8043-8660-5cf5-bf2e-cfd0cf3b58ec
+		summarizeBy: none
+		sourceColumn: level
+
+		annotation SummarizationSetBy = User
+
+	/// Display name.
+	column metric_name
+		dataType: string
+		lineageTag: 3620547e-9ade-5d91-9e03-d8978c2038f6
+		summarizeBy: none
+		sourceColumn: metric_name
+
+		annotation SummarizationSetBy = User
+
+	/// Short column header for heatmaps.
+	column short_name
+		dataType: string
+		lineageTag: 83680c6a-4897-572d-a3c0-80ec0303c1b2
+		summarizeBy: none
+		sourceColumn: short_name
+
+		annotation SummarizationSetBy = User
+
+	/// RBQM risk area (Subject safety, Data integrity, Trial conduct, Enrollment).
+	column rbqm_category
+		dataType: string
+		lineageTag: 4335209e-64c0-58be-a959-466af31a199b
+		summarizeBy: none
+		sourceColumn: rbqm_category
+
+		annotation SummarizationSetBy = User
+
+	/// What is counted.
+	column numerator
+		dataType: string
+		lineageTag: c4ccc6cb-191e-5db2-b47e-c98643facd90
+		summarizeBy: none
+		sourceColumn: numerator
+
+		annotation SummarizationSetBy = User
+
+	/// What it is divided by.
+	column denominator
+		dataType: string
+		lineageTag: 203f908d-7423-5793-9e9a-ba7b45dfab91
+		summarizeBy: none
+		sourceColumn: denominator
+
+		annotation SummarizationSetBy = User
+
+	/// '%', 'per 100 visits' or 'ratio'.
+	column unit
+		dataType: string
+		lineageTag: 4c186a71-9dca-5f8b-94fb-26ee5ebc29a4
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = User
+
+	/// 'up' = high values are a risk, 'down' = low values are a risk.
+	column direction
+		dataType: string
+		lineageTag: c562a1bf-8f6d-5017-9d30-103c79d91923
+		summarizeBy: none
+		sourceColumn: direction
+
+		annotation SummarizationSetBy = User
+
+	/// Monthly + cumulative (QTLs); cumulative, trailing 3 / 6 months or snapshot (KRIs).
+	column window
+		dataType: string
+		lineageTag: 2912fe23-917b-539e-8d22-2069db3a6ee2
+		summarizeBy: none
+		sourceColumn: window
+
+		annotation SummarizationSetBy = User
+
+	/// Statistical model used for the limits.
+	column method
+		dataType: string
+		lineageTag: bdb7ef94-6caf-5843-9092-2ed11efa47f7
+		summarizeBy: none
+		sourceColumn: method
+
+		annotation SummarizationSetBy = User
+
+	/// Below this the status is 'Insufficient'.
+	column min_denominator
+		dataType: int64
+		formatString: 0
+		lineageTag: cb6aaab9-a191-5ebf-995b-65a5383a2b12
+		summarizeBy: none
+		sourceColumn: min_denominator
+
+		annotation SummarizationSetBy = User
+
+	/// When the metric is Warning / Amber.
+	column warning_rule
+		dataType: string
+		lineageTag: eaa03d01-db59-5e3d-a9c8-5bc9de073f59
+		summarizeBy: none
+		sourceColumn: warning_rule
+
+		annotation SummarizationSetBy = User
+
+	/// When the metric is Action / Red.
+	column action_rule
+		dataType: string
+		lineageTag: 8b3c8eb7-d300-575c-8dad-984d9d191381
+		summarizeBy: none
+		sourceColumn: action_rule
+
+		annotation SummarizationSetBy = User
+
+	/// Why this method suits the metric, in plain language.
+	column method_rationale
+		dataType: string
+		lineageTag: e513c6c7-4116-5873-9834-61e78dae688d
+		summarizeBy: none
+		sourceColumn: method_rationale
+
+		annotation SummarizationSetBy = User
+
+	column metric_label = dim_metric[metric_id] & " " & dim_metric[short_name]
+		lineageTag: b4866bd3-c983-548d-84e0-b68632a631ad
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_metric = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\dim_metric.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"min_denominator"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"metric_id", type text}, {"level", type text}, {"metric_name", type text}, {"short_name", type text}, {"rbqm_category", type text}, {"numerator", type text}, {"denominator", type text}, {"unit", type text}, {"direction", type text}, {"window", type text}, {"method", type text}, {"min_denominator", Int64.Type}, {"warning_rule", type text}, {"action_rule", type text}, {"method_rationale", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

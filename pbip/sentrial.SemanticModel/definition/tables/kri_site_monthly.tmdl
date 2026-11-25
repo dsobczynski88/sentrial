@@ -1,0 +1,154 @@
+table kri_site_monthly
+	lineageTag: 3b970c58-c4af-5760-96ce-956777720888
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: d2e1f027-01ff-5b7c-8c88-45bd9af892a9
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// KRI (dim_metric).
+	column metric_id
+		dataType: string
+		lineageTag: 8f7cc47a-0f70-5fd1-b6a1-e500a4f973f8
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Snapshot month (dim_month).
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 4ecf5af2-dd0f-5d65-9f2d-2ede186690ec
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Site numerator in the KRI window.
+	column numerator
+		dataType: double
+		lineageTag: baac140d-ba15-5bae-a247-7d341e668d23
+		summarizeBy: none
+		sourceColumn: numerator
+
+		annotation SummarizationSetBy = User
+
+	/// Site denominator in the KRI window.
+	column denominator
+		dataType: double
+		lineageTag: e067e6d1-9114-52f0-aa53-fb2ab158fd87
+		summarizeBy: none
+		sourceColumn: denominator
+
+		annotation SummarizationSetBy = User
+
+	/// Site value in the KRI unit.
+	column site_value
+		dataType: double
+		lineageTag: 3a0395a6-47d7-56fa-93db-9069d14826a9
+		summarizeBy: none
+		sourceColumn: site_value
+
+		annotation SummarizationSetBy = User
+
+	/// Other sites' pooled value in the KRI unit (leave-one-out).
+	column reference_value
+		dataType: double
+		lineageTag: fd862c13-3dac-5239-b2a6-39b9168421f4
+		summarizeBy: none
+		sourceColumn: reference_value
+
+		annotation SummarizationSetBy = User
+
+	/// Expected numerator at the reference value.
+	column expected
+		dataType: double
+		lineageTag: 6a58383d-5a1b-54fe-8222-8978e598ce3a
+		summarizeBy: none
+		sourceColumn: expected
+
+		annotation SummarizationSetBy = User
+
+	/// numerator / expected.
+	column observed_to_expected
+		dataType: double
+		lineageTag: 144504ac-0bfc-50cf-968b-5502c39a72ee
+		summarizeBy: none
+		sourceColumn: observed_to_expected
+
+		annotation SummarizationSetBy = User
+
+	/// Standardised difference (over-dispersion adjusted).
+	column z_score
+		dataType: double
+		lineageTag: d1354728-2c55-58e3-9aff-c8af03a74107
+		summarizeBy: none
+		sourceColumn: z_score
+
+		annotation SummarizationSetBy = User
+
+	/// One-sided tail in the risk direction.
+	column tail_p
+		dataType: double
+		lineageTag: ed795084-6fa7-5a34-809f-a716ada7c947
+		summarizeBy: none
+		sourceColumn: tail_p
+
+		annotation SummarizationSetBy = User
+
+	/// Benjamini-Hochberg q-value across sites for this KRI and month.
+	column q_value
+		dataType: double
+		lineageTag: 135e9162-8020-5f15-9e90-e1c267846035
+		summarizeBy: none
+		sourceColumn: q_value
+
+		annotation SummarizationSetBy = User
+
+	/// Green, Amber, Red or Insufficient.
+	column rag
+		dataType: string
+		lineageTag: 918f5d6d-59ed-5f1b-a507-74107a03240a
+		summarizeBy: none
+		sourceColumn: rag
+
+		annotation SummarizationSetBy = User
+
+	/// 0 Green, 1 Amber, 2 Red, -1 Insufficient.
+	column rag_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 733b8c40-f9da-5f4b-b1f5-2dd4bf610afc
+		summarizeBy: none
+		sourceColumn: rag_score
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' for the data-cut month.
+	column is_latest
+		dataType: string
+		lineageTag: 60d8b9c2-e682-5d56-9518-61e674969557
+		summarizeBy: none
+		sourceColumn: is_latest
+
+		annotation SummarizationSetBy = User
+
+	partition kri_site_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\kri_site_monthly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"month", "numerator", "denominator", "site_value", "reference_value", "expected", "observed_to_expected", "z_score", "tail_p", "q_value", "rag_score"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"site_id", type text}, {"metric_id", type text}, {"month", type date}, {"numerator", type number}, {"denominator", type number}, {"site_value", type number}, {"reference_value", type number}, {"expected", type number}, {"observed_to_expected", type number}, {"z_score", type number}, {"tail_p", type number}, {"q_value", type number}, {"rag", type text}, {"rag_score", Int64.Type}, {"is_latest", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

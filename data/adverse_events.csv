@@ -1,0 +1,1535 @@
+ae_id,subject_id,site_id,onset_date,awareness_date,awareness_month,report_date,report_delay_hours,serious,reported_late,soc,preferred_term,severity,related
+AE00001,101-001,101,2025-02-12,2025-02-22,2025-02-01,2025-02-23,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00002,101-001,101,2025-05-23,2025-07-11,2025-07-01,2025-07-16,120,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE00003,101-003,101,2025-05-10,2025-05-26,2025-05-01,2025-05-29,72,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00004,101-003,101,2025-06-15,2025-06-27,2025-06-01,2025-06-28,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00005,101-003,101,2025-09-28,2025-11-16,2025-11-01,2025-11-19,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00006,101-008,101,2026-07-05,2026-07-29,2026-07-01,2026-07-30,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00007,101-010,101,2025-12-01,2025-12-24,2025-12-01,2025-12-26,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00008,101-010,101,2026-02-24,2026-03-27,2026-03-01,2026-03-29,48,N,,General disorders,Fatigue,Mild,Not related
+AE00009,101-011,101,2025-11-24,2025-12-16,2025-12-01,2025-12-18,48,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00010,101-015,101,2026-02-21,2026-02-21,2026-02-01,2026-02-21,1.3,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00011,101-015,101,2026-03-18,2026-03-26,2026-03-01,2026-03-28,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00012,101-016,101,2026-02-24,2026-03-07,2026-03-01,2026-03-09,48,N,,General disorders,Fatigue,Mild,Related
+AE00013,101-018,101,2026-10-09,2026-10-14,2026-10-01,2026-10-15,24,N,,Vascular disorders,Hypertension,Mild,Related
+AE00014,101-018,101,2026-10-12,2026-10-14,2026-10-01,2026-10-15,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00015,102-003,102,2025-05-24,2025-06-02,2025-06-01,2025-06-06,96,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00016,102-003,102,2025-07-06,2025-07-06,2025-07-01,2025-07-09,72,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00017,102-003,102,2025-09-19,2025-10-13,2025-10-01,2025-10-26,312,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00018,102-003,102,2026-01-06,2026-01-06,2026-01-01,2026-01-06,4.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00019,102-003,102,2026-02-25,2026-05-09,2026-05-01,2026-05-09,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00020,102-005,102,2025-08-03,2025-08-09,2025-08-01,2025-08-16,168,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00021,102-005,102,2025-10-12,2025-10-12,2025-10-01,2025-10-13,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00022,102-006,102,2025-09-07,2025-09-09,2025-09-01,2025-09-13,96,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00023,102-006,102,2026-08-20,2026-08-20,2026-08-01,2026-08-21,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00024,102-007,102,2025-08-21,2025-08-31,2025-08-01,2025-08-31,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00025,102-007,102,2025-09-17,2025-09-19,2025-09-01,2025-09-26,168,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00026,102-007,102,2025-10-18,2025-10-19,2025-10-01,2025-10-19,2.8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00027,102-010,102,2025-12-24,2026-01-08,2026-01-01,2026-01-10,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00028,102-010,102,2026-04-02,2026-04-03,2026-04-01,2026-04-05,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00029,102-010,102,2026-02-24,2026-04-03,2026-04-01,2026-04-05,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00030,102-011,102,2026-04-18,2026-04-24,2026-04-01,2026-04-25,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00031,102-013,102,2026-02-07,2026-02-07,2026-02-01,2026-02-07,2.5,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00032,102-013,102,2026-01-30,2026-02-07,2026-02-01,2026-02-09,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00033,102-015,102,2026-03-20,2026-03-22,2026-03-01,2026-03-22,14.5,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00034,102-015,102,2026-04-13,2026-04-27,2026-04-01,2026-05-02,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00035,102-015,102,2026-04-13,2026-04-27,2026-04-01,2026-05-02,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00036,102-016,102,2026-04-13,2026-04-18,2026-04-01,2026-04-19,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00037,102-016,102,2026-04-24,2026-04-30,2026-04-01,2026-04-30,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00038,102-018,102,2026-05-16,2026-05-16,2026-05-01,2026-05-18,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00039,103-001,103,2025-05-17,2025-05-18,2025-05-01,2025-05-18,4.4,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00040,103-001,103,2025-10-11,2025-12-28,2025-12-01,2025-12-30,48,N,,General disorders,Fatigue,Mild,Related
+AE00041,103-001,103,2025-10-19,2025-12-28,2025-12-01,2025-12-30,48,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00042,103-001,103,2026-02-09,2026-04-20,2026-04-01,2026-04-21,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00043,103-003,103,2025-06-13,2025-06-17,2025-06-01,2025-06-19,48,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00044,103-003,103,2025-07-15,2025-07-17,2025-07-01,2025-07-18,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00045,103-003,103,2025-07-14,2025-07-17,2025-07-01,2025-07-18,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00046,103-003,103,2025-08-01,2025-08-17,2025-08-01,2025-08-19,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00047,103-003,103,2025-07-21,2025-08-17,2025-08-01,2025-08-19,48,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00048,103-003,103,2025-08-28,2025-09-09,2025-09-01,2025-09-09,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00049,103-003,103,2026-01-25,2026-02-02,2026-02-01,2026-02-02,0,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00050,103-006,103,2025-06-04,2025-06-18,2025-06-01,2025-06-19,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00051,103-006,103,2025-07-11,2025-08-01,2025-08-01,2025-08-04,72,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00052,103-006,103,2025-08-05,2025-08-23,2025-08-01,2025-08-28,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00053,103-006,103,2025-09-25,2025-11-16,2025-11-01,2025-11-18,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00054,103-007,103,2025-09-18,2025-10-02,2025-10-01,2025-10-04,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00055,103-007,103,2025-10-03,2025-10-05,2025-10-01,2025-10-05,7,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00056,103-012,103,2025-11-10,2025-11-11,2025-11-01,2025-11-13,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00057,103-012,103,2026-09-29,2026-10-10,2026-10-01,2026-10-16,144,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00058,103-014,103,2025-12-16,2025-12-20,2025-12-01,2025-12-20,0,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00059,103-014,103,2025-12-20,2025-12-20,2025-12-01,2025-12-20,0,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00060,103-014,103,2026-01-07,2026-02-04,2026-02-01,2026-02-08,96,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00061,103-014,103,2026-05-04,2026-05-26,2026-05-01,2026-06-02,168,N,,Vascular disorders,Hypotension,Mild,Related
+AE00062,103-015,103,2026-03-25,2026-03-27,2026-03-01,2026-03-28,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00063,103-018,103,2026-06-11,2026-06-13,2026-06-01,2026-06-13,9.1,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00064,103-019,103,2026-03-05,2026-03-15,2026-03-01,2026-03-18,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00065,103-019,103,2026-08-11,2026-08-12,2026-08-01,2026-08-12,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00066,103-022,103,2026-06-01,2026-06-08,2026-06-01,2026-06-10,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00067,103-022,103,2026-06-30,2026-07-19,2026-07-01,2026-07-20,24,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00068,103-025,103,2026-07-23,2026-07-27,2026-07-01,2026-08-01,120,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00069,103-027,103,2026-09-04,2026-09-18,2026-09-01,2026-09-19,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE00070,103-029,103,2026-09-20,2026-09-26,2026-09-01,2026-09-30,96,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00071,104-001,104,2024-12-31,2025-01-09,2025-01-01,2025-01-13,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00072,104-001,104,2025-05-24,2025-06-08,2025-06-01,2025-06-12,96,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00073,104-001,104,2025-04-19,2025-06-08,2025-06-01,2025-06-12,96,N,,General disorders,Fatigue,Moderate,Not related
+AE00074,104-002,104,2025-05-13,2025-06-22,2025-06-01,2025-06-25,72,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00075,104-004,104,2025-02-09,2025-02-22,2025-02-01,2025-02-23,24,N,,General disorders,Oedema peripheral,Severe,Related
+AE00076,104-004,104,2025-02-07,2025-02-22,2025-02-01,2025-02-23,24,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00077,104-004,104,2025-03-02,2025-03-03,2025-03-01,2025-03-03,10.6,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00078,104-004,104,2025-07-27,2025-10-20,2025-10-01,2025-10-24,96,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00079,104-006,104,2025-06-18,2025-07-31,2025-07-01,2025-08-01,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00080,104-009,104,2025-05-28,2025-06-26,2025-06-01,2025-07-02,144,N,,General disorders,Fatigue,Mild,Not related
+AE00081,104-009,104,2025-11-22,2026-03-08,2026-03-01,2026-03-14,144,N,,Vascular disorders,Hypotension,Mild,Related
+AE00082,104-011,104,2025-07-22,2025-08-18,2025-08-01,2025-08-24,144,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00083,104-011,104,2026-01-09,2026-01-22,2026-01-01,2026-01-25,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00084,104-011,104,2025-12-04,2026-01-22,2026-01-01,2026-01-25,72,N,,Vascular disorders,Hypotension,Severe,Related
+AE00085,104-011,104,2025-11-20,2025-11-21,2025-11-01,2025-11-21,4.6,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00086,104-012,104,2025-07-29,2025-08-01,2025-08-01,2025-08-13,288,N,,General disorders,Fatigue,Moderate,Related
+AE00087,104-012,104,2025-08-30,2025-09-22,2025-09-01,2025-09-24,48,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00088,104-013,104,2025-09-02,2025-09-06,2025-09-01,2025-09-07,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00089,104-013,104,2025-09-03,2025-09-06,2025-09-01,2025-09-07,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00090,104-013,104,2025-08-26,2025-09-06,2025-09-01,2025-09-07,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00091,104-013,104,2025-12-06,2025-12-26,2025-12-01,2025-12-29,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00092,104-013,104,2026-07-08,2026-07-08,2026-07-01,2026-07-09,44.8,Y,Y,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00093,104-013,104,2026-05-03,2026-07-18,2026-07-01,2026-07-18,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00094,104-014,104,2025-09-14,2025-09-17,2025-09-01,2025-09-19,48,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00095,104-014,104,2025-11-17,2025-12-16,2025-12-01,2025-12-22,144,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00096,104-014,104,2026-01-14,2026-03-13,2026-03-01,2026-03-13,0,N,,General disorders,Fatigue,Mild,Related
+AE00097,104-014,104,2026-04-04,2026-06-22,2026-06-01,2026-06-24,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00098,104-017,104,2025-10-06,2025-10-24,2025-10-01,2025-10-27,72,N,,General disorders,Fatigue,Mild,Related
+AE00099,104-017,104,2025-12-31,2026-01-13,2026-01-01,2026-01-18,120,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00100,104-018,104,2025-09-24,2025-10-03,2025-10-01,2025-10-03,0,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00101,104-018,104,2026-01-26,2026-02-09,2026-02-01,2026-02-18,216,N,,Vascular disorders,Hypertension,Mild,Related
+AE00102,104-018,104,2026-08-26,2026-08-27,2026-08-01,2026-08-27,15,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00103,104-022,104,2025-10-12,2025-10-26,2025-10-01,2025-10-31,120,N,,Vascular disorders,Hypotension,Moderate,Related
+AE00104,104-022,104,2025-10-28,2025-10-28,2025-10-01,2025-10-28,3.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00105,104-022,104,2025-12-27,2025-12-28,2025-12-01,2026-01-01,96,N,,Vascular disorders,Hypotension,Severe,Related
+AE00106,104-022,104,2026-05-03,2026-06-02,2026-06-01,2026-06-05,72,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00107,104-023,104,2025-10-25,2025-10-26,2025-10-01,2025-10-26,13.4,Y,N,Vascular disorders,Hypertension,Severe,Not related
+AE00108,104-023,104,2025-11-29,2025-12-10,2025-12-01,2025-12-11,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00109,104-023,104,2026-02-05,2026-02-07,2026-02-01,2026-02-07,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00110,104-024,104,2025-11-08,2025-11-10,2025-11-01,2025-11-10,1.1,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE00111,104-024,104,2025-12-08,2025-12-09,2025-12-01,2025-12-13,96,N,,General disorders,Fatigue,Moderate,Not related
+AE00112,104-024,104,2025-11-20,2025-12-09,2025-12-01,2025-12-13,96,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00113,104-024,104,2026-01-21,2026-01-23,2026-01-01,2026-01-23,11,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00114,104-026,104,2026-05-16,2026-05-18,2026-05-01,2026-05-18,2.8,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00115,104-027,104,2026-01-01,2026-01-15,2026-01-01,2026-01-26,264,N,,General disorders,Fatigue,Moderate,Related
+AE00116,104-029,104,2026-02-03,2026-02-05,2026-02-01,2026-02-05,4.3,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00117,104-029,104,2026-02-26,2026-03-02,2026-03-01,2026-03-03,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00118,104-029,104,2026-02-27,2026-03-02,2026-03-01,2026-03-03,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00119,104-029,104,2026-03-20,2026-03-26,2026-03-01,2026-03-27,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00120,104-030,104,2026-03-17,2026-04-11,2026-04-01,2026-04-15,96,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00121,104-030,104,2026-06-09,2026-06-11,2026-06-01,2026-06-11,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00122,104-033,104,2026-09-18,2026-10-11,2026-10-01,2026-10-12,24,N,,General disorders,Fatigue,Moderate,Not related
+AE00123,104-033,104,2026-10-04,2026-10-04,2026-10-01,2026-10-04,19.5,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00124,104-034,104,2026-07-03,2026-07-18,2026-07-01,2026-07-19,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00125,104-034,104,2026-08-21,2026-09-16,2026-09-01,2026-09-21,120,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00126,104-034,104,2026-09-21,2026-10-19,2026-10-01,2026-10-23,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00127,104-039,104,2026-08-12,2026-08-13,2026-08-01,2026-08-25,288,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00128,104-039,104,2026-09-02,2026-09-28,2026-09-01,2026-09-29,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00129,104-040,104,2026-10-07,2026-10-10,2026-10-01,2026-10-15,120,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00130,104-041,104,2026-10-10,2026-10-19,2026-10-01,2026-10-23,96,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00131,105-001,105,2025-05-24,2025-06-02,2025-06-01,2025-06-03,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00132,105-001,105,2025-10-23,2025-12-19,2025-12-01,2025-12-21,48,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00133,105-003,105,2025-04-23,2025-04-28,2025-04-01,2025-05-02,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE00134,105-003,105,2025-05-07,2025-05-07,2025-05-01,2025-05-09,48,N,,Vascular disorders,Hypotension,Mild,Related
+AE00135,105-003,105,2025-06-10,2025-06-11,2025-06-01,2025-06-14,72,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE00136,105-003,105,2025-07-30,2025-08-05,2025-08-01,2025-08-06,24,N,,General disorders,Fatigue,Severe,Not related
+AE00137,105-003,105,2025-09-24,2025-10-03,2025-10-01,2025-10-03,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00138,105-003,105,2025-12-05,2025-12-22,2025-12-01,2025-12-22,0,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00139,105-003,105,2026-03-11,2026-04-13,2026-04-01,2026-04-16,72,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00140,105-004,105,2025-07-08,2025-07-22,2025-07-01,2025-07-24,48,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00141,105-005,105,2025-06-23,2025-06-24,2025-06-01,2025-06-24,4.5,Y,N,Vascular disorders,Hypertension,Severe,Not related
+AE00142,105-005,105,2025-06-14,2025-07-18,2025-07-01,2025-07-21,72,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00143,105-005,105,2025-07-21,2025-08-05,2025-08-01,2025-08-08,72,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00144,105-007,105,2026-02-22,2026-02-28,2026-02-01,2026-03-04,96,N,,General disorders,Oedema peripheral,Severe,Related
+AE00145,105-007,105,2026-05-18,2026-07-08,2026-07-01,2026-07-10,48,N,,General disorders,Fatigue,Moderate,Not related
+AE00146,105-008,105,2025-08-10,2025-08-16,2025-08-01,2025-08-16,0,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00147,105-008,105,2025-11-11,2026-01-07,2026-01-01,2026-01-08,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE00148,105-008,105,2026-01-18,2026-04-04,2026-04-01,2026-04-06,48,N,,Vascular disorders,Hypertension,Severe,Not related
+AE00149,105-010,105,2025-08-14,2025-08-18,2025-08-01,2025-08-20,48,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00150,105-010,105,2025-10-07,2025-10-25,2025-10-01,2025-10-26,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00151,105-011,105,2025-11-11,2025-11-11,2025-11-01,2025-11-12,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE00152,105-011,105,2025-11-04,2025-11-11,2025-11-01,2025-11-12,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00153,105-011,105,2026-01-18,2026-01-19,2026-01-01,2026-01-19,4,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00154,105-012,105,2025-10-30,2025-11-16,2025-11-01,2025-11-16,0,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00155,105-012,105,2025-11-24,2025-12-10,2025-12-01,2025-12-10,0,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00156,105-015,105,2026-01-26,2026-03-09,2026-03-01,2026-03-10,24,N,,Vascular disorders,Hypotension,Moderate,Related
+AE00157,105-016,105,2025-10-27,2025-11-07,2025-11-01,2025-11-08,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00158,105-016,105,2025-11-10,2025-12-04,2025-12-01,2025-12-04,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00159,105-016,105,2025-11-27,2025-12-04,2025-12-01,2025-12-04,0,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00160,105-016,105,2026-06-25,2026-06-25,2026-06-01,2026-06-25,0.8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00161,105-017,105,2026-02-22,2026-04-02,2026-04-01,2026-04-02,0,N,,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE00162,105-017,105,2026-06-12,2026-06-29,2026-06-01,2026-06-29,0,N,,General disorders,Fatigue,Mild,Not related
+AE00163,105-018,105,2025-12-10,2025-12-16,2025-12-01,2025-12-19,72,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00164,105-018,105,2025-12-15,2025-12-16,2025-12-01,2025-12-19,72,N,,General disorders,Fatigue,Moderate,Related
+AE00165,105-018,105,2026-03-04,2026-03-24,2026-03-01,2026-03-24,0,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00166,105-020,105,2026-02-22,2026-02-24,2026-02-01,2026-02-24,8.4,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE00167,105-020,105,2026-06-14,2026-06-27,2026-06-01,2026-06-29,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00168,105-021,105,2026-03-04,2026-03-09,2026-03-01,2026-03-10,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00169,105-021,105,2026-07-22,2026-07-31,2026-07-01,2026-08-01,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00170,105-021,105,2026-08-08,2026-10-21,2026-10-01,2026-10-22,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00171,105-022,105,2026-03-02,2026-03-04,2026-03-01,2026-03-06,48,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00172,105-022,105,2026-06-26,2026-06-26,2026-06-01,2026-06-26,1.4,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00173,105-022,105,2026-07-14,2026-08-01,2026-08-01,2026-08-04,72,N,,General disorders,Fatigue,Moderate,Not related
+AE00174,105-022,105,2026-09-13,2026-10-19,2026-10-01,2026-10-20,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00175,105-023,105,2026-06-19,2026-06-28,2026-06-01,2026-06-28,0,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00176,105-024,105,2026-08-03,2026-08-29,2026-08-01,2026-08-30,24,N,,Vascular disorders,Hypertension,Severe,Related
+AE00177,105-025,105,2026-05-30,2026-06-25,2026-06-01,2026-06-28,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00178,105-026,105,2026-04-11,2026-04-17,2026-04-01,2026-04-18,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00179,105-026,105,2026-04-03,2026-04-17,2026-04-01,2026-04-18,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00180,105-026,105,2026-04-27,2026-04-30,2026-04-01,2026-05-01,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00181,105-026,105,2026-06-24,2026-07-20,2026-07-01,2026-07-22,48,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00182,105-028,105,2026-09-27,2026-09-28,2026-09-01,2026-09-29,24,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00183,105-030,105,2026-06-01,2026-06-14,2026-06-01,2026-06-15,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00184,105-030,105,2026-07-06,2026-07-15,2026-07-01,2026-07-21,144,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00185,105-030,105,2026-08-13,2026-08-17,2026-08-01,2026-08-18,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00186,105-031,105,2026-05-22,2026-05-31,2026-05-01,2026-06-02,48,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE00187,105-031,105,2026-06-01,2026-06-14,2026-06-01,2026-06-15,24,N,,General disorders,Fatigue,Mild,Not related
+AE00188,105-031,105,2026-07-13,2026-07-18,2026-07-01,2026-07-19,24,N,,General disorders,Fatigue,Severe,Related
+AE00189,105-034,105,2026-10-02,2026-10-02,2026-10-01,2026-10-02,8.9,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00190,105-035,105,2026-07-27,2026-08-02,2026-08-01,2026-08-02,0,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00191,105-036,105,2026-08-06,2026-08-14,2026-08-01,2026-08-15,24,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00192,105-036,105,2026-09-11,2026-10-13,2026-10-01,2026-10-17,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00193,105-038,105,2026-08-16,2026-08-31,2026-08-01,2026-09-02,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00194,105-038,105,2026-08-30,2026-08-31,2026-08-01,2026-09-02,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00195,105-038,105,2026-09-23,2026-10-08,2026-10-01,2026-10-08,0,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00196,105-039,105,2026-10-23,2026-10-29,2026-10-01,,,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00197,105-041,105,2026-09-23,2026-09-30,2026-09-01,2026-09-30,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00198,106-001,106,2025-07-16,2025-07-29,2025-07-01,2025-08-03,120,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00199,106-001,106,2025-08-31,2025-09-29,2025-09-01,2025-09-30,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00200,106-002,106,2025-07-06,2025-07-06,2025-07-01,2025-07-09,72,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00201,106-002,106,2025-07-05,2025-07-06,2025-07-01,2025-07-09,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00202,106-002,106,2025-08-26,2025-09-09,2025-09-01,2025-09-10,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00203,106-002,106,2025-08-23,2025-09-09,2025-09-01,2025-09-10,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00204,106-003,106,2025-08-23,2025-08-27,2025-08-01,2025-08-29,48,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00205,106-003,106,2025-08-20,2025-08-27,2025-08-01,2025-08-29,48,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00206,106-003,106,2025-09-11,2025-10-07,2025-10-01,2025-10-11,96,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00207,106-006,106,2025-11-05,2025-11-09,2025-11-01,2025-11-11,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00208,106-006,106,2026-01-29,2026-02-11,2026-02-01,2026-02-12,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00209,106-006,106,2026-03-28,2026-04-14,2026-04-01,2026-04-14,0,N,,General disorders,Fatigue,Mild,Related
+AE00210,106-006,106,2026-10-11,2026-10-16,2026-10-01,2026-10-18,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00211,106-007,106,2025-12-28,2026-01-02,2026-01-01,2026-01-03,24,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00212,106-007,106,2026-02-03,2026-02-04,2026-02-01,2026-02-07,72,N,,Vascular disorders,Hypotension,Mild,Related
+AE00213,106-007,106,2026-08-03,2026-10-16,2026-10-01,2026-10-22,144,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00214,106-008,106,2025-11-01,2025-11-07,2025-11-01,2025-11-10,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00215,106-010,106,2025-11-14,2025-11-16,2025-11-01,2025-11-16,18.5,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00216,106-012,106,2026-03-16,2026-03-25,2026-03-01,2026-03-27,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00217,106-013,106,2026-05-04,2026-05-22,2026-05-01,2026-05-24,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00218,106-014,106,2026-06-29,2026-09-18,2026-09-01,2026-09-19,24,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00219,106-015,106,2026-02-01,2026-02-02,2026-02-01,2026-02-04,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00220,106-015,106,2026-02-16,2026-03-03,2026-03-01,2026-03-05,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00221,106-015,106,2026-03-07,2026-04-01,2026-04-01,2026-04-04,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00222,106-016,106,2026-05-17,2026-06-01,2026-06-01,2026-06-04,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00223,106-017,106,2026-03-22,2026-03-30,2026-03-01,2026-04-01,48,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00224,106-017,106,2026-05-31,2026-06-23,2026-06-01,2026-06-27,96,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00225,106-017,106,2026-07-24,2026-08-15,2026-08-01,2026-08-18,72,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00226,106-017,106,2026-07-31,2026-08-15,2026-08-01,2026-08-18,72,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00227,106-018,106,2026-08-06,2026-08-07,2026-08-01,2026-08-09,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00228,106-019,106,2026-08-14,2026-08-24,2026-08-01,2026-08-24,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00229,106-019,106,2026-09-28,2026-10-09,2026-10-01,2026-10-14,120,N,,General disorders,Fatigue,Mild,Not related
+AE00230,107-002,107,2025-02-07,2025-02-21,2025-02-01,2025-02-22,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00231,107-004,107,2025-04-25,2025-05-20,2025-05-01,2025-05-22,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00232,107-004,107,2025-06-26,2025-07-21,2025-07-01,2025-07-22,24,N,,General disorders,Fatigue,Mild,Not related
+AE00233,107-005,107,2025-04-03,2025-04-10,2025-04-01,2025-04-18,192,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00234,107-005,107,2025-11-08,2026-02-12,2026-02-01,2026-02-14,48,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00235,107-006,107,2025-05-26,2025-05-31,2025-05-01,2025-06-02,48,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00236,107-006,107,2025-06-27,2025-08-03,2025-08-01,2025-08-03,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00237,107-008,107,2025-05-03,2025-05-04,2025-05-01,2025-05-06,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00238,107-008,107,2026-02-12,2026-04-11,2026-04-01,2026-04-17,144,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00239,107-009,107,2025-07-06,2025-07-17,2025-07-01,2025-07-24,168,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00240,107-009,107,2026-03-23,2026-04-19,2026-04-01,2026-04-29,240,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00241,107-012,107,2025-04-28,2025-05-05,2025-05-01,2025-05-08,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00242,107-012,107,2025-05-21,2025-05-21,2025-05-01,2025-05-22,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00243,107-012,107,2025-05-10,2025-05-12,2025-05-01,2025-05-12,13.5,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00244,107-012,107,2025-11-17,2025-12-30,2025-12-01,2026-01-01,48,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00245,107-014,107,2025-05-22,2025-05-24,2025-05-01,2025-05-24,1,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00246,107-016,107,2025-06-04,2025-06-07,2025-06-01,2025-06-12,120,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00247,107-016,107,2025-10-29,2025-11-03,2025-11-01,2025-11-09,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00248,107-017,107,2025-12-11,2026-03-01,2026-03-01,2026-03-15,336,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00249,107-020,107,2025-11-14,2025-11-14,2025-11-01,2025-11-15,47.4,Y,Y,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00250,107-020,107,2025-10-25,2025-11-14,2025-11-01,2025-11-20,144,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00251,107-020,107,2025-10-30,2025-11-14,2025-11-01,2025-11-20,144,N,,General disorders,Fatigue,Mild,Related
+AE00252,107-020,107,2025-10-20,2025-11-14,2025-11-01,2025-11-20,144,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00253,107-020,107,2026-06-25,2026-07-17,2026-07-01,2026-07-17,0,N,,General disorders,Fatigue,Severe,Not related
+AE00254,107-020,107,2026-06-24,2026-07-17,2026-07-01,2026-07-17,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00255,107-022,107,2025-09-06,2025-09-07,2025-09-01,2025-09-08,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00256,107-022,107,2025-10-05,2025-10-20,2025-10-01,2025-10-21,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00257,107-022,107,2025-09-25,2025-10-20,2025-10-01,2025-10-21,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00258,107-023,107,2025-08-31,2025-09-02,2025-09-01,2025-09-06,96,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00259,107-023,107,2025-12-28,2026-01-27,2026-01-01,2026-01-29,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00260,107-023,107,2025-12-22,2026-01-27,2026-01-01,2026-01-29,48,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00261,107-025,107,2025-09-24,2025-09-25,2025-09-01,2025-09-29,96,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00262,107-025,107,2025-10-26,2025-10-28,2025-10-01,2025-11-01,96,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00263,107-025,107,2025-11-21,2025-11-22,2025-11-01,2025-11-22,1.6,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00264,107-026,107,2025-11-27,2025-11-29,2025-11-01,2025-11-30,24.7,Y,Y,Vascular disorders,Hypotension,Severe,Not related
+AE00265,107-026,107,2026-03-18,2026-05-13,2026-05-01,2026-05-14,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00266,107-026,107,2026-03-10,2026-05-13,2026-05-01,2026-05-14,24,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00267,107-027,107,2025-09-17,2025-09-28,2025-09-01,2025-10-01,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00268,107-027,107,2025-11-18,2025-12-07,2025-12-01,2025-12-17,240,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00269,107-027,107,2026-04-12,2026-04-14,2026-04-01,2026-04-15,26.9,Y,Y,Infections and infestations,Peritonitis,Severe,Not related
+AE00270,107-027,107,2026-09-06,2026-09-12,2026-09-01,2026-09-14,48,N,,Vascular disorders,Hypertension,Mild,Related
+AE00271,107-031,107,2026-02-04,2026-02-11,2026-02-01,2026-02-17,144,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00272,107-031,107,2026-03-30,2026-05-13,2026-05-01,2026-05-13,0,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00273,107-036,107,2026-03-09,2026-03-13,2026-03-01,2026-03-19,144,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00274,107-036,107,2026-06-09,2026-06-22,2026-06-01,2026-06-25,72,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00275,107-036,107,2026-06-16,2026-06-17,2026-06-01,2026-06-17,7.5,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00276,107-041,107,2026-05-06,2026-05-06,2026-05-01,2026-05-18,288,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00277,107-042,107,2026-04-29,2026-05-02,2026-05-01,2026-05-05,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00278,107-042,107,2026-07-01,2026-07-24,2026-07-01,2026-07-31,168,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00279,107-045,107,2026-05-13,2026-05-15,2026-05-01,2026-05-17,48,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00280,107-046,107,2026-08-25,2026-08-25,2026-08-01,2026-08-29,96,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00281,107-046,107,2026-09-27,2026-10-22,2026-10-01,2026-10-30,192,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00282,107-047,107,2026-06-17,2026-06-19,2026-06-01,2026-06-19,5.6,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00283,107-050,107,2026-07-17,2026-07-24,2026-07-01,2026-07-25,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00284,107-050,107,2026-08-03,2026-08-23,2026-08-01,2026-08-26,72,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00285,107-051,107,2026-08-18,2026-09-01,2026-09-01,2026-09-05,96,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00286,107-052,107,2026-08-28,2026-09-10,2026-09-01,2026-09-14,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00287,107-053,107,2026-07-23,2026-07-27,2026-07-01,2026-07-28,24,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00288,107-053,107,2026-07-17,2026-07-27,2026-07-01,2026-07-28,24,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00289,107-053,107,2026-07-21,2026-07-21,2026-07-01,2026-07-21,3.3,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00290,107-054,107,2026-08-10,2026-08-12,2026-08-01,2026-08-20,192,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00291,107-054,107,2026-08-13,2026-08-27,2026-08-01,2026-08-31,96,N,,General disorders,Fatigue,Mild,Not related
+AE00292,107-054,107,2026-09-10,2026-09-27,2026-09-01,2026-10-01,96,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00293,107-056,107,2026-08-31,2026-09-08,2026-09-01,2026-09-11,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00294,107-056,107,2026-09-22,2026-10-03,2026-10-01,2026-10-10,168,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00295,108-001,108,2026-01-05,2026-01-16,2026-01-01,2026-01-20,96,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00296,108-002,108,2025-05-19,2025-05-24,2025-05-01,2025-05-24,0,N,,General disorders,Fatigue,Moderate,Not related
+AE00297,108-002,108,2025-07-06,2025-07-07,2025-07-01,2025-07-08,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00298,108-002,108,2025-07-16,2025-08-09,2025-08-01,2025-08-13,96,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE00299,108-002,108,2025-09-25,2025-09-26,2025-09-01,2025-09-26,6.1,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00300,108-004,108,2025-07-03,2025-07-12,2025-07-01,2025-07-23,264,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00301,108-004,108,2025-07-23,2025-07-25,2025-07-01,2025-07-25,6.7,Y,N,Vascular disorders,Hypotension,Severe,Not related
+AE00302,108-004,108,2025-09-13,2025-09-14,2025-09-01,2025-09-14,5.9,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00303,108-004,108,2025-10-08,2025-10-10,2025-10-01,2025-10-10,1.6,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00304,108-005,108,2025-08-01,2025-08-09,2025-08-01,2025-08-09,0,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00305,108-005,108,2025-08-12,2025-08-22,2025-08-01,2025-09-01,240,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00306,108-005,108,2026-02-13,2026-03-29,2026-03-01,2026-04-02,96,N,,General disorders,Oedema peripheral,Mild,Related
+AE00307,108-006,108,2025-07-30,2025-08-07,2025-08-01,2025-08-12,120,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00308,108-006,108,2025-11-20,2026-01-01,2026-01-01,2026-01-05,96,N,,General disorders,Fatigue,Mild,Related
+AE00309,108-006,108,2025-12-05,2026-01-01,2026-01-01,2026-01-05,96,N,,Vascular disorders,Hypotension,Severe,Related
+AE00310,108-006,108,2025-12-26,2026-01-01,2026-01-01,2026-01-05,96,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00311,108-007,108,2025-08-04,2025-08-21,2025-08-01,2025-08-24,72,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00312,108-009,108,2025-11-18,2025-12-07,2025-12-01,2025-12-11,96,N,,Vascular disorders,Hypotension,Mild,Related
+AE00313,108-010,108,2026-02-28,2026-03-04,2026-03-01,2026-03-11,168,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00314,108-010,108,2026-03-28,2026-04-11,2026-04-01,2026-04-12,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00315,108-010,108,2026-03-20,2026-04-11,2026-04-01,2026-04-12,24,N,,Vascular disorders,Hypotension,Moderate,Related
+AE00316,108-011,108,2026-09-04,2026-10-17,2026-10-01,2026-10-28,264,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00317,108-014,108,2026-07-12,2026-07-27,2026-07-01,2026-08-01,120,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00318,108-014,108,2026-10-07,2026-10-30,2026-10-01,,,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00319,108-014,108,2026-09-28,2026-10-30,2026-10-01,,,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00320,108-015,108,2026-05-13,2026-05-27,2026-05-01,2026-05-28,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00321,108-015,108,2026-06-04,2026-06-09,2026-06-01,2026-06-18,216,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00322,108-015,108,2026-07-13,2026-08-06,2026-08-01,2026-08-12,144,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00323,108-015,108,2026-10-07,2026-10-07,2026-10-01,2026-10-07,19.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00324,108-016,108,2026-09-14,2026-10-22,2026-10-01,2026-10-25,72,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00325,108-020,108,2026-09-16,2026-09-18,2026-09-01,2026-09-21,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00326,108-020,108,2026-10-13,2026-10-23,2026-10-01,2026-10-26,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00327,109-001,109,2025-05-25,2025-08-13,2025-08-01,2025-08-15,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00328,109-002,109,2025-01-05,2025-01-16,2025-01-01,2025-01-17,24,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00329,109-002,109,2025-10-01,2025-12-15,2025-12-01,2025-12-16,24,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00330,109-003,109,2025-04-10,2025-04-14,2025-04-01,2025-04-17,72,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00331,109-003,109,2025-04-26,2025-05-06,2025-05-01,2025-05-07,24,N,,General disorders,Oedema peripheral,Severe,Related
+AE00332,109-003,109,2025-08-09,2025-10-01,2025-10-01,2025-10-05,96,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00333,109-003,109,2025-10-15,2026-01-13,2026-01-01,2026-01-16,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00334,109-004,109,2025-11-09,2026-02-23,2026-02-01,2026-02-25,48,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00335,109-006,109,2025-06-14,2025-06-22,2025-06-01,2025-06-24,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00336,109-006,109,2025-07-04,2025-07-21,2025-07-01,2025-07-23,48,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00337,109-006,109,2026-01-27,2026-02-03,2026-02-01,2026-02-04,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00338,109-006,109,2026-04-24,2026-05-19,2026-05-01,2026-05-20,24,N,,Gastrointestinal disorders,Nausea,Severe,Related
+AE00339,109-007,109,2025-12-20,2026-02-04,2026-02-01,2026-02-06,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00340,109-007,109,2026-03-05,2026-04-28,2026-04-01,2026-04-30,48,N,,Vascular disorders,Hypertension,Mild,Related
+AE00341,109-008,109,2025-11-19,2025-11-25,2025-11-01,2025-11-26,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00342,109-008,109,2025-11-09,2025-11-25,2025-11-01,2025-11-26,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00343,109-008,109,2026-01-07,2026-03-26,2026-03-01,2026-03-27,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00344,109-009,109,2026-01-08,2026-01-08,2026-01-01,2026-01-10,48,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00345,109-009,109,2026-01-29,2026-03-09,2026-03-01,2026-03-11,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00346,109-010,109,2025-12-01,2025-12-12,2025-12-01,2025-12-15,72,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00347,109-010,109,2025-12-13,2026-01-22,2026-01-01,2026-02-02,264,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00348,109-010,109,2026-03-02,2026-03-03,2026-03-01,2026-03-03,5.2,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00349,109-012,109,2026-01-13,2026-02-07,2026-02-01,2026-02-12,120,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00350,109-012,109,2026-02-26,2026-03-10,2026-03-01,2026-03-12,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00351,109-012,109,2026-03-16,2026-03-16,2026-03-01,2026-03-16,10.4,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00352,109-013,109,2026-04-24,2026-05-09,2026-05-01,2026-05-09,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00353,109-014,109,2026-04-24,2026-04-27,2026-04-01,2026-05-02,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00354,109-014,109,2026-06-05,2026-06-14,2026-06-01,2026-06-19,120,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00355,109-015,109,2026-07-09,2026-08-25,2026-08-01,2026-08-26,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00356,109-019,109,2026-08-07,2026-08-12,2026-08-01,2026-08-20,192,N,,General disorders,Fatigue,Moderate,Related
+AE00357,109-019,109,2026-08-08,2026-08-08,2026-08-01,2026-08-08,17.3,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00358,109-021,109,2026-06-17,2026-06-23,2026-06-01,2026-06-26,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00359,109-021,109,2026-07-19,2026-08-05,2026-08-01,2026-08-08,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00360,109-021,109,2026-09-18,2026-09-29,2026-09-01,2026-10-04,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00361,109-022,109,2026-07-18,2026-07-19,2026-07-01,2026-07-19,18.7,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00362,109-022,109,2026-08-31,2026-09-13,2026-09-01,2026-09-23,240,N,,Infections and infestations,Peritonitis,Severe,Related
+AE00363,109-022,109,2026-08-27,2026-09-13,2026-09-01,2026-09-23,240,N,,General disorders,Fatigue,Moderate,Not related
+AE00364,109-023,109,2026-08-14,2026-08-19,2026-08-01,2026-08-21,48,N,,Gastrointestinal disorders,Nausea,Severe,Related
+AE00365,109-023,109,2026-08-17,2026-08-19,2026-08-01,2026-08-21,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00366,109-023,109,2026-09-15,2026-10-16,2026-10-01,2026-10-20,96,N,,Vascular disorders,Hypertension,Mild,Related
+AE00367,109-025,109,2026-09-19,2026-09-21,2026-09-01,2026-10-01,240,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00368,110-001,110,2025-04-22,2025-04-28,2025-04-01,2025-04-28,0,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00369,110-002,110,2025-07-27,2025-09-18,2025-09-01,2025-09-21,72,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00370,110-002,110,2026-02-13,2026-03-26,2026-03-01,2026-03-31,120,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00371,110-003,110,2025-07-30,2025-08-22,2025-08-01,2025-08-23,24,N,,General disorders,Fatigue,Mild,Related
+AE00372,110-003,110,2025-07-23,2025-08-22,2025-08-01,2025-08-23,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00373,110-006,110,2025-07-05,2025-07-06,2025-07-01,2025-07-07,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00374,110-006,110,2025-07-26,2025-08-08,2025-08-01,2025-08-08,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00375,110-007,110,2025-09-21,2025-09-21,2025-09-01,2025-09-21,7.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00376,110-007,110,2025-09-14,2025-10-04,2025-10-01,2025-10-04,0,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE00377,110-008,110,2025-08-21,2025-09-02,2025-09-01,2025-09-08,144,N,,General disorders,Fatigue,Mild,Related
+AE00378,110-009,110,2025-10-20,2025-10-27,2025-10-01,2025-11-02,144,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00379,110-009,110,2025-10-24,2025-10-27,2025-10-01,2025-11-02,144,N,,General disorders,Fatigue,Mild,Not related
+AE00380,110-009,110,2025-12-01,2025-12-11,2025-12-01,2025-12-12,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00381,110-010,110,2026-03-05,2026-03-05,2026-03-01,2026-03-06,24,N,,Vascular disorders,Hypotension,Mild,Related
+AE00382,110-010,110,2026-02-14,2026-03-05,2026-03-01,2026-03-06,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00383,110-010,110,2026-05-24,2026-07-24,2026-07-01,2026-07-24,0,N,,Gastrointestinal disorders,Nausea,Severe,Related
+AE00384,110-010,110,2026-05-30,2026-05-30,2026-05-01,2026-05-30,10,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00385,110-010,110,2026-03-19,2026-07-24,2026-07-01,2026-07-24,0,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00386,110-012,110,2026-05-20,2026-06-25,2026-06-01,2026-06-25,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00387,110-012,110,2026-06-27,2026-09-24,2026-09-01,2026-09-26,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00388,110-015,110,2026-08-23,2026-09-05,2026-09-01,2026-09-06,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00389,110-016,110,2026-08-11,2026-08-21,2026-08-01,2026-08-22,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00390,110-016,110,2026-09-12,2026-10-14,2026-10-01,2026-10-14,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00391,110-017,110,2026-09-03,2026-09-05,2026-09-01,2026-09-05,7.3,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00392,111-001,111,2025-03-23,2025-04-16,2025-04-01,2025-04-17,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00393,111-002,111,2025-04-06,2025-04-12,2025-04-01,2025-04-19,168,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00394,111-002,111,2025-07-06,2025-07-07,2025-07-01,2025-07-07,4.6,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00395,111-002,111,2025-09-24,2025-09-24,2025-09-01,2025-09-24,8.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00396,111-002,111,2026-01-25,2026-04-06,2026-04-01,2026-04-13,168,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00397,111-004,111,2025-04-07,2025-04-21,2025-04-01,2025-04-25,96,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00398,111-004,111,2025-04-30,2025-05-24,2025-05-01,2025-05-25,24,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00399,111-004,111,2025-05-30,2025-06-13,2025-06-01,2025-06-15,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00400,111-004,111,2025-06-22,2025-07-13,2025-07-01,2025-07-14,24,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00401,111-004,111,2025-07-22,2025-09-01,2025-09-01,2025-09-03,48,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00402,111-005,111,2025-04-24,2025-04-24,2025-04-01,2025-04-29,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00403,111-005,111,2025-05-11,2025-06-02,2025-06-01,2025-06-03,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00404,111-005,111,2025-07-23,2025-07-24,2025-07-01,2025-07-24,5.9,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00405,111-006,111,2025-11-19,2026-01-02,2026-01-01,2026-01-08,144,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00406,111-006,111,2026-03-05,2026-04-19,2026-04-01,2026-04-19,0,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00407,111-009,111,2025-07-27,2025-08-05,2025-08-01,2025-08-08,72,N,,General disorders,Fatigue,Moderate,Not related
+AE00408,111-009,111,2025-08-19,2025-08-23,2025-08-01,2025-08-26,72,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00409,111-010,111,2025-09-05,2025-09-11,2025-09-01,2025-09-12,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00410,111-010,111,2025-09-11,2025-09-11,2025-09-01,2025-09-12,24,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00411,111-010,111,2025-11-13,2025-12-01,2025-12-01,2025-12-03,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00412,111-010,111,2026-01-04,2026-01-29,2026-01-01,2026-02-04,144,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00413,111-010,111,2026-02-05,2026-04-18,2026-04-01,2026-04-21,72,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00414,111-010,111,2026-06-13,2026-08-06,2026-08-01,2026-08-14,192,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00415,111-011,111,2025-09-12,2025-09-12,2025-09-01,2025-09-14,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00416,111-012,111,2025-10-11,2025-10-22,2025-10-01,2025-10-25,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00417,111-012,111,2025-11-06,2025-11-15,2025-11-01,2025-11-19,96,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00418,111-014,111,2025-10-30,2025-11-01,2025-11-01,2025-11-08,168,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00419,111-014,111,2026-01-12,2026-02-09,2026-02-01,2026-02-16,168,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00420,111-014,111,2026-01-28,2026-02-09,2026-02-01,2026-02-16,168,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00421,111-014,111,2026-04-04,2026-04-07,2026-04-01,2026-04-24,408,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00422,111-016,111,2025-12-05,2025-12-13,2025-12-01,2025-12-19,144,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00423,111-016,111,2026-02-19,2026-03-15,2026-03-01,2026-03-18,72,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00424,111-016,111,2026-06-08,2026-08-10,2026-08-01,2026-08-13,72,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00425,111-021,111,2026-06-24,2026-06-30,2026-06-01,2026-07-04,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00426,111-021,111,2026-06-28,2026-06-30,2026-06-01,2026-07-04,96,N,,General disorders,Fatigue,Mild,Related
+AE00427,111-024,111,2026-08-04,2026-08-06,2026-08-01,2026-08-09,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00428,112-001,112,2025-07-06,2025-07-08,2025-07-01,2025-07-08,8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00429,112-001,112,2025-06-22,2025-07-12,2025-07-01,2025-07-12,0,N,,Vascular disorders,Hypertension,Mild,Related
+AE00430,112-001,112,2025-10-29,2026-01-21,2026-01-01,2026-01-23,48,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00431,112-002,112,2025-05-23,2025-06-02,2025-06-01,2025-06-03,24,N,,General disorders,Fatigue,Mild,Not related
+AE00432,112-002,112,2025-06-06,2025-06-12,2025-06-01,2025-06-19,168,N,,General disorders,Fatigue,Moderate,Not related
+AE00433,112-002,112,2025-07-09,2025-07-14,2025-07-01,2025-07-17,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00434,112-002,112,2025-07-23,2025-07-25,2025-07-01,2025-07-25,9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00435,112-002,112,2026-03-22,2026-03-22,2026-03-01,2026-03-22,18.1,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00436,112-004,112,2025-07-05,2025-07-12,2025-07-01,2025-07-15,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00437,112-004,112,2025-08-04,2025-08-15,2025-08-01,2025-08-17,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00438,112-005,112,2025-07-04,2025-07-05,2025-07-01,2025-07-05,2.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00439,112-005,112,2025-09-02,2025-09-02,2025-09-01,2025-09-02,8.2,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00440,112-005,112,2025-09-10,2025-09-11,2025-09-01,2025-09-15,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00441,112-005,112,2025-09-15,2025-09-16,2025-09-01,2025-09-16,2.1,Y,N,Vascular disorders,Hypotension,Severe,Not related
+AE00442,112-006,112,2025-08-19,2025-08-29,2025-08-01,2025-08-30,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00443,112-006,112,2025-10-17,2025-11-10,2025-11-01,2025-11-15,120,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00444,112-006,112,2025-11-21,2025-12-03,2025-12-01,2025-12-12,216,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00445,112-006,112,2026-02-26,2026-04-30,2026-04-01,2026-05-01,24,N,,General disorders,Oedema peripheral,Mild,Related
+AE00446,112-007,112,2025-08-28,2025-08-30,2025-08-01,2025-08-31,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00447,112-007,112,2025-08-23,2025-08-30,2025-08-01,2025-08-31,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00448,112-007,112,2025-09-07,2025-09-09,2025-09-01,2025-09-09,22.1,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00449,112-007,112,2025-09-17,2025-09-17,2025-09-01,2025-09-24,168,N,,Vascular disorders,Hypotension,Mild,Related
+AE00450,112-007,112,2025-09-24,2025-10-19,2025-10-01,2025-10-20,24,N,,Vascular disorders,Hypertension,Mild,Related
+AE00451,112-007,112,2025-11-14,2025-12-05,2025-12-01,2025-12-11,144,N,,Vascular disorders,Hypotension,Mild,Related
+AE00452,112-007,112,2026-01-13,2026-01-29,2026-01-01,2026-02-03,120,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00453,112-008,112,2026-01-05,2026-01-05,2026-01-01,2026-01-05,1.2,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00454,112-008,112,2026-01-25,2026-01-26,2026-01-01,2026-01-26,12.7,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00455,112-008,112,2026-03-28,2026-03-28,2026-03-01,2026-03-28,1.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00456,112-008,112,2026-06-21,2026-09-07,2026-09-01,2026-09-14,168,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00457,112-008,112,2026-07-15,2026-09-07,2026-09-01,2026-09-14,168,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00458,112-009,112,2026-01-23,2026-01-25,2026-01-01,2026-01-27,48,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00459,112-009,112,2026-03-02,2026-03-12,2026-03-01,2026-03-17,120,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00460,112-009,112,2026-03-28,2026-04-06,2026-04-01,2026-04-07,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00461,112-009,112,2026-03-16,2026-04-06,2026-04-01,2026-04-07,24,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00462,112-009,112,2026-04-08,2026-04-30,2026-04-01,2026-05-07,168,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00463,112-010,112,2026-02-06,2026-02-06,2026-02-01,2026-02-06,1.4,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00464,112-010,112,2026-03-03,2026-03-12,2026-03-01,2026-03-15,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00465,112-010,112,2026-02-23,2026-03-12,2026-03-01,2026-03-15,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00466,112-010,112,2026-03-08,2026-03-12,2026-03-01,2026-03-15,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00467,112-010,112,2026-04-09,2026-04-16,2026-04-01,2026-04-17,24,N,,General disorders,Oedema peripheral,Severe,Related
+AE00468,112-010,112,2026-05-10,2026-05-15,2026-05-01,2026-05-17,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00469,112-010,112,2026-05-16,2026-07-07,2026-07-01,2026-07-09,48,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00470,112-012,112,2026-04-03,2026-04-03,2026-04-01,2026-04-03,3.5,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00471,112-013,112,2026-07-03,2026-07-12,2026-07-01,2026-07-14,48,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00472,112-013,112,2026-08-11,2026-08-17,2026-08-01,2026-08-17,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00473,112-013,112,2026-08-01,2026-08-17,2026-08-01,2026-08-17,0,N,,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE00474,112-013,112,2026-08-23,2026-09-06,2026-09-01,2026-09-06,0,N,,General disorders,Fatigue,Mild,Not related
+AE00475,112-014,112,2026-06-13,2026-06-25,2026-06-01,2026-06-28,72,N,,General disorders,Fatigue,Moderate,Not related
+AE00476,112-014,112,2026-06-27,2026-07-07,2026-07-01,2026-07-08,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00477,112-014,112,2026-09-16,2026-09-23,2026-09-01,2026-09-28,120,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00478,112-014,112,2026-09-14,2026-09-23,2026-09-01,2026-09-28,120,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00479,112-016,112,2026-08-24,2026-09-02,2026-09-01,2026-09-04,48,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00480,112-017,112,2026-10-02,2026-10-07,2026-10-01,2026-10-08,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00481,112-017,112,2026-09-26,2026-10-07,2026-10-01,2026-10-08,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00482,113-001,113,2025-09-19,2025-10-29,2025-10-01,2025-11-05,168,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00483,113-002,113,2025-09-03,2025-09-07,2025-09-01,2025-09-07,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00484,113-002,113,2025-12-11,2025-12-12,2025-12-01,2025-12-15,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00485,113-002,113,2026-01-16,2026-02-10,2026-02-01,2026-02-12,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00486,113-002,113,2026-06-01,2026-08-18,2026-08-01,2026-08-23,120,N,,Vascular disorders,Hypotension,Mild,Related
+AE00487,113-003,113,2026-08-13,2026-09-11,2026-09-01,2026-09-12,24,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00488,113-006,113,2025-11-04,2025-11-06,2025-11-01,2025-11-06,6.4,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00489,113-009,113,2026-05-05,2026-05-08,2026-05-01,2026-05-09,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00490,113-010,113,2026-06-25,2026-07-04,2026-07-01,2026-07-06,48,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00491,113-010,113,2026-07-06,2026-07-30,2026-07-01,2026-08-02,72,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00492,113-011,113,2026-07-12,2026-07-12,2026-07-01,2026-07-12,14.7,Y,N,Infections and infestations,Catheter site infection,Severe,Related
+AE00493,114-001,114,2025-03-21,2025-04-05,2025-04-01,2025-04-10,120,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00494,114-001,114,2025-05-15,2025-05-27,2025-05-01,2025-05-27,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00495,114-001,114,2025-07-02,2025-07-03,2025-07-01,2025-07-03,3.6,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00496,114-002,114,2025-06-17,2025-06-24,2025-06-01,2025-06-26,48,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00497,114-003,114,2025-10-30,2025-12-07,2025-12-01,2025-12-12,120,N,,General disorders,Oedema peripheral,Mild,Related
+AE00498,114-003,114,2025-10-12,2025-12-07,2025-12-01,2025-12-12,120,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00499,114-004,114,2025-05-03,2025-05-07,2025-05-01,2025-05-10,72,N,,General disorders,Fatigue,Mild,Related
+AE00500,114-004,114,2025-07-28,2025-09-26,2025-09-01,2025-10-03,168,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00501,114-006,114,2025-04-20,2025-04-29,2025-04-01,2025-05-04,120,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00502,114-006,114,2025-05-08,2025-05-19,2025-05-01,2025-05-22,72,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00503,114-006,114,2025-07-20,2025-08-10,2025-08-01,2025-08-13,72,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00504,114-006,114,2025-09-12,2025-10-04,2025-10-01,2025-10-10,144,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00505,114-010,114,2025-07-25,2025-08-09,2025-08-01,2025-08-10,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00506,114-011,114,2025-10-21,2025-11-12,2025-11-01,2025-11-14,48,N,,Vascular disorders,Hypertension,Severe,Related
+AE00507,114-013,114,2025-11-17,2025-11-29,2025-11-01,2025-12-04,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00508,114-013,114,2025-12-04,2025-12-23,2025-12-01,2025-12-24,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00509,114-013,114,2026-01-06,2026-01-23,2026-01-01,2026-01-24,24,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00510,114-016,114,2025-11-27,2025-11-28,2025-11-01,2025-11-29,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00511,114-016,114,2026-05-12,2026-07-07,2026-07-01,2026-07-08,24,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00512,114-018,114,2026-03-05,2026-03-07,2026-03-01,2026-03-08,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00513,114-020,114,2026-05-14,2026-05-16,2026-05-01,2026-05-21,120,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00514,114-022,114,2026-06-24,2026-08-11,2026-08-01,2026-08-13,48,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00515,114-023,114,2026-02-25,2026-03-05,2026-03-01,2026-03-08,72,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00516,114-023,114,2026-05-12,2026-05-12,2026-05-01,2026-05-13,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00517,114-023,114,2026-05-14,2026-06-11,2026-06-01,2026-06-15,96,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00518,114-023,114,2026-10-14,2026-10-23,2026-10-01,2026-10-24,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00519,114-024,114,2026-03-05,2026-03-12,2026-03-01,2026-03-15,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00520,114-025,114,2026-05-05,2026-05-30,2026-05-01,2026-05-31,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00521,114-026,114,2026-03-24,2026-03-26,2026-03-01,2026-03-29,72,N,,Infections and infestations,Peritonitis,Severe,Related
+AE00522,114-026,114,2026-05-01,2026-05-07,2026-05-01,2026-05-09,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00523,114-026,114,2026-05-17,2026-05-17,2026-05-01,2026-05-17,3,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00524,114-026,114,2026-06-03,2026-07-01,2026-07-01,2026-07-04,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00525,114-027,114,2026-04-09,2026-04-16,2026-04-01,2026-04-17,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00526,114-027,114,2026-04-15,2026-04-16,2026-04-01,2026-04-17,24,N,,Vascular disorders,Hypertension,Mild,Related
+AE00527,114-028,114,2026-04-22,2026-04-24,2026-04-01,2026-04-27,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00528,114-028,114,2026-07-09,2026-07-09,2026-07-01,2026-07-09,14.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00529,114-028,114,2026-09-10,2026-09-10,2026-09-01,2026-09-16,144,N,,General disorders,Fatigue,Mild,Not related
+AE00530,114-029,114,2026-04-28,2026-06-01,2026-06-01,2026-06-06,120,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00531,114-029,114,2026-06-04,2026-06-05,2026-06-01,2026-06-06,37.2,Y,Y,Infections and infestations,Peritonitis,Severe,Not related
+AE00532,114-029,114,2026-08-13,2026-09-12,2026-09-01,2026-09-14,48,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00533,114-033,114,2026-06-02,2026-06-14,2026-06-01,2026-06-17,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00534,114-033,114,2026-07-23,2026-07-27,2026-07-01,2026-07-31,96,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00535,114-033,114,2026-09-16,2026-09-24,2026-09-01,2026-09-25,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00536,114-035,114,2026-07-18,2026-08-01,2026-08-01,2026-08-04,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00537,114-035,114,2026-09-23,2026-09-24,2026-09-01,2026-09-24,3.7,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00538,114-035,114,2026-09-22,2026-09-22,2026-09-01,2026-09-22,2.6,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00539,114-036,114,2026-09-08,2026-09-09,2026-09-01,2026-09-10,24,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00540,114-036,114,2026-09-28,2026-10-07,2026-10-01,2026-10-15,192,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00541,201-002,201,2025-05-14,2025-05-29,2025-05-01,2025-05-31,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00542,201-002,201,2025-07-10,2025-07-31,2025-07-01,2025-08-02,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00543,201-002,201,2025-11-05,2025-12-15,2025-12-01,2025-12-15,0,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00544,201-003,201,2025-07-02,2025-07-12,2025-07-01,2025-07-12,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00545,201-004,201,2025-11-24,2025-11-24,2025-11-01,2025-11-24,10.4,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00546,201-005,201,2025-06-26,2025-07-09,2025-07-01,2025-07-13,96,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00547,201-006,201,2025-12-03,2025-12-24,2025-12-01,2025-12-25,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00548,201-007,201,2025-12-27,2025-12-31,2025-12-01,2026-01-03,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00549,201-009,201,2026-03-20,2026-04-04,2026-04-01,2026-04-05,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00550,201-009,201,2026-04-17,2026-04-18,2026-04-01,2026-04-19,24,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00551,201-010,201,2026-04-16,2026-04-17,2026-04-01,2026-04-21,96,N,,General disorders,Fatigue,Severe,Not related
+AE00552,201-010,201,2026-04-25,2026-05-29,2026-05-01,2026-06-03,120,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00553,201-013,201,2026-04-12,2026-04-14,2026-04-01,2026-04-15,34.8,Y,Y,Infections and infestations,Peritonitis,Severe,Not related
+AE00554,201-013,201,2026-06-23,2026-08-03,2026-08-01,2026-08-06,72,N,,General disorders,Fatigue,Mild,Related
+AE00555,201-014,201,2026-05-05,2026-05-05,2026-05-01,2026-05-09,96,N,,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE00556,202-002,202,2025-06-06,2025-06-30,2025-06-01,2025-07-07,168,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00557,202-002,202,2025-10-12,2025-11-15,2025-11-01,2025-11-22,168,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00558,202-006,202,2025-04-05,2025-04-05,2025-04-01,2025-04-10,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00559,202-006,202,2025-05-08,2025-05-15,2025-05-01,2025-05-21,144,N,,General disorders,Oedema peripheral,Mild,Related
+AE00560,202-007,202,2025-06-12,2025-06-25,2025-06-01,2025-06-27,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00561,202-007,202,2025-07-23,2025-08-03,2025-08-01,2025-08-05,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00562,202-008,202,2025-05-23,2025-05-30,2025-05-01,2025-06-04,120,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00563,202-008,202,2025-06-10,2025-06-16,2025-06-01,2025-06-20,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00564,202-009,202,2025-04-12,2025-04-24,2025-04-01,2025-04-25,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00565,202-009,202,2025-05-31,2025-06-01,2025-06-01,2025-06-03,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00566,202-010,202,2026-01-14,2026-01-15,2026-01-01,2026-02-02,432,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00567,202-012,202,2025-09-26,2025-10-30,2025-10-01,2025-11-07,192,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00568,202-012,202,2026-01-06,2026-01-12,2026-01-01,2026-01-14,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00569,202-012,202,2026-05-13,2026-07-25,2026-07-01,2026-08-03,216,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00570,202-014,202,2025-10-04,2025-10-09,2025-10-01,2025-10-11,48,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00571,202-014,202,2026-02-10,2026-02-23,2026-02-01,2026-03-07,288,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00572,202-015,202,2025-12-08,2025-12-08,2025-12-01,2025-12-10,57.3,Y,Y,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00573,202-017,202,2026-02-13,2026-02-22,2026-02-01,2026-02-24,48,N,,Vascular disorders,Hypotension,Mild,Related
+AE00574,202-017,202,2026-05-07,2026-05-19,2026-05-01,2026-05-31,288,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00575,202-017,202,2026-06-20,2026-08-21,2026-08-01,2026-08-24,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00576,202-018,202,2026-02-25,2026-03-04,2026-03-01,2026-03-13,216,N,,General disorders,Fatigue,Mild,Related
+AE00577,202-018,202,2026-03-13,2026-03-31,2026-03-01,2026-04-11,264,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00578,202-018,202,2026-06-19,2026-07-02,2026-07-01,2026-07-22,480,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00579,202-021,202,2026-04-13,2026-04-14,2026-04-01,2026-04-14,0,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00580,202-021,202,2026-07-09,2026-07-17,2026-07-01,2026-07-19,48,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00581,202-024,202,2026-06-16,2026-06-19,2026-06-01,2026-06-24,120,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00582,202-024,202,2026-08-18,2026-09-01,2026-09-01,2026-09-07,144,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00583,202-026,202,2026-07-22,2026-07-24,2026-07-01,2026-07-24,16,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00584,202-026,202,2026-09-27,2026-10-11,2026-10-01,2026-10-12,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00585,202-029,202,2026-08-27,2026-09-03,2026-09-01,2026-09-14,264,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00586,202-030,202,2026-09-10,2026-09-10,2026-09-01,2026-09-11,25.3,Y,Y,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00587,202-032,202,2026-09-29,2026-10-13,2026-10-01,2026-10-25,288,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00588,203-001,203,2025-05-16,2025-05-19,2025-05-01,2025-05-19,0,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00589,203-001,203,2025-06-14,2025-06-30,2025-06-01,2025-07-01,24,N,,General disorders,Fatigue,Moderate,Not related
+AE00590,203-002,203,2025-08-13,2025-09-05,2025-09-01,2025-09-05,0,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00591,203-003,203,2026-04-09,2026-06-11,2026-06-01,2026-06-20,216,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00592,203-003,203,2026-03-29,2026-06-11,2026-06-01,2026-06-20,216,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00593,203-006,203,2025-08-13,2025-08-19,2025-08-01,2025-08-25,144,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00594,203-006,203,2025-09-03,2025-09-05,2025-09-01,2025-09-09,96,N,,Vascular disorders,Hypertension,Severe,Not related
+AE00595,203-006,203,2026-01-10,2026-01-12,2026-01-01,2026-01-12,17.6,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00596,203-006,203,2026-04-26,2026-04-28,2026-04-01,2026-04-28,20.9,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00597,203-008,203,2025-09-30,2025-10-29,2025-10-01,2025-11-11,312,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00598,203-008,203,2025-12-18,2026-01-16,2026-01-01,2026-01-16,0,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00599,203-009,203,2025-09-20,2025-09-27,2025-09-01,2025-09-30,72,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00600,203-009,203,2026-06-03,2026-06-03,2026-06-01,2026-06-03,15.5,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00601,203-011,203,2025-11-07,2025-11-08,2025-11-01,2025-11-11,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00602,203-011,203,2026-10-01,2026-10-06,2026-10-01,2026-10-07,24,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00603,203-012,203,2025-11-21,2025-11-29,2025-11-01,2025-12-02,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00604,203-012,203,2025-11-29,2025-11-29,2025-11-01,2025-11-29,7.5,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00605,203-012,203,2026-03-02,2026-04-19,2026-04-01,2026-04-23,96,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00606,203-012,203,2026-10-13,2026-10-27,2026-10-01,2026-10-28,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00607,203-015,203,2025-12-29,2026-01-08,2026-01-01,2026-01-10,48,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00608,203-015,203,2026-01-02,2026-01-08,2026-01-01,2026-01-10,48,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00609,203-015,203,2026-02-23,2026-03-17,2026-03-01,2026-03-18,24,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00610,203-015,203,2026-04-12,2026-04-12,2026-04-01,2026-04-20,192,N,,General disorders,Fatigue,Moderate,Not related
+AE00611,203-019,203,2026-02-03,2026-02-15,2026-02-01,2026-02-16,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00612,203-020,203,2026-03-30,2026-04-02,2026-04-01,2026-04-04,48,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00613,203-020,203,2026-04-28,2026-05-06,2026-05-01,2026-05-08,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00614,203-020,203,2026-05-13,2026-05-25,2026-05-01,2026-05-26,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00615,203-020,203,2026-05-13,2026-05-25,2026-05-01,2026-05-26,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00616,203-021,203,2026-07-14,2026-08-08,2026-08-01,2026-08-13,120,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00617,203-021,203,2026-08-07,2026-08-08,2026-08-01,2026-08-13,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00618,203-022,203,2026-04-03,2026-05-01,2026-05-01,2026-05-04,72,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00619,203-022,203,2026-05-10,2026-05-27,2026-05-01,2026-06-02,144,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00620,203-022,203,2026-07-09,2026-08-15,2026-08-01,2026-08-17,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00621,203-023,203,2026-06-15,2026-07-08,2026-07-01,2026-07-09,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00622,203-023,203,2026-06-29,2026-07-08,2026-07-01,2026-07-09,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00623,203-024,203,2026-04-15,2026-04-26,2026-04-01,2026-05-02,144,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00624,203-024,203,2026-06-22,2026-07-05,2026-07-01,2026-07-08,72,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00625,203-028,203,2026-07-19,2026-08-06,2026-08-01,2026-08-07,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00626,203-030,203,2026-09-19,2026-10-10,2026-10-01,2026-10-16,144,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00627,203-031,203,2026-08-19,2026-09-03,2026-09-01,2026-09-03,0,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00628,203-031,203,2026-09-02,2026-09-03,2026-09-01,2026-09-03,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00629,203-031,203,2026-09-10,2026-10-01,2026-10-01,2026-10-06,120,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00630,203-032,203,2026-08-12,2026-08-18,2026-08-01,2026-08-21,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00631,203-032,203,2026-09-03,2026-09-04,2026-09-01,2026-09-08,96,N,,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE00632,204-001,204,2025-07-03,2025-08-15,2025-08-01,2025-08-20,120,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00633,204-004,204,2025-02-25,2025-03-25,2025-03-01,2025-03-25,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00634,204-008,204,2025-05-01,2025-05-11,2025-05-01,2025-05-13,48,N,,General disorders,Fatigue,Mild,Related
+AE00635,204-008,204,2025-06-24,2025-07-05,2025-07-01,2025-07-09,96,N,,Vascular disorders,Hypotension,Moderate,Related
+AE00636,204-009,204,2025-05-06,2025-06-01,2025-06-01,2025-06-15,336,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00637,204-012,204,2026-02-01,2026-05-13,2026-05-01,2026-05-14,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00638,204-016,204,2025-09-01,2025-09-16,2025-09-01,2025-09-19,72,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00639,204-016,204,2026-05-10,2026-07-16,2026-07-01,2026-07-19,72,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00640,204-020,204,2026-02-19,2026-04-05,2026-04-01,2026-04-11,144,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00641,204-021,204,2025-09-18,2025-09-30,2025-09-01,2025-10-06,144,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00642,204-021,204,2026-03-20,2026-04-17,2026-04-01,2026-04-19,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00643,204-026,204,2025-11-11,2025-11-22,2025-11-01,2025-12-11,456,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00644,204-027,204,2025-11-08,2025-11-20,2025-11-01,2025-11-27,168,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00645,204-030,204,2026-01-21,2026-01-23,2026-01-01,2026-01-25,48,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00646,204-030,204,2026-02-18,2026-03-17,2026-03-01,2026-03-18,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00647,204-033,204,2026-03-23,2026-03-25,2026-03-01,2026-03-25,0,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00648,204-037,204,2026-07-04,2026-07-06,2026-07-01,2026-07-09,72,N,,General disorders,Fatigue,Mild,Not related
+AE00649,204-038,204,2026-06-27,2026-07-24,2026-07-01,2026-07-25,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00650,204-038,204,2026-09-14,2026-09-16,2026-09-01,2026-09-16,4.3,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00651,204-043,204,2026-08-24,2026-09-28,2026-09-01,2026-10-01,72,N,,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE00652,205-001,205,2026-03-25,2026-05-07,2026-05-01,2026-05-10,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00653,205-002,205,2025-06-03,2025-06-05,2025-06-01,2025-06-05,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00654,205-002,205,2025-08-10,2025-08-20,2025-08-01,2025-08-22,48,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00655,205-002,205,2025-12-26,2026-01-26,2026-01-01,2026-01-27,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00656,205-003,205,2025-07-15,2025-07-22,2025-07-01,2025-07-24,48,N,,General disorders,Fatigue,Severe,Not related
+AE00657,205-003,205,2025-07-02,2025-07-22,2025-07-01,2025-07-24,48,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00658,205-003,205,2026-04-24,2026-05-19,2026-05-01,2026-05-24,120,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00659,205-004,205,2025-12-21,2026-02-06,2026-02-01,2026-02-07,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00660,205-009,205,2025-07-28,2025-07-29,2025-07-01,2025-07-30,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00661,205-009,205,2025-08-04,2025-09-11,2025-09-01,2025-09-12,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00662,205-009,205,2025-10-13,2025-11-10,2025-11-01,2025-11-11,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00663,205-009,205,2025-12-19,2026-01-01,2026-01-01,2026-01-03,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00664,205-011,205,2025-09-23,2025-10-05,2025-10-01,2025-10-07,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00665,205-015,205,2025-11-27,2025-11-27,2025-11-01,2025-11-28,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00666,205-015,205,2026-01-17,2026-01-22,2026-01-01,2026-01-30,192,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00667,205-016,205,2026-03-02,2026-03-24,2026-03-01,2026-03-26,48,N,,General disorders,Oedema peripheral,Mild,Related
+AE00668,205-016,205,2026-04-27,2026-05-19,2026-05-01,2026-05-20,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00669,205-017,205,2025-12-31,2026-01-09,2026-01-01,2026-01-11,48,N,,General disorders,Fatigue,Mild,Not related
+AE00670,205-017,205,2026-01-22,2026-02-11,2026-02-01,2026-02-15,96,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00671,205-018,205,2026-01-31,2026-02-01,2026-02-01,2026-02-02,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00672,205-019,205,2026-01-24,2026-02-06,2026-02-01,2026-02-10,96,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00673,205-019,205,2026-02-25,2026-03-04,2026-03-01,2026-03-05,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00674,205-024,205,2026-03-18,2026-03-27,2026-03-01,2026-03-28,24,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00675,205-024,205,2026-04-24,2026-04-25,2026-04-01,2026-04-26,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00676,205-024,205,2026-05-24,2026-05-25,2026-05-01,2026-05-27,48,N,,Vascular disorders,Hypertension,Mild,Related
+AE00677,205-025,205,2026-03-31,2026-04-13,2026-04-01,2026-04-18,120,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00678,205-025,205,2026-04-15,2026-05-05,2026-05-01,2026-05-09,96,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00679,205-026,205,2026-07-10,2026-07-10,2026-07-01,2026-07-10,18,Y,N,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE00680,205-027,205,2026-04-27,2026-05-08,2026-05-01,2026-05-09,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00681,205-027,205,2026-05-26,2026-06-06,2026-06-01,2026-06-07,24,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00682,205-027,205,2026-07-14,2026-07-29,2026-07-01,2026-07-29,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00683,205-030,205,2026-05-04,2026-05-14,2026-05-01,2026-05-20,144,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00684,205-031,205,2026-04-25,2026-04-30,2026-04-01,2026-05-06,144,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00685,205-031,205,2026-04-25,2026-04-30,2026-04-01,2026-05-06,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00686,205-031,205,2026-05-08,2026-05-11,2026-05-01,2026-05-15,96,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00687,205-031,205,2026-06-30,2026-08-10,2026-08-01,2026-08-16,144,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00688,205-032,205,2026-08-25,2026-08-27,2026-08-01,2026-08-27,2.1,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00689,205-034,205,2026-06-26,2026-07-09,2026-07-01,2026-07-13,96,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00690,205-035,205,2026-07-18,2026-07-27,2026-07-01,2026-08-01,120,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00691,205-035,205,2026-08-01,2026-08-12,2026-08-01,2026-08-15,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00692,205-035,205,2026-08-01,2026-08-12,2026-08-01,2026-08-15,72,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00693,206-002,206,2025-03-14,2025-03-16,2025-03-01,2025-03-16,3.6,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00694,206-004,206,2025-04-26,2025-04-26,2025-04-01,2025-04-29,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00695,206-004,206,2025-06-13,2025-06-14,2025-06-01,2025-06-15,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00696,206-004,206,2025-11-01,2025-12-07,2025-12-01,2025-12-08,24,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00697,206-005,206,2025-03-30,2025-04-12,2025-04-01,2025-04-15,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00698,206-005,206,2025-04-04,2025-04-12,2025-04-01,2025-04-15,72,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00699,206-005,206,2025-04-26,2025-04-27,2025-04-01,2025-04-27,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00700,206-005,206,2025-06-15,2025-06-20,2025-06-01,2025-06-26,144,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00701,206-005,206,2026-03-08,2026-03-30,2026-03-01,2026-04-01,48,N,,General disorders,Fatigue,Mild,Not related
+AE00702,206-007,206,2025-10-18,2025-10-24,2025-10-01,2025-10-29,120,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00703,206-007,206,2026-02-25,2026-03-25,2026-03-01,2026-03-26,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00704,206-007,206,2026-01-11,2026-03-25,2026-03-01,2026-03-26,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00705,206-010,206,2025-10-02,2025-10-23,2025-10-01,2025-10-28,120,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00706,206-011,206,2025-09-29,2025-10-07,2025-10-01,2025-10-10,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00707,206-011,206,2025-10-28,2025-11-16,2025-11-01,2025-11-20,96,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00708,206-013,206,2026-01-19,2026-01-20,2026-01-01,2026-01-21,24,N,,Vascular disorders,Hypotension,Moderate,Related
+AE00709,206-014,206,2025-12-15,2025-12-27,2025-12-01,2025-12-29,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00710,206-014,206,2026-04-23,2026-05-21,2026-05-01,2026-05-26,120,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00711,206-014,206,2026-03-30,2026-05-21,2026-05-01,2026-05-26,120,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00712,206-015,206,2025-12-25,2026-01-08,2026-01-01,2026-01-08,0,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00713,206-015,206,2026-01-13,2026-01-21,2026-01-01,2026-01-22,24,N,,Vascular disorders,Hypertension,Severe,Related
+AE00714,206-015,206,2026-04-01,2026-04-24,2026-04-01,2026-05-14,480,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00715,206-016,206,2026-02-01,2026-02-06,2026-02-01,2026-02-09,72,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00716,206-016,206,2026-01-20,2026-02-06,2026-02-01,2026-02-09,72,N,,Vascular disorders,Hypotension,Mild,Related
+AE00717,206-016,206,2026-05-05,2026-05-05,2026-05-01,2026-05-07,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00718,206-017,206,2026-05-16,2026-05-21,2026-05-01,2026-05-26,120,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00719,206-017,206,2026-05-21,2026-05-21,2026-05-01,2026-05-26,120,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00720,206-017,206,2026-08-07,2026-09-13,2026-09-01,2026-09-17,96,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00721,206-018,206,2026-05-08,2026-05-13,2026-05-01,2026-05-19,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00722,206-018,206,2026-06-09,2026-06-13,2026-06-01,2026-06-22,216,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE00723,206-018,206,2026-06-17,2026-07-11,2026-07-01,2026-07-16,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00724,206-018,206,2026-07-05,2026-07-11,2026-07-01,2026-07-16,120,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00725,206-018,206,2026-07-12,2026-08-09,2026-08-01,2026-08-12,72,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00726,206-020,206,2026-08-15,2026-08-16,2026-08-01,2026-08-23,168,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00727,206-021,206,2026-08-30,2026-08-30,2026-08-01,2026-09-01,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00728,207-002,207,2025-04-02,2025-05-04,2025-05-01,2025-05-05,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00729,207-004,207,2025-02-04,2025-02-13,2025-02-01,2025-02-13,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE00730,207-004,207,2026-01-12,2026-01-22,2026-01-01,2026-01-23,24,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00731,207-005,207,2025-04-01,2025-04-04,2025-04-01,2025-04-08,96,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00732,207-005,207,2025-03-30,2025-04-04,2025-04-01,2025-04-08,96,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00733,207-006,207,2025-03-10,2025-03-11,2025-03-01,2025-03-12,24,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00734,207-006,207,2025-04-17,2025-05-03,2025-05-01,2025-05-04,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00735,207-006,207,2025-08-06,2026-02-13,2026-02-01,2026-02-13,0,N,,Vascular disorders,Hypotension,Mild,Related
+AE00736,207-007,207,2025-06-18,2025-06-18,2025-06-01,2025-06-19,24,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00737,207-007,207,2025-08-21,2025-08-24,2025-08-01,2025-08-26,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00738,207-007,207,2025-08-26,2025-09-22,2025-09-01,2025-09-24,48,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00739,207-010,207,2025-09-20,2025-10-04,2025-10-01,2025-10-09,120,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00740,207-010,207,2025-10-05,2025-11-01,2025-11-01,2025-11-04,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00741,207-012,207,2025-08-18,2025-08-27,2025-08-01,2025-08-29,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00742,207-012,207,2025-11-23,2025-12-02,2025-12-01,2025-12-05,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00743,207-012,207,2025-12-19,2026-01-27,2026-01-01,2026-01-28,24,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00744,207-013,207,2025-09-18,2025-10-01,2025-10-01,2025-10-02,24,N,,General disorders,Fatigue,Mild,Not related
+AE00745,207-013,207,2025-10-11,2025-10-29,2025-10-01,2025-11-02,96,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00746,207-015,207,2025-12-01,2025-12-16,2025-12-01,2025-12-18,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00747,207-015,207,2026-01-14,2026-01-15,2026-01-01,2026-01-15,1.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00748,207-016,207,2025-11-04,2025-11-15,2025-11-01,2025-11-16,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00749,207-016,207,2026-07-26,2026-08-19,2026-08-01,2026-08-21,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00750,207-018,207,2025-11-15,2025-11-25,2025-11-01,2025-11-27,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00751,207-020,207,2025-10-22,2025-10-22,2025-10-01,2025-10-22,14.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00752,207-020,207,2025-10-18,2025-10-23,2025-10-01,2025-10-24,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00753,207-020,207,2026-08-13,2026-09-27,2026-09-01,2026-09-28,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00754,207-021,207,2025-10-28,2025-11-23,2025-11-01,2025-11-24,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00755,207-021,207,2026-03-14,2026-05-30,2026-05-01,2026-06-06,168,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00756,207-024,207,2025-10-28,2025-10-31,2025-10-01,2025-11-05,120,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00757,207-024,207,2026-03-25,2026-04-07,2026-04-01,2026-04-15,192,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00758,207-024,207,2026-02-23,2026-02-25,2026-02-01,2026-02-25,11.5,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00759,207-026,207,2025-12-04,2025-12-18,2025-12-01,2025-12-22,96,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00760,207-026,207,2025-12-22,2025-12-27,2025-12-01,2025-12-28,24,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00761,207-026,207,2026-01-06,2026-01-06,2026-01-01,2026-01-06,8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00762,207-027,207,2026-02-23,2026-03-05,2026-03-01,2026-03-11,144,N,,Vascular disorders,Hypertension,Mild,Related
+AE00763,207-033,207,2026-04-06,2026-04-16,2026-04-01,2026-04-25,216,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00764,207-033,207,2026-08-05,2026-08-14,2026-08-01,2026-08-15,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00765,207-034,207,2026-05-01,2026-05-26,2026-05-01,2026-05-28,48,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00766,207-035,207,2026-04-15,2026-04-18,2026-04-01,2026-04-24,144,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00767,207-035,207,2026-07-04,2026-07-16,2026-07-01,2026-07-18,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00768,207-037,207,2026-07-07,2026-08-02,2026-08-01,2026-08-10,192,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00769,207-041,207,2026-07-07,2026-07-14,2026-07-01,2026-07-19,120,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00770,207-041,207,2026-09-04,2026-09-04,2026-09-01,2026-09-05,24,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00771,207-041,207,2026-08-14,2026-09-04,2026-09-01,2026-09-05,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00772,207-042,207,2026-08-18,2026-09-03,2026-09-01,2026-09-04,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00773,207-042,207,2026-09-05,2026-09-05,2026-09-01,2026-09-05,6.4,Y,N,Infections and infestations,Catheter site infection,Severe,Related
+AE00774,207-043,207,2026-08-07,2026-08-09,2026-08-01,2026-08-11,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00775,207-043,207,2026-10-07,2026-10-30,2026-10-01,,,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00776,207-046,207,2026-08-23,2026-08-23,2026-08-01,2026-08-23,3.2,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00777,207-046,207,2026-09-21,2026-10-10,2026-10-01,2026-10-11,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00778,207-049,207,2026-10-05,2026-10-13,2026-10-01,2026-10-16,72,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00779,207-050,207,2026-10-03,2026-10-27,2026-10-01,2026-10-29,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00780,208-001,208,2025-06-25,2025-06-25,2025-06-01,2025-06-30,120,N,,Vascular disorders,Hypotension,Mild,Related
+AE00781,208-001,208,2025-09-07,2025-09-17,2025-09-01,2025-09-19,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00782,208-001,208,2025-09-21,2025-11-03,2025-11-01,2025-11-04,24,N,,Vascular disorders,Hypertension,Mild,Related
+AE00783,208-002,208,2025-06-12,2025-06-23,2025-06-01,2025-06-25,48,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00784,208-003,208,2025-10-09,2025-10-17,2025-10-01,2025-10-21,96,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00785,208-003,208,2026-01-16,2026-02-27,2026-02-01,2026-03-03,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00786,208-005,208,2025-07-22,2025-07-29,2025-07-01,2025-07-29,0,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00787,208-005,208,2025-08-25,2025-08-25,2025-08-01,2025-08-27,48,N,,General disorders,Fatigue,Mild,Not related
+AE00788,208-005,208,2025-10-03,2025-10-22,2025-10-01,2025-10-23,24,N,,General disorders,Fatigue,Mild,Not related
+AE00789,208-006,208,2025-07-19,2025-07-25,2025-07-01,2025-07-27,48,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00790,208-006,208,2025-07-15,2025-07-25,2025-07-01,2025-07-27,48,N,,General disorders,Fatigue,Mild,Not related
+AE00791,208-006,208,2025-07-24,2025-07-25,2025-07-01,2025-07-27,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00792,208-006,208,2026-05-07,2026-07-08,2026-07-01,2026-07-10,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00793,208-007,208,2025-08-16,2025-08-18,2025-08-01,2025-08-18,0,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00794,208-007,208,2025-09-04,2025-09-06,2025-09-01,2025-09-06,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00795,208-008,208,2025-09-23,2025-09-24,2025-09-01,2025-09-27,72,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00796,208-008,208,2025-10-20,2025-10-24,2025-10-01,2025-10-27,72,N,,Vascular disorders,Hypotension,Severe,Related
+AE00797,208-008,208,2025-10-31,2025-11-19,2025-11-01,2025-11-20,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00798,208-008,208,2026-01-04,2026-02-15,2026-02-01,2026-02-15,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE00799,208-009,208,2025-10-17,2025-10-19,2025-10-01,2025-10-20,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00800,208-009,208,2026-01-29,2026-02-17,2026-02-01,2026-02-17,0,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00801,208-013,208,2025-11-06,2025-11-06,2025-11-01,2025-11-08,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00802,208-013,208,2025-11-01,2025-11-02,2025-11-01,2025-11-02,2.6,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE00803,208-013,208,2025-12-18,2025-12-24,2025-12-01,2025-12-29,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00804,208-013,208,2026-05-18,2026-07-02,2026-07-01,2026-07-02,0,N,,General disorders,Oedema peripheral,Mild,Related
+AE00805,208-014,208,2026-01-06,2026-01-16,2026-01-01,2026-01-27,264,N,,Vascular disorders,Hypotension,Mild,Related
+AE00806,208-014,208,2026-03-12,2026-04-12,2026-04-01,2026-04-16,96,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00807,208-014,208,2026-05-28,2026-07-12,2026-07-01,2026-07-17,120,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00808,208-014,208,2026-09-09,2026-10-24,2026-10-01,2026-10-25,24,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00809,208-016,208,2025-12-22,2025-12-26,2025-12-01,2025-12-27,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00810,208-016,208,2025-12-28,2026-01-23,2026-01-01,2026-01-25,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00811,208-016,208,2026-02-11,2026-02-17,2026-02-01,2026-02-18,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00812,208-016,208,2026-02-03,2026-02-17,2026-02-01,2026-02-18,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00813,208-016,208,2026-02-14,2026-02-17,2026-02-01,2026-02-18,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00814,208-016,208,2026-03-20,2026-03-22,2026-03-01,2026-03-22,6.7,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00815,208-016,208,2026-05-02,2026-05-02,2026-05-01,2026-05-02,1.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00816,208-017,208,2026-02-23,2026-03-02,2026-03-01,2026-03-03,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00817,208-021,208,2026-03-09,2026-03-11,2026-03-01,2026-03-11,1.6,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00818,208-024,208,2026-07-09,2026-08-13,2026-08-01,2026-08-17,96,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00819,208-025,208,2026-05-05,2026-05-09,2026-05-01,2026-05-12,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00820,208-026,208,2026-08-09,2026-08-30,2026-08-01,2026-08-31,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00821,208-028,208,2026-07-08,2026-07-25,2026-07-01,2026-07-28,72,N,,General disorders,Fatigue,Moderate,Not related
+AE00822,208-028,208,2026-07-24,2026-07-25,2026-07-01,2026-07-28,72,N,,General disorders,Fatigue,Moderate,Not related
+AE00823,208-028,208,2026-07-16,2026-07-25,2026-07-01,2026-07-28,72,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00824,208-028,208,2026-07-24,2026-07-25,2026-07-01,2026-07-28,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00825,208-030,208,2026-07-21,2026-07-24,2026-07-01,2026-07-25,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00826,208-030,208,2026-07-14,2026-07-24,2026-07-01,2026-07-25,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00827,208-030,208,2026-07-22,2026-07-24,2026-07-01,2026-07-25,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00828,208-030,208,2026-08-08,2026-09-03,2026-09-01,2026-09-05,48,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00829,208-030,208,2026-08-19,2026-09-03,2026-09-01,2026-09-05,48,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00830,208-030,208,2026-09-25,2026-09-28,2026-09-01,2026-10-01,72,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00831,208-032,208,2026-09-02,2026-09-04,2026-09-01,2026-09-05,24,N,,General disorders,Oedema peripheral,Severe,Related
+AE00832,208-032,208,2026-08-30,2026-09-04,2026-09-01,2026-09-05,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00833,208-032,208,2026-10-06,2026-10-18,2026-10-01,2026-10-19,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00834,209-002,209,2025-10-09,2025-10-27,2025-10-01,2025-10-28,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00835,209-002,209,2026-02-21,2026-03-15,2026-03-01,2026-03-16,24,N,,General disorders,Fatigue,Moderate,Related
+AE00836,209-003,209,2025-07-26,2025-08-08,2025-08-01,2025-08-10,48,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00837,209-003,209,2025-08-05,2025-08-08,2025-08-01,2025-08-10,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00838,209-004,209,2025-11-12,2025-11-12,2025-11-01,2025-11-19,168,N,,General disorders,Oedema peripheral,Mild,Related
+AE00839,209-004,209,2025-11-21,2025-12-05,2025-12-01,2025-12-06,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00840,209-005,209,2025-10-15,2025-10-27,2025-10-01,2025-10-30,72,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00841,209-005,209,2026-04-03,2026-06-24,2026-06-01,2026-06-26,48,N,,General disorders,Fatigue,Moderate,Not related
+AE00842,209-006,209,2026-02-17,2026-02-27,2026-02-01,2026-03-08,216,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00843,209-006,209,2026-03-27,2026-04-01,2026-04-01,2026-04-03,48,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE00844,209-009,209,2026-03-15,2026-04-11,2026-04-01,2026-04-20,216,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00845,209-011,209,2026-03-29,2026-04-05,2026-04-01,2026-04-07,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00846,209-011,209,2026-06-26,2026-07-29,2026-07-01,2026-08-03,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00847,209-012,209,2026-05-06,2026-05-11,2026-05-01,2026-05-13,48,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00848,209-012,209,2026-05-22,2026-05-22,2026-05-01,2026-05-23,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00849,209-014,209,2026-05-09,2026-05-21,2026-05-01,2026-05-25,96,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00850,209-014,209,2026-05-24,2026-06-04,2026-06-01,2026-06-07,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00851,209-015,209,2026-06-11,2026-06-15,2026-06-01,2026-06-15,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00852,209-015,209,2026-06-17,2026-06-28,2026-06-01,2026-06-30,48,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00853,209-015,209,2026-06-19,2026-06-28,2026-06-01,2026-06-30,48,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00854,209-015,209,2026-06-30,2026-07-22,2026-07-01,2026-07-23,24,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00855,209-015,209,2026-09-21,2026-09-23,2026-09-01,2026-09-27,96,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00856,209-015,209,2026-08-29,2026-09-23,2026-09-01,2026-09-27,96,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00857,209-015,209,2026-08-30,2026-09-23,2026-09-01,2026-09-27,96,N,,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE00858,209-016,209,2026-09-04,2026-09-12,2026-09-01,2026-09-19,168,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00859,209-017,209,2026-08-28,2026-08-31,2026-08-01,2026-09-05,120,N,,General disorders,Fatigue,Mild,Related
+AE00860,209-017,209,2026-08-27,2026-08-31,2026-08-01,2026-09-05,120,N,,General disorders,Fatigue,Mild,Not related
+AE00861,209-017,209,2026-09-03,2026-09-24,2026-09-01,2026-09-28,96,N,,General disorders,Oedema peripheral,Mild,Related
+AE00862,209-018,209,2026-08-08,2026-08-18,2026-08-01,2026-08-21,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE00863,209-018,209,2026-08-17,2026-08-18,2026-08-01,2026-08-18,15.8,Y,N,Vascular disorders,Hypertension,Severe,Not related
+AE00864,209-019,209,2026-09-13,2026-09-29,2026-09-01,2026-10-01,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00865,210-001,210,2025-05-06,2025-05-06,2025-05-01,2025-05-06,17,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00866,210-001,210,2025-07-30,2025-08-26,2025-08-01,2025-08-27,24,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00867,210-003,210,2025-05-30,2025-05-31,2025-05-01,2025-06-01,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00868,210-003,210,2025-05-31,2025-05-31,2025-05-01,2025-06-01,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00869,210-003,210,2025-11-03,2025-11-05,2025-11-01,2025-11-05,3.9,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00870,210-007,210,2025-09-10,2025-09-13,2025-09-01,2025-09-16,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00871,210-008,210,2025-06-19,2025-06-21,2025-06-01,2025-07-01,240,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00872,210-008,210,2025-09-03,2025-09-25,2025-09-01,2025-09-28,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00873,210-008,210,2025-09-26,2025-11-20,2025-11-01,2025-11-22,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE00874,210-010,210,2026-04-18,2026-06-02,2026-06-01,2026-06-03,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00875,210-011,210,2025-07-15,2025-07-19,2025-07-01,2025-07-22,72,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00876,210-011,210,2025-08-22,2025-08-22,2025-08-01,2025-08-22,8.5,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00877,210-011,210,2025-10-06,2025-10-15,2025-10-01,2025-10-18,72,N,,Vascular disorders,Hypertension,Mild,Related
+AE00878,210-011,210,2025-10-30,2025-12-03,2025-12-01,2025-12-09,144,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00879,210-011,210,2025-11-10,2025-12-03,2025-12-01,2025-12-09,144,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00880,210-012,210,2025-07-11,2025-07-12,2025-07-01,2025-07-13,24,N,,Vascular disorders,Hypertension,Moderate,Related
+AE00881,210-013,210,2025-12-07,2025-12-19,2025-12-01,2025-12-21,48,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00882,210-013,210,2026-01-26,2026-03-01,2026-03-01,2026-03-02,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00883,210-018,210,2025-08-17,2025-08-20,2025-08-01,2025-08-22,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE00884,210-018,210,2025-10-31,2025-11-09,2025-11-01,2025-11-09,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE00885,210-019,210,2025-08-25,2025-08-25,2025-08-01,2025-08-27,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00886,210-019,210,2025-08-22,2025-08-25,2025-08-01,2025-08-27,48,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE00887,210-019,210,2025-10-30,2025-11-04,2025-11-01,2025-11-05,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE00888,210-019,210,2025-11-24,2025-12-02,2025-12-01,2025-12-02,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00889,210-019,210,2025-11-06,2025-12-02,2025-12-01,2025-12-02,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00890,210-023,210,2026-03-02,2026-05-10,2026-05-01,2026-05-12,48,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE00891,210-024,210,2025-10-20,2025-10-23,2025-10-01,2025-10-26,72,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00892,210-024,210,2026-08-06,2026-09-28,2026-09-01,2026-09-29,24,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00893,210-025,210,2025-12-12,2025-12-14,2025-12-01,2025-12-14,17.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00894,210-025,210,2026-01-03,2026-01-12,2026-01-01,2026-01-13,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00895,210-026,210,2025-10-03,2025-10-12,2025-10-01,2025-10-13,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00896,210-026,210,2025-10-29,2025-10-29,2025-10-01,2025-11-01,72,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00897,210-026,210,2026-07-10,2026-09-25,2026-09-01,2026-09-26,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00898,210-027,210,2025-10-04,2025-10-04,2025-10-01,2025-10-04,4.5,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00899,210-027,210,2025-12-11,2025-12-18,2025-12-01,2025-12-22,96,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00900,210-028,210,2025-11-17,2025-12-07,2025-12-01,2025-12-12,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00901,210-028,210,2025-11-19,2025-12-07,2025-12-01,2025-12-12,120,N,,General disorders,Fatigue,Moderate,Not related
+AE00902,210-028,210,2026-03-11,2026-04-10,2026-04-01,2026-04-13,72,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00903,210-030,210,2025-11-30,2025-12-21,2025-12-01,2025-12-22,24,N,,General disorders,Fatigue,Mild,Not related
+AE00904,210-034,210,2026-01-31,2026-02-04,2026-02-01,2026-02-04,0,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00905,210-034,210,2026-02-03,2026-02-04,2026-02-01,2026-02-04,0,N,,Vascular disorders,Hypertension,Severe,Not related
+AE00906,210-034,210,2026-02-23,2026-03-08,2026-03-01,2026-03-12,96,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00907,210-036,210,2026-01-25,2026-01-25,2026-01-01,2026-01-25,12.3,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE00908,210-036,210,2026-04-13,2026-04-13,2026-04-01,2026-04-13,7.7,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00909,210-036,210,2026-05-08,2026-06-12,2026-06-01,2026-06-13,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00910,210-036,210,2026-05-19,2026-05-21,2026-05-01,2026-05-21,7.7,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00911,210-037,210,2026-02-12,2026-03-02,2026-03-01,2026-03-02,0,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00912,210-037,210,2026-02-19,2026-03-02,2026-03-01,2026-03-02,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00913,210-041,210,2026-07-12,2026-08-07,2026-08-01,2026-08-07,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00914,210-046,210,2026-05-11,2026-05-13,2026-05-01,2026-05-17,96,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00915,210-046,210,2026-06-01,2026-06-06,2026-06-01,2026-06-07,24,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00916,210-048,210,2026-08-31,2026-09-11,2026-09-01,2026-09-12,24,N,,Gastrointestinal disorders,Nausea,Severe,Related
+AE00917,210-049,210,2026-06-02,2026-06-08,2026-06-01,2026-06-09,24,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00918,210-049,210,2026-06-23,2026-06-23,2026-06-01,2026-06-27,96,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00919,210-050,210,2026-06-19,2026-06-26,2026-06-01,2026-06-28,48,N,,General disorders,Oedema peripheral,Mild,Related
+AE00920,210-050,210,2026-08-12,2026-08-28,2026-08-01,2026-08-30,48,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00921,210-051,210,2026-06-21,2026-07-03,2026-07-01,2026-07-03,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00922,210-051,210,2026-07-09,2026-07-18,2026-07-01,2026-07-20,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00923,210-051,210,2026-07-26,2026-07-26,2026-07-01,2026-07-26,2.3,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE00924,210-060,210,2026-07-30,2026-07-31,2026-07-01,2026-07-31,17.5,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00925,210-060,210,2026-08-08,2026-08-08,2026-08-01,2026-08-09,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00926,210-060,210,2026-09-23,2026-10-25,2026-10-01,2026-10-28,72,N,,General disorders,Fatigue,Mild,Not related
+AE00927,210-062,210,2026-09-02,2026-09-03,2026-09-01,2026-09-05,49.8,Y,Y,Vascular disorders,Hypotension,Severe,Related
+AE00928,301-001,301,2025-02-25,2025-02-26,2025-02-01,2025-02-27,24,N,,Vascular disorders,Hypotension,Severe,Not related
+AE00929,301-001,301,2025-03-14,2025-03-17,2025-03-01,2025-03-18,24,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE00930,301-001,301,2025-04-07,2025-04-10,2025-04-01,2025-04-12,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00931,301-001,301,2025-03-22,2025-04-10,2025-04-01,2025-04-12,48,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00932,301-001,301,2025-05-22,2025-06-08,2025-06-01,2025-06-11,72,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00933,301-001,301,2025-11-22,2026-01-28,2026-01-01,2026-01-28,0,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00934,301-002,301,2025-04-06,2025-05-12,2025-05-01,2025-05-14,48,N,,Vascular disorders,Hypertension,Mild,Not related
+AE00935,301-002,301,2025-07-01,2025-08-24,2025-08-01,2025-08-25,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00936,301-002,301,2025-10-16,2025-11-16,2025-11-01,2025-11-19,72,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00937,301-004,301,2025-09-10,2025-10-01,2025-10-01,2025-10-03,48,N,,General disorders,Fatigue,Mild,Not related
+AE00938,301-005,301,2025-07-20,2025-07-21,2025-07-01,2025-07-22,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE00939,301-005,301,2025-07-20,2025-07-21,2025-07-01,2025-07-22,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00940,301-005,301,2025-08-05,2025-08-31,2025-08-01,2025-09-05,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00941,301-005,301,2025-09-12,2025-09-22,2025-09-01,2025-10-05,312,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00942,301-005,301,2026-02-25,2026-03-10,2026-03-01,2026-03-11,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00943,301-006,301,2025-09-18,2025-09-29,2025-09-01,2025-10-02,72,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00944,301-006,301,2025-10-07,2025-10-12,2025-10-01,2025-10-16,96,N,,General disorders,Oedema peripheral,Severe,Not related
+AE00945,301-006,301,2025-12-26,2026-01-10,2026-01-01,2026-01-14,96,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE00946,301-008,301,2025-12-25,2026-01-17,2026-01-01,2026-01-23,144,N,,Infections and infestations,Peritonitis,Mild,Related
+AE00947,301-008,301,2026-03-19,2026-04-24,2026-04-01,2026-04-29,120,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00948,301-008,301,2026-07-03,2026-07-04,2026-07-01,2026-07-04,3,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00949,301-009,301,2025-11-01,2025-11-08,2025-11-01,2025-11-11,72,N,,General disorders,Fatigue,Moderate,Not related
+AE00950,301-009,301,2025-11-17,2025-11-21,2025-11-01,2025-11-22,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE00951,301-009,301,2025-11-21,2025-11-21,2025-11-01,2025-11-21,22.1,Y,N,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00952,301-010,301,2026-01-24,2026-02-05,2026-02-01,2026-02-07,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE00953,301-010,301,2026-02-12,2026-03-03,2026-03-01,2026-03-10,168,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00954,301-010,301,2026-04-03,2026-05-04,2026-05-01,2026-05-07,72,N,,Vascular disorders,Hypotension,Moderate,Related
+AE00955,301-010,301,2026-03-28,2026-05-04,2026-05-01,2026-05-07,72,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE00956,301-014,301,2026-10-12,2026-10-12,2026-10-01,2026-10-12,2.7,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE00957,301-014,301,2026-10-07,2026-10-21,2026-10-01,2026-10-22,24,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00958,302-002,302,2025-06-08,2025-06-09,2025-06-01,2025-06-19,240,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00959,302-002,302,2025-06-05,2025-06-09,2025-06-01,2025-06-19,240,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE00960,302-002,302,2025-10-23,2025-11-05,2025-11-01,2025-11-11,144,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE00961,302-002,302,2025-10-04,2025-11-05,2025-11-01,2025-11-11,144,N,,Vascular disorders,Hypertension,Severe,Not related
+AE00962,302-004,302,2025-07-20,2025-07-21,2025-07-01,2025-07-23,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00963,302-005,302,2025-08-05,2025-08-06,2025-08-01,2025-08-08,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00964,302-005,302,2025-08-27,2025-08-31,2025-08-01,2025-08-31,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00965,302-005,302,2025-09-24,2025-09-30,2025-09-01,2025-10-06,144,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE00966,302-005,302,2025-10-19,2025-10-26,2025-10-01,2025-10-28,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00967,302-006,302,2025-07-21,2025-07-23,2025-07-01,2025-07-25,48,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE00968,302-006,302,2025-08-29,2025-09-04,2025-09-01,2025-09-07,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE00969,302-006,302,2025-11-18,2025-12-22,2025-12-01,2025-12-23,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE00970,302-006,302,2026-02-04,2026-07-08,2026-07-01,2026-07-12,96,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE00971,302-007,302,2025-08-19,2025-08-24,2025-08-01,2025-08-27,72,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE00972,302-007,302,2025-08-24,2025-08-24,2025-08-01,2025-08-27,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00973,302-009,302,2025-08-24,2025-09-02,2025-09-01,2025-09-06,96,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00974,302-009,302,2025-09-12,2025-09-13,2025-09-01,2025-09-14,46,Y,Y,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00975,302-009,302,2025-10-20,2025-10-21,2025-10-01,2025-10-21,20.7,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE00976,302-009,302,2025-11-14,2025-12-08,2025-12-01,2025-12-13,120,N,,General disorders,Fatigue,Mild,Related
+AE00977,302-009,302,2026-07-25,2026-08-20,2026-08-01,2026-08-22,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00978,302-010,302,2025-12-29,2026-01-18,2026-01-01,2026-01-20,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE00979,302-010,302,2026-04-03,2026-04-22,2026-04-01,2026-04-23,24,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE00980,302-011,302,2025-09-01,2025-09-05,2025-09-01,2025-09-06,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE00981,302-011,302,2025-09-01,2025-09-05,2025-09-01,2025-09-06,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE00982,302-011,302,2025-09-11,2025-09-21,2025-09-01,2025-09-22,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE00983,302-011,302,2025-10-04,2025-10-24,2025-10-01,2025-10-25,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE00984,302-011,302,2025-11-16,2025-11-18,2025-11-01,2025-11-19,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE00985,302-011,302,2025-11-08,2025-11-18,2025-11-01,2025-11-19,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00986,302-011,302,2026-08-01,2026-08-01,2026-08-01,2026-08-01,15.3,Y,N,Vascular disorders,Hypertension,Severe,Related
+AE00987,302-015,302,2026-03-11,2026-03-27,2026-03-01,2026-03-31,96,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE00988,302-016,302,2026-04-13,2026-04-15,2026-04-01,2026-04-18,72,N,,General disorders,Oedema peripheral,Severe,Related
+AE00989,302-016,302,2026-05-22,2026-06-08,2026-06-01,2026-06-10,48,N,,General disorders,Fatigue,Moderate,Not related
+AE00990,302-018,302,2026-06-14,2026-07-02,2026-07-01,2026-07-05,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE00991,302-021,302,2026-08-15,2026-08-25,2026-08-01,2026-08-27,48,N,,General disorders,Oedema peripheral,Moderate,Related
+AE00992,303-002,303,2025-02-26,2025-03-11,2025-03-01,2025-03-11,0,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE00993,303-003,303,2025-03-23,2025-04-14,2025-04-01,2025-04-30,384,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE00994,303-003,303,2025-05-21,2025-06-09,2025-06-01,2025-06-11,48,N,,Vascular disorders,Hypertension,Mild,Related
+AE00995,303-004,303,2025-01-23,2025-01-28,2025-01-01,2025-01-29,24,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE00996,303-004,303,2025-01-28,2025-01-28,2025-01-01,2025-01-29,25.5,Y,Y,Infections and infestations,Peritonitis,Severe,Related
+AE00997,303-004,303,2025-05-17,2025-07-07,2025-07-01,2025-07-12,120,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE00998,303-006,303,2025-03-08,2025-03-08,2025-03-01,2025-03-08,10.1,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE00999,303-006,303,2025-03-14,2025-03-17,2025-03-01,2025-03-19,48,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01000,303-006,303,2025-05-08,2025-05-16,2025-05-01,2025-05-18,48,N,,Vascular disorders,Hypotension,Mild,Related
+AE01001,303-007,303,2025-02-18,2025-02-23,2025-02-01,2025-02-28,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01002,303-007,303,2025-03-24,2025-04-10,2025-04-01,2025-04-13,72,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE01003,303-007,303,2025-04-04,2025-04-10,2025-04-01,2025-04-13,72,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01004,303-007,303,2025-05-06,2025-05-28,2025-05-01,2025-05-30,48,N,,General disorders,Fatigue,Mild,Related
+AE01005,303-007,303,2025-06-13,2025-06-14,2025-06-01,2025-06-14,6.3,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01006,303-010,303,2025-08-26,2025-09-04,2025-09-01,2025-09-11,168,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01007,303-011,303,2025-05-29,2025-05-31,2025-05-01,2025-05-31,23.4,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01008,303-015,303,2025-09-07,2025-10-08,2025-10-01,2025-10-17,216,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01009,303-015,303,2025-10-15,2025-11-05,2025-11-01,2025-11-08,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01010,303-016,303,2025-08-22,2025-08-25,2025-08-01,2025-08-28,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01011,303-018,303,2025-09-26,2025-10-18,2025-10-01,2025-10-22,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01012,303-018,303,2025-10-09,2025-10-11,2025-10-01,2025-10-11,10.2,Y,N,Infections and infestations,Catheter site infection,Severe,Related
+AE01013,303-018,303,2025-12-07,2025-12-11,2025-12-01,2025-12-16,120,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01014,303-019,303,2025-09-11,2025-09-18,2025-09-01,2025-09-19,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01015,303-026,303,2025-12-11,2025-12-15,2025-12-01,2025-12-19,96,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01016,303-027,303,2026-01-29,2026-02-05,2026-02-01,2026-02-06,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01017,303-027,303,2026-09-06,2026-09-08,2026-09-01,2026-09-08,2.3,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01018,303-029,303,2026-04-13,2026-04-15,2026-04-01,2026-04-20,120,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01019,303-029,303,2026-05-12,2026-05-15,2026-05-01,2026-06-01,408,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01020,303-030,303,2026-04-14,2026-04-19,2026-04-01,2026-04-30,264,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01021,303-032,303,2026-03-14,2026-03-14,2026-03-01,2026-03-15,40.8,Y,Y,Vascular disorders,Hypotension,Severe,Related
+AE01022,303-032,303,2026-04-09,2026-04-09,2026-04-01,2026-04-10,24,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE01023,303-032,303,2026-07-23,2026-09-02,2026-09-01,2026-09-28,624,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01024,303-033,303,2026-04-20,2026-04-28,2026-04-01,2026-05-04,144,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01025,303-033,303,2026-05-02,2026-05-27,2026-05-01,2026-05-31,96,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01026,303-033,303,2026-06-28,2026-07-21,2026-07-01,2026-07-26,120,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE01027,303-033,303,2026-07-03,2026-07-21,2026-07-01,2026-07-26,120,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01028,303-033,303,2026-07-06,2026-07-08,2026-07-01,2026-07-08,9.3,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01029,303-035,303,2026-10-01,2026-10-09,2026-10-01,2026-10-15,144,N,,Vascular disorders,Hypertension,Severe,Related
+AE01030,303-036,303,2026-06-07,2026-06-10,2026-06-01,2026-06-24,336,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01031,303-036,303,2026-08-27,2026-08-31,2026-08-01,2026-10-19,1176,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01032,303-037,303,2026-07-09,2026-07-13,2026-07-01,2026-07-16,72,N,,General disorders,Oedema peripheral,Severe,Not related
+AE01033,303-037,303,2026-07-19,2026-07-19,2026-07-01,2026-08-01,312,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01034,303-037,303,2026-08-15,2026-08-19,2026-08-01,2026-10-12,1296,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01035,303-037,303,2026-08-14,2026-08-19,2026-08-01,2026-10-12,1296,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01036,303-040,303,2026-10-02,2026-10-08,2026-10-01,,,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01037,304-001,304,2025-10-18,2025-10-19,2025-10-01,2025-10-19,16.2,Y,N,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE01038,304-003,304,2025-07-15,2025-07-22,2025-07-01,2025-07-24,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01039,304-003,304,2025-07-14,2025-07-22,2025-07-01,2025-07-24,48,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01040,304-003,304,2026-02-26,2026-03-17,2026-03-01,2026-03-23,144,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01041,304-004,304,2025-07-27,2025-07-29,2025-07-01,2025-07-30,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01042,304-004,304,2025-08-18,2025-09-12,2025-09-01,2025-09-15,72,N,,Vascular disorders,Hypotension,Mild,Related
+AE01043,304-008,304,2025-11-22,2025-12-14,2025-12-01,2025-12-17,72,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE01044,304-008,304,2025-11-29,2025-12-14,2025-12-01,2025-12-17,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE01045,304-008,304,2025-12-23,2026-02-08,2026-02-01,2026-02-15,168,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01046,304-008,304,2026-05-10,2026-08-19,2026-08-01,2026-08-22,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01047,304-011,304,2025-10-14,2025-10-22,2025-10-01,2025-10-29,168,N,,General disorders,Oedema peripheral,Mild,Related
+AE01048,304-011,304,2026-04-23,2026-04-25,2026-04-01,2026-04-25,16.6,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01049,304-012,304,2025-12-25,2026-01-14,2026-01-01,2026-01-19,120,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01050,304-012,304,2026-02-06,2026-02-06,2026-02-01,2026-02-10,96,N,,Infections and infestations,Peritonitis,Severe,Related
+AE01051,304-013,304,2025-12-16,2025-12-23,2025-12-01,2026-01-03,264,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01052,304-014,304,2025-12-30,2026-01-17,2026-01-01,2026-01-28,264,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01053,304-019,304,2026-02-02,2026-02-03,2026-02-01,2026-02-07,96,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01054,304-019,304,2026-02-22,2026-02-23,2026-02-01,2026-02-23,8.1,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01055,304-019,304,2026-03-06,2026-04-01,2026-04-01,2026-04-05,96,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01056,304-022,304,2026-03-19,2026-03-29,2026-03-01,2026-04-02,96,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01057,304-022,304,2026-04-21,2026-04-21,2026-04-01,2026-04-21,16.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01058,304-023,304,2026-04-01,2026-04-09,2026-04-01,2026-04-13,96,N,,Vascular disorders,Hypertension,Moderate,Related
+AE01059,304-023,304,2026-05-04,2026-05-13,2026-05-01,2026-05-13,0,N,,General disorders,Fatigue,Mild,Not related
+AE01060,304-025,304,2026-08-06,2026-08-19,2026-08-01,2026-08-20,24,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE01061,304-026,304,2026-05-12,2026-05-25,2026-05-01,2026-05-26,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01062,304-027,304,2026-07-02,2026-07-19,2026-07-01,2026-07-23,96,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01063,304-027,304,2026-07-31,2026-08-07,2026-08-01,2026-08-10,72,N,,Vascular disorders,Hypertension,Severe,Not related
+AE01064,304-028,304,2026-09-14,2026-09-27,2026-09-01,2026-09-29,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01065,304-029,304,2026-07-08,2026-07-13,2026-07-01,2026-07-15,48,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01066,304-029,304,2026-07-28,2026-08-01,2026-08-01,2026-08-03,48,N,,General disorders,Fatigue,Moderate,Not related
+AE01067,304-029,304,2026-07-31,2026-08-01,2026-08-01,2026-08-03,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01068,304-029,304,2026-08-11,2026-08-31,2026-08-01,2026-09-05,120,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01069,304-030,304,2026-07-21,2026-07-29,2026-07-01,2026-08-04,144,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01070,304-031,304,2026-08-02,2026-08-06,2026-08-01,2026-08-13,168,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01071,304-031,304,2026-08-07,2026-08-16,2026-08-01,2026-08-22,144,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01072,304-031,304,2026-09-05,2026-09-11,2026-09-01,2026-09-13,48,N,,Infections and infestations,Peritonitis,Mild,Related
+AE01073,304-032,304,2026-07-20,2026-07-28,2026-07-01,2026-08-01,96,N,,Vascular disorders,Hypotension,Severe,Related
+AE01074,304-033,304,2026-09-16,2026-09-30,2026-09-01,2026-10-03,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01075,304-033,304,2026-09-14,2026-09-30,2026-09-01,2026-10-03,72,N,,Vascular disorders,Hypotension,Mild,Related
+AE01076,304-034,304,2026-08-30,2026-09-08,2026-09-01,2026-10-05,648,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01077,304-034,304,2026-09-17,2026-09-19,2026-09-01,2026-09-21,48,N,,General disorders,Oedema peripheral,Mild,Related
+AE01078,305-001,305,2025-06-24,2025-07-06,2025-07-01,2025-07-13,168,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01079,305-001,305,2025-07-02,2025-07-06,2025-07-01,2025-07-13,168,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01080,305-001,305,2025-07-15,2025-07-19,2025-07-01,2025-07-22,72,N,,General disorders,Oedema peripheral,Moderate,Related
+AE01081,305-002,305,2026-01-29,2026-04-18,2026-04-01,2026-04-20,48,N,,Vascular disorders,Hypertension,Moderate,Related
+AE01082,305-004,305,2026-01-09,2026-01-16,2026-01-01,2026-01-24,192,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01083,305-004,305,2025-12-21,2026-01-16,2026-01-01,2026-01-24,192,N,,Vascular disorders,Hypertension,Severe,Related
+AE01084,305-004,305,2026-09-08,2026-09-22,2026-09-01,2026-09-24,48,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01085,305-005,305,2026-03-06,2026-03-12,2026-03-01,2026-03-15,72,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01086,305-005,305,2026-03-10,2026-03-11,2026-03-01,2026-03-11,2.2,Y,N,Vascular disorders,Hypotension,Severe,Related
+AE01087,305-005,305,2026-05-24,2026-06-18,2026-06-01,2026-06-27,216,N,,Vascular disorders,Hypotension,Severe,Not related
+AE01088,305-006,305,2026-09-10,2026-09-23,2026-09-01,2026-09-25,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01089,305-007,305,2026-08-25,2026-08-27,2026-08-01,2026-09-01,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01090,305-007,305,2026-09-18,2026-09-21,2026-09-01,2026-09-25,96,N,,General disorders,Fatigue,Mild,Not related
+AE01091,305-007,305,2026-10-01,2026-10-24,2026-10-01,2026-10-27,72,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE01092,306-001,306,2025-11-05,2026-01-17,2026-01-01,2026-01-21,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01093,306-002,306,2025-06-06,2025-06-16,2025-06-01,2025-06-17,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01094,306-002,306,2025-07-01,2025-07-06,2025-07-01,2025-07-07,24,N,,General disorders,Fatigue,Moderate,Not related
+AE01095,306-002,306,2025-07-08,2025-07-22,2025-07-01,2025-07-23,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01096,306-003,306,2025-06-22,2025-06-29,2025-06-01,2025-07-01,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01097,306-004,306,2025-07-25,2025-08-02,2025-08-01,2025-08-05,72,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01098,306-004,306,2025-08-28,2025-09-06,2025-09-01,2025-09-07,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01099,306-005,306,2025-08-07,2025-08-10,2025-08-01,2025-08-13,72,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE01100,306-005,306,2026-06-24,2026-07-23,2026-07-01,2026-07-27,96,N,,General disorders,Fatigue,Severe,Not related
+AE01101,306-006,306,2025-10-03,2025-10-23,2025-10-01,2025-10-23,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE01102,306-006,306,2026-03-03,2026-04-10,2026-04-01,2026-04-12,48,N,,General disorders,Fatigue,Mild,Related
+AE01103,306-007,306,2025-09-28,2025-10-11,2025-10-01,2025-10-12,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01104,306-007,306,2025-10-11,2025-10-11,2025-10-01,2025-10-12,41.1,Y,Y,Infections and infestations,Peritonitis,Severe,Not related
+AE01105,306-007,306,2026-03-19,2026-05-10,2026-05-01,2026-05-10,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01106,306-007,306,2026-08-07,2026-08-07,2026-08-01,2026-08-08,30.5,Y,Y,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE01107,306-008,306,2026-03-08,2026-05-22,2026-05-01,2026-05-24,48,N,,General disorders,Fatigue,Mild,Not related
+AE01108,306-009,306,2026-03-19,2026-05-19,2026-05-01,2026-05-21,48,N,,General disorders,Fatigue,Mild,Related
+AE01109,306-009,306,2026-09-11,2026-09-17,2026-09-01,2026-09-17,0,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01110,306-011,306,2026-01-14,2026-01-20,2026-01-01,2026-01-20,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01111,306-011,306,2026-01-11,2026-01-20,2026-01-01,2026-01-20,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01112,306-011,306,2026-01-02,2026-01-04,2026-01-01,2026-01-04,1.7,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE01113,306-011,306,2026-01-01,2026-01-20,2026-01-01,2026-01-20,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01114,306-012,306,2025-12-17,2026-01-04,2026-01-01,2026-01-04,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01115,306-013,306,2025-11-04,2025-11-13,2025-11-01,2025-11-13,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01116,306-013,306,2026-05-09,2026-05-09,2026-05-01,2026-05-09,7.4,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01117,306-014,306,2025-11-08,2025-11-15,2025-11-01,2025-11-16,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01118,306-014,306,2025-12-10,2025-12-23,2025-12-01,2025-12-24,24,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01119,306-014,306,2026-03-25,2026-04-24,2026-04-01,2026-04-25,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE01120,306-014,306,2026-05-22,2026-07-12,2026-07-01,2026-07-13,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Related
+AE01121,306-016,306,2025-12-09,2025-12-13,2025-12-01,2025-12-13,0,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01122,306-016,306,2026-03-22,2026-05-15,2026-05-01,2026-05-16,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01123,306-016,306,2026-06-09,2026-08-02,2026-08-01,2026-08-02,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01124,306-017,306,2026-01-08,2026-01-10,2026-01-01,2026-01-10,0,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01125,306-017,306,2026-03-22,2026-04-05,2026-04-01,2026-04-11,144,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01126,306-019,306,2025-12-15,2025-12-25,2025-12-01,2025-12-25,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE01127,306-019,306,2026-02-28,2026-03-08,2026-03-01,2026-03-10,48,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01128,306-019,306,2026-05-26,2026-05-26,2026-05-01,2026-05-29,72,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01129,306-022,306,2026-02-03,2026-02-16,2026-02-01,2026-02-16,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01130,306-022,306,2026-05-17,2026-07-25,2026-07-01,2026-07-27,48,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01131,306-022,306,2026-08-28,2026-08-28,2026-08-01,2026-08-28,4,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01132,306-023,306,2026-02-17,2026-02-27,2026-02-01,2026-02-28,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01133,306-023,306,2026-05-26,2026-06-04,2026-06-01,2026-06-05,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01134,306-024,306,2026-03-10,2026-03-14,2026-03-01,2026-03-15,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01135,306-025,306,2026-07-14,2026-07-19,2026-07-01,2026-07-21,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01136,306-027,306,2026-03-21,2026-03-21,2026-03-01,2026-03-31,240,N,,General disorders,Fatigue,Moderate,Related
+AE01137,306-031,306,2026-08-12,2026-08-27,2026-08-01,2026-08-28,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01138,306-032,306,2026-06-17,2026-06-25,2026-06-01,2026-06-27,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01139,306-032,306,2026-06-17,2026-06-25,2026-06-01,2026-06-27,48,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01140,306-032,306,2026-07-07,2026-07-08,2026-07-01,2026-07-08,1.4,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01141,306-032,306,2026-09-19,2026-10-01,2026-10-01,2026-10-02,24,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01142,306-033,306,2026-07-18,2026-07-18,2026-07-01,2026-07-18,13.4,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01143,306-033,306,2026-07-20,2026-07-20,2026-07-01,2026-07-21,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01144,306-034,306,2026-08-18,2026-09-11,2026-09-01,2026-09-12,24,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01145,306-035,306,2026-07-27,2026-07-29,2026-07-01,2026-07-29,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01146,306-035,306,2026-07-17,2026-07-29,2026-07-01,2026-07-29,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01147,306-035,306,2026-08-02,2026-08-06,2026-08-01,2026-08-08,48,N,,General disorders,Oedema peripheral,Mild,Related
+AE01148,306-036,306,2026-08-13,2026-08-22,2026-08-01,2026-08-23,24,N,,Vascular disorders,Hypotension,Mild,Related
+AE01149,306-036,306,2026-08-26,2026-09-01,2026-09-01,2026-09-02,24,N,,General disorders,Fatigue,Moderate,Not related
+AE01150,306-036,306,2026-09-02,2026-09-26,2026-09-01,2026-09-30,96,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE01151,307-001,307,2025-03-07,2025-03-09,2025-03-01,2025-03-09,7.5,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE01152,307-001,307,2025-07-09,2025-07-09,2025-07-01,2025-07-09,13.2,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01153,307-004,307,2025-06-05,2025-06-05,2025-06-01,2025-06-08,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01154,307-005,307,2025-04-30,2025-05-07,2025-05-01,2025-05-08,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01155,307-005,307,2025-08-25,2025-09-23,2025-09-01,2025-09-23,0,N,,Vascular disorders,Hypotension,Severe,Related
+AE01156,307-009,307,2025-06-14,2025-06-21,2025-06-01,2025-06-25,96,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01157,307-009,307,2025-08-29,2025-09-13,2025-09-01,2025-09-15,48,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01158,307-010,307,2025-09-08,2025-09-25,2025-09-01,2025-10-01,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01159,307-011,307,2025-08-01,2025-08-12,2025-08-01,2025-08-15,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01160,307-012,307,2025-08-12,2025-08-19,2025-08-01,2025-08-21,48,N,,General disorders,Oedema peripheral,Mild,Related
+AE01161,307-012,307,2025-08-04,2025-08-19,2025-08-01,2025-08-21,48,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01162,307-014,307,2025-08-05,2025-08-31,2025-08-01,2025-08-31,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01163,307-014,307,2025-12-24,2026-01-06,2026-01-01,2026-01-06,0,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01164,307-015,307,2025-08-23,2025-08-30,2025-08-01,2025-09-01,48,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01165,307-015,307,2025-09-25,2025-10-08,2025-10-01,2025-10-11,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01166,307-015,307,2025-10-01,2025-10-08,2025-10-01,2025-10-11,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01167,307-015,307,2025-10-02,2025-10-08,2025-10-01,2025-10-11,72,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE01168,307-018,307,2026-01-15,2026-03-01,2026-03-01,2026-03-04,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01169,307-018,307,2026-03-06,2026-05-20,2026-05-01,2026-05-21,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01170,307-019,307,2025-11-03,2025-11-07,2025-11-01,2025-11-10,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01171,307-019,307,2025-10-21,2025-11-07,2025-11-01,2025-11-10,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01172,307-019,307,2026-07-29,2026-07-29,2026-07-01,2026-07-29,3.8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01173,307-019,307,2026-09-08,2026-09-30,2026-09-01,2026-10-01,24,N,,General disorders,Oedema peripheral,Moderate,Related
+AE01174,307-020,307,2025-10-14,2025-10-21,2025-10-01,2025-10-26,120,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01175,307-020,307,2026-03-16,2026-06-12,2026-06-01,2026-06-13,24,N,,Vascular disorders,Hypotension,Severe,Related
+AE01176,307-020,307,2026-03-14,2026-06-12,2026-06-01,2026-06-13,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01177,307-021,307,2026-01-14,2026-01-16,2026-01-01,2026-01-19,72,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE01178,307-021,307,2026-01-14,2026-01-14,2026-01-01,2026-01-14,0.5,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01179,307-021,307,2026-02-13,2026-02-21,2026-02-01,2026-02-23,48,N,,General disorders,Fatigue,Mild,Related
+AE01180,307-021,307,2026-03-16,2026-04-09,2026-04-01,2026-04-14,120,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE01181,307-023,307,2025-12-15,2025-12-27,2025-12-01,2025-12-28,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01182,307-023,307,2025-12-31,2025-12-31,2025-12-01,2025-12-31,2.2,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01183,307-023,307,2025-12-28,2026-01-05,2026-01-01,2026-01-05,0,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE01184,307-023,307,2026-01-12,2026-01-13,2026-01-01,2026-01-13,14.4,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01185,307-024,307,2025-12-22,2026-01-03,2026-01-01,2026-01-05,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01186,307-025,307,2026-02-25,2026-03-02,2026-03-01,2026-03-03,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01187,307-027,307,2026-01-13,2026-01-18,2026-01-01,2026-01-18,0,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01188,307-031,307,2026-02-03,2026-02-28,2026-02-01,2026-03-02,48,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01189,307-032,307,2026-04-27,2026-05-10,2026-05-01,2026-05-12,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01190,307-032,307,2026-06-16,2026-06-29,2026-06-01,2026-07-01,48,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01191,307-033,307,2026-05-24,2026-05-26,2026-05-01,2026-05-26,5,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01192,307-035,307,2026-04-05,2026-04-05,2026-04-01,2026-04-05,13.8,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01193,307-035,307,2026-04-08,2026-04-16,2026-04-01,2026-04-21,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE01194,307-035,307,2026-05-11,2026-05-12,2026-05-01,2026-05-13,24,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01195,307-035,307,2026-05-13,2026-06-06,2026-06-01,2026-06-06,0,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE01196,307-036,307,2026-05-26,2026-06-03,2026-06-01,2026-06-05,48,N,,General disorders,Fatigue,Moderate,Not related
+AE01197,307-037,307,2026-09-16,2026-10-29,2026-10-01,2026-10-31,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01198,307-046,307,2026-09-07,2026-09-14,2026-09-01,2026-09-15,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01199,307-046,307,2026-09-14,2026-09-14,2026-09-01,2026-09-14,1,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE01200,307-046,307,2026-09-03,2026-09-14,2026-09-01,2026-09-15,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01201,307-047,307,2026-10-05,2026-10-06,2026-10-01,2026-10-16,240,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01202,308-001,308,2024-12-22,2025-01-05,2025-01-01,2025-01-07,48,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01203,308-001,308,2025-02-11,2025-03-02,2025-03-01,2025-03-05,72,N,,General disorders,Fatigue,Moderate,Not related
+AE01204,308-001,308,2025-04-14,2025-05-17,2025-05-01,2025-05-18,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01205,308-002,308,2025-02-24,2025-03-09,2025-03-01,2025-03-10,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE01206,308-002,308,2025-08-15,2025-09-29,2025-09-01,2025-10-01,48,N,,Vascular disorders,Hypertension,Severe,Not related
+AE01207,308-002,308,2025-11-23,2026-01-08,2026-01-01,2026-01-08,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01208,308-002,308,2025-10-27,2026-01-08,2026-01-01,2026-01-08,0,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE01209,308-003,308,2025-01-22,2025-02-03,2025-02-01,2025-02-06,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01210,308-003,308,2025-04-28,2025-05-11,2025-05-01,2025-05-12,24,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01211,308-004,308,2025-03-01,2025-03-08,2025-03-01,2025-03-12,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01212,308-007,308,2025-04-08,2025-04-12,2025-04-01,2025-04-13,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01213,308-007,308,2025-04-21,2025-04-28,2025-04-01,2025-04-30,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE01214,308-007,308,2025-05-31,2025-05-31,2025-05-01,2025-05-31,2,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01215,308-007,308,2025-08-28,2025-09-05,2025-09-01,2025-09-07,48,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01216,308-007,308,2025-09-23,2025-11-28,2025-11-01,2025-11-29,24,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE01217,308-010,308,2025-07-10,2025-07-23,2025-07-01,2025-07-24,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01218,308-010,308,2025-09-11,2025-09-24,2025-09-01,2025-09-29,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE01219,308-010,308,2025-11-06,2025-12-10,2025-12-01,2025-12-11,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01220,308-011,308,2025-08-05,2025-08-09,2025-08-01,2025-08-10,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01221,308-011,308,2025-09-11,2025-09-24,2025-09-01,2025-09-25,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01222,308-015,308,2026-07-08,2026-10-17,2026-10-01,2026-10-21,96,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01223,308-016,308,2026-01-06,2026-01-10,2026-01-01,2026-01-21,264,N,,General disorders,Fatigue,Moderate,Not related
+AE01224,308-016,308,2026-03-01,2026-03-25,2026-03-01,2026-03-27,48,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01225,308-016,308,2026-05-06,2026-06-13,2026-06-01,2026-06-14,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01226,308-017,308,2026-02-24,2026-02-25,2026-02-01,2026-03-03,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01227,308-017,308,2026-03-11,2026-03-13,2026-03-01,2026-03-14,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01228,308-017,308,2026-07-01,2026-07-26,2026-07-01,2026-07-27,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01229,308-020,308,2026-09-15,2026-09-19,2026-09-01,2026-09-21,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01230,308-021,308,2026-06-11,2026-06-21,2026-06-01,2026-06-26,120,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01231,308-021,308,2026-07-22,2026-07-28,2026-07-01,2026-07-29,24,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01232,308-021,308,2026-08-21,2026-08-29,2026-08-01,2026-08-31,48,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE01233,308-022,308,2026-07-22,2026-07-25,2026-07-01,2026-07-29,96,N,,General disorders,Fatigue,Mild,Not related
+AE01234,308-022,308,2026-07-23,2026-07-25,2026-07-01,2026-07-29,96,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01235,308-022,308,2026-09-09,2026-09-14,2026-09-01,2026-09-15,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE01236,308-023,308,2026-08-18,2026-08-23,2026-08-01,2026-08-28,120,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE01237,308-023,308,2026-09-06,2026-09-23,2026-09-01,2026-09-23,0,N,,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE01238,308-024,308,2026-07-28,2026-08-03,2026-08-01,2026-08-06,72,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01239,308-024,308,2026-08-03,2026-08-03,2026-08-01,2026-08-06,72,N,,Vascular disorders,Hypertension,Moderate,Related
+AE01240,308-024,308,2026-08-13,2026-08-17,2026-08-01,2026-08-21,96,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01241,401-002,401,2025-04-30,2025-05-11,2025-05-01,2025-05-17,144,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE01242,401-003,401,2025-05-03,2025-05-15,2025-05-01,2025-05-17,48,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01243,401-003,401,2025-07-03,2025-07-08,2025-07-01,2025-07-09,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01244,401-003,401,2025-06-22,2025-07-08,2025-07-01,2025-07-09,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01245,401-003,401,2025-07-18,2025-08-10,2025-08-01,2025-08-16,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01246,401-003,401,2025-12-30,2025-12-30,2025-12-01,2025-12-31,24,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01247,401-004,401,2025-09-08,2025-09-09,2025-09-01,2025-09-10,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01248,401-004,401,2025-09-15,2025-09-21,2025-09-01,2025-09-25,96,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01249,401-004,401,2025-10-11,2025-10-24,2025-10-01,2025-10-26,48,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01250,401-004,401,2026-03-19,2026-05-21,2026-05-01,2026-05-24,72,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01251,401-005,401,2025-09-20,2025-09-20,2025-09-01,2025-09-21,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01252,401-005,401,2025-10-03,2025-10-07,2025-10-01,2025-10-11,96,N,,General disorders,Fatigue,Mild,Not related
+AE01253,401-005,401,2026-02-05,2026-02-07,2026-02-01,2026-02-08,28.7,Y,Y,Infections and infestations,Peritonitis,Severe,Related
+AE01254,401-007,401,2026-01-20,2026-01-20,2026-01-01,2026-01-25,120,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01255,401-009,401,2025-12-28,2025-12-31,2025-12-01,2026-01-02,48,N,,General disorders,Fatigue,Moderate,Related
+AE01256,401-009,401,2026-03-23,2026-04-16,2026-04-01,2026-04-17,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE01257,401-009,401,2026-03-29,2026-04-16,2026-04-01,2026-04-17,24,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE01258,401-010,401,2026-03-31,2026-04-22,2026-04-01,2026-04-23,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Related
+AE01259,401-012,401,2026-02-18,2026-03-25,2026-03-01,2026-03-27,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01260,401-012,401,2026-03-05,2026-03-25,2026-03-01,2026-03-27,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01261,401-012,401,2026-03-31,2026-04-16,2026-04-01,2026-04-22,144,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01262,401-013,401,2026-01-14,2026-01-24,2026-01-01,2026-01-24,0,N,,Vascular disorders,Hypotension,Severe,Not related
+AE01263,401-014,401,2026-02-12,2026-02-14,2026-02-01,2026-02-14,16.4,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01264,401-015,401,2026-03-02,2026-03-11,2026-03-01,2026-03-12,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01265,401-015,401,2026-03-21,2026-04-13,2026-04-01,2026-04-13,0,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01266,401-015,401,2026-03-15,2026-04-13,2026-04-01,2026-04-13,0,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01267,401-016,401,2026-03-06,2026-03-18,2026-03-01,2026-03-20,48,N,,General disorders,Fatigue,Mild,Not related
+AE01268,401-016,401,2026-06-06,2026-06-27,2026-06-01,2026-07-03,144,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01269,401-017,401,2026-03-24,2026-04-05,2026-04-01,2026-04-09,96,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01270,401-017,401,2026-04-07,2026-04-17,2026-04-01,2026-04-21,96,N,,General disorders,Fatigue,Mild,Not related
+AE01271,401-022,401,2026-07-04,2026-07-21,2026-07-01,2026-07-22,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE01272,401-022,401,2026-08-20,2026-09-17,2026-09-01,2026-09-18,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01273,401-023,401,2026-05-29,2026-06-03,2026-06-01,2026-06-04,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01274,401-024,401,2026-06-12,2026-06-17,2026-06-01,2026-06-18,24,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE01275,401-024,401,2026-07-10,2026-07-11,2026-07-01,2026-07-13,48,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01276,401-025,401,2026-07-08,2026-07-15,2026-07-01,2026-07-21,144,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01277,401-026,401,2026-06-22,2026-06-23,2026-06-01,2026-06-24,24,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01278,401-026,401,2026-07-26,2026-08-17,2026-08-01,2026-08-19,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01279,401-027,401,2026-06-11,2026-06-22,2026-06-01,2026-06-24,48,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01280,401-030,401,2026-08-17,2026-08-21,2026-08-01,2026-08-30,216,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01281,401-030,401,2026-10-02,2026-10-15,2026-10-01,2026-10-16,24,N,,Infections and infestations,Peritonitis,Mild,Related
+AE01282,401-032,401,2026-08-22,2026-08-27,2026-08-01,2026-08-31,96,N,,Gastrointestinal disorders,Nausea,Moderate,Related
+AE01283,401-035,401,2026-09-29,2026-10-03,2026-10-01,2026-10-09,144,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01284,402-001,402,2025-06-25,2025-07-17,2025-07-01,2025-07-19,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE01285,402-001,402,2025-07-14,2025-07-15,2025-07-01,2025-07-15,4.8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01286,402-001,402,2025-07-05,2025-07-17,2025-07-01,2025-07-19,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01287,402-001,402,2025-09-30,2025-11-09,2025-11-01,2025-11-13,96,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01288,402-002,402,2026-02-07,2026-02-09,2026-02-01,2026-02-09,4.1,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01289,402-002,402,2026-01-31,2026-02-19,2026-02-01,2026-02-22,72,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01290,402-002,402,2026-05-16,2026-05-22,2026-05-01,2026-05-25,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01291,402-003,402,2025-07-12,2025-07-18,2025-07-01,2025-07-21,72,N,,General disorders,Fatigue,Mild,Not related
+AE01292,402-005,402,2025-07-08,2025-07-13,2025-07-01,2025-07-21,192,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01293,402-005,402,2025-07-07,2025-07-13,2025-07-01,2025-07-21,192,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01294,402-005,402,2025-07-27,2025-08-16,2025-08-01,2025-08-18,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01295,402-005,402,2025-10-10,2025-10-19,2025-10-01,2025-10-22,72,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE01296,402-005,402,2025-10-19,2025-10-19,2025-10-01,2025-10-22,72,N,,Gastrointestinal disorders,Nausea,Severe,Related
+AE01297,402-005,402,2025-11-29,2025-12-11,2025-12-01,2025-12-11,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01298,402-007,402,2025-07-15,2025-07-15,2025-07-01,2025-07-17,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE01299,402-007,402,2025-08-15,2025-08-23,2025-08-01,2025-08-26,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01300,402-010,402,2025-08-05,2025-08-14,2025-08-01,2025-08-14,0,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01301,402-011,402,2025-08-26,2025-08-31,2025-08-01,2025-09-06,144,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01302,402-011,402,2025-10-11,2025-10-22,2025-10-01,2025-10-24,48,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE01303,402-019,402,2026-03-14,2026-03-22,2026-03-01,2026-04-01,240,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01304,402-019,402,2026-05-15,2026-06-05,2026-06-01,2026-06-09,96,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01305,402-024,402,2026-07-07,2026-07-13,2026-07-01,2026-07-15,48,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01306,402-026,402,2026-07-26,2026-07-26,2026-07-01,2026-07-26,0.7,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01307,402-026,402,2026-08-01,2026-08-14,2026-08-01,2026-08-17,72,N,,General disorders,Oedema peripheral,Moderate,Related
+AE01308,402-031,402,2026-09-16,2026-09-18,2026-09-01,2026-09-19,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01309,402-031,402,2026-09-19,2026-10-18,2026-10-01,2026-10-22,96,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01310,403-001,403,2025-06-10,2025-06-29,2025-06-01,2025-06-29,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01311,403-001,403,2025-06-03,2025-06-29,2025-06-01,2025-06-29,0,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01312,403-001,403,2025-08-16,2025-08-18,2025-08-01,2025-08-18,0,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01313,403-003,403,2025-10-03,2025-10-04,2025-10-01,2025-10-04,7,Y,N,General disorders,Oedema peripheral,Severe,Related
+AE01314,403-003,403,2025-12-31,2025-12-31,2025-12-01,2025-12-31,22.6,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE01315,403-003,403,2025-11-20,2025-12-31,2025-12-01,2025-12-31,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01316,403-003,403,2026-02-13,2026-03-19,2026-03-01,2026-03-19,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01317,403-004,403,2025-09-01,2025-09-11,2025-09-01,2025-09-14,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01318,403-005,403,2025-09-05,2025-10-07,2025-10-01,2025-10-13,144,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01319,403-006,403,2025-09-27,2025-10-05,2025-10-01,2025-10-11,144,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01320,403-006,403,2026-06-09,2026-09-23,2026-09-01,2026-09-24,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01321,403-007,403,2025-10-29,2025-11-06,2025-11-01,2025-11-11,120,N,,General disorders,Oedema peripheral,Mild,Related
+AE01322,403-007,403,2025-12-20,2025-12-29,2025-12-01,2026-01-08,240,N,,Vascular disorders,Hypertension,Moderate,Related
+AE01323,403-009,403,2025-12-01,2025-12-14,2025-12-01,2025-12-16,48,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE01324,403-010,403,2025-11-27,2025-12-08,2025-12-01,2025-12-09,24,N,,General disorders,Fatigue,Moderate,Not related
+AE01325,403-010,403,2026-04-22,2026-05-01,2026-05-01,2026-05-03,48,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE01326,403-010,403,2026-06-01,2026-07-16,2026-07-01,2026-07-18,48,N,,Infections and infestations,Peritonitis,Mild,Related
+AE01327,403-011,403,2025-12-03,2025-12-10,2025-12-01,2025-12-11,24,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01328,403-011,403,2025-12-18,2025-12-21,2025-12-01,2025-12-22,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01329,403-011,403,2026-01-08,2026-01-20,2026-01-01,2026-01-20,0,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01330,403-011,403,2025-12-25,2026-01-20,2026-01-01,2026-01-20,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01331,403-011,403,2026-03-15,2026-03-15,2026-03-01,2026-03-18,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01332,403-011,403,2026-03-12,2026-03-15,2026-03-01,2026-03-18,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01333,403-011,403,2026-07-17,2026-08-03,2026-08-01,2026-08-03,0,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01334,403-012,403,2026-02-16,2026-03-05,2026-03-01,2026-03-08,72,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01335,403-012,403,2026-02-01,2026-02-03,2026-02-01,2026-02-04,38,Y,Y,Infections and infestations,Peritonitis,Severe,Related
+AE01336,403-012,403,2026-03-21,2026-03-27,2026-03-01,2026-03-27,0,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01337,403-012,403,2026-05-01,2026-05-28,2026-05-01,2026-06-01,96,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01338,403-013,403,2026-01-02,2026-01-07,2026-01-01,2026-01-07,0,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01339,403-013,403,2026-01-21,2026-02-17,2026-02-01,2026-02-21,96,N,,General disorders,Fatigue,Mild,Not related
+AE01340,403-014,403,2026-05-13,2026-05-31,2026-05-01,2026-06-05,120,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01341,403-018,403,2026-07-02,2026-07-06,2026-07-01,2026-07-07,24,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01342,403-018,403,2026-08-24,2026-08-28,2026-08-01,2026-09-03,144,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE01343,404-002,404,2025-05-15,2025-05-17,2025-05-01,2025-05-18,24,N,,Vascular disorders,Hypotension,Severe,Not related
+AE01344,404-002,404,2025-05-09,2025-05-17,2025-05-01,2025-05-18,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01345,404-003,404,2025-03-26,2025-04-05,2025-04-01,2025-04-05,0,N,,General disorders,Fatigue,Moderate,Not related
+AE01346,404-003,404,2025-04-08,2025-04-20,2025-04-01,2025-04-29,216,N,,Infections and infestations,Catheter site infection,Moderate,Related
+AE01347,404-003,404,2025-04-07,2025-04-20,2025-04-01,2025-04-29,216,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE01348,404-003,404,2025-06-04,2025-06-17,2025-06-01,2025-06-21,96,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01349,404-003,404,2025-11-27,2025-11-29,2025-11-01,2025-11-30,24,N,,General disorders,Fatigue,Mild,Related
+AE01350,404-005,404,2025-04-25,2025-05-06,2025-05-01,2025-05-07,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01351,404-005,404,2025-06-08,2025-06-09,2025-06-01,2025-06-10,37.3,Y,Y,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Related
+AE01352,404-006,404,2025-06-12,2025-06-16,2025-06-01,2025-06-16,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01353,404-008,404,2025-07-02,2025-08-09,2025-08-01,2025-08-14,120,N,,General disorders,Fatigue,Mild,Related
+AE01354,404-008,404,2026-02-06,2026-02-09,2026-02-01,2026-02-15,144,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01355,404-010,404,2025-07-15,2025-07-16,2025-07-01,2025-07-17,32.5,Y,Y,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE01356,404-010,404,2025-07-29,2025-08-10,2025-08-01,2025-08-11,24,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE01357,404-010,404,2026-02-27,2026-03-19,2026-03-01,2026-03-22,72,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01358,404-012,404,2025-08-18,2025-08-28,2025-08-01,2025-08-29,24,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01359,404-012,404,2025-09-11,2025-09-24,2025-09-01,2025-09-27,72,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01360,404-012,404,2025-09-05,2025-09-24,2025-09-01,2025-09-27,72,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01361,404-013,404,2025-08-05,2025-08-09,2025-08-01,2025-08-12,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01362,404-013,404,2025-09-03,2025-09-15,2025-09-01,2025-09-21,144,N,,General disorders,Fatigue,Mild,Related
+AE01363,404-017,404,2025-08-29,2025-09-06,2025-09-01,2025-09-07,24,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE01364,404-017,404,2025-11-21,2026-02-05,2026-02-01,2026-02-06,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01365,404-018,404,2025-09-12,2025-09-22,2025-09-01,2025-09-23,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01366,404-018,404,2025-10-10,2025-10-11,2025-10-01,2025-10-13,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01367,404-018,404,2025-12-23,2025-12-30,2025-12-01,2025-12-30,0,N,,General disorders,Fatigue,Mild,Not related
+AE01368,404-018,404,2026-01-02,2026-01-04,2026-01-01,2026-01-04,13.9,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01369,404-019,404,2025-11-23,2025-12-20,2025-12-01,2025-12-23,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01370,404-019,404,2026-02-15,2026-02-16,2026-02-01,2026-02-16,10.6,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01371,404-019,404,2026-06-09,2026-09-19,2026-09-01,2026-09-22,72,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01372,404-020,404,2025-12-02,2025-12-03,2025-12-01,2025-12-07,96,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE01373,404-020,404,2026-01-28,2026-01-28,2026-01-01,2026-01-28,14.8,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01374,404-021,404,2026-02-27,2026-03-09,2026-03-01,2026-03-11,48,N,,Infections and infestations,Peritonitis,Severe,Related
+AE01375,404-021,404,2026-05-18,2026-07-03,2026-07-01,2026-07-03,0,N,,Metabolism and nutrition disorders,Hyperkalaemia,Severe,Not related
+AE01376,404-021,404,2026-09-21,2026-09-24,2026-09-01,2026-09-28,96,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01377,404-021,404,2026-07-29,2026-09-24,2026-09-01,2026-09-28,96,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01378,404-022,404,2026-04-16,2026-04-25,2026-04-01,2026-04-26,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE01379,404-023,404,2026-03-21,2026-03-22,2026-03-01,2026-03-25,72,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01380,404-023,404,2026-03-18,2026-03-22,2026-03-01,2026-03-25,72,N,,General disorders,Fatigue,Moderate,Not related
+AE01381,404-023,404,2026-06-09,2026-08-09,2026-08-01,2026-08-11,48,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01382,404-027,404,2026-08-01,2026-08-01,2026-08-01,2026-08-01,12.2,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01383,404-034,404,2026-08-15,2026-08-17,2026-08-01,2026-08-18,24,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01384,404-034,404,2026-09-15,2026-09-27,2026-09-01,2026-09-28,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Related
+AE01385,405-005,405,2025-12-04,2025-12-04,2025-12-01,2025-12-06,48,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01386,405-006,405,2025-09-26,2025-09-27,2025-09-01,2025-09-27,6.9,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01387,405-006,405,2025-12-01,2025-12-02,2025-12-01,2025-12-05,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Related
+AE01388,405-006,405,2025-12-05,2025-12-28,2025-12-01,2025-12-29,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01389,405-006,405,2026-02-25,2026-05-12,2026-05-01,2026-05-12,0,N,,Infections and infestations,Peritonitis,Severe,Not related
+AE01390,405-008,405,2025-09-28,2025-10-04,2025-10-01,2025-10-04,0,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01391,405-009,405,2025-11-08,2025-11-19,2025-11-01,2025-11-26,168,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01392,405-010,405,2026-05-14,2026-07-09,2026-07-01,2026-07-11,48,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01393,405-011,405,2025-12-26,2025-12-28,2025-12-01,2025-12-28,3.5,Y,N,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01394,405-013,405,2026-01-06,2026-01-06,2026-01-01,2026-01-08,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01395,405-013,405,2026-01-21,2026-02-18,2026-02-01,2026-02-19,24,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01396,405-013,405,2026-05-13,2026-06-03,2026-06-01,2026-06-13,240,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01397,405-014,405,2026-01-14,2026-01-23,2026-01-01,2026-01-30,168,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01398,405-014,405,2026-01-26,2026-02-08,2026-02-01,2026-02-11,72,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01399,405-014,405,2026-03-11,2026-03-28,2026-03-01,2026-04-03,144,N,,General disorders,Fatigue,Moderate,Not related
+AE01400,405-014,405,2026-04-16,2026-04-26,2026-04-01,2026-04-26,0,N,,Vascular disorders,Hypertension,Severe,Not related
+AE01401,405-019,405,2026-03-14,2026-03-21,2026-03-01,2026-03-23,48,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01402,405-019,405,2026-03-29,2026-04-06,2026-04-01,2026-04-07,24,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE01403,405-019,405,2026-04-11,2026-05-02,2026-05-01,2026-05-03,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01404,405-019,405,2026-05-16,2026-06-05,2026-06-01,2026-06-07,48,N,,Infections and infestations,Peritonitis,Moderate,Related
+AE01405,405-019,405,2026-07-08,2026-08-23,2026-08-01,2026-08-24,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01406,405-021,405,2026-04-14,2026-04-14,2026-04-01,2026-04-17,72,N,,General disorders,Fatigue,Moderate,Related
+AE01407,405-021,405,2026-05-16,2026-05-26,2026-05-01,2026-05-30,96,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01408,405-021,405,2026-07-23,2026-07-28,2026-07-01,2026-07-30,48,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01409,405-023,405,2026-08-13,2026-09-05,2026-09-01,2026-09-09,96,N,,Vascular disorders,Hypertension,Severe,Not related
+AE01410,405-023,405,2026-09-04,2026-09-05,2026-09-01,2026-09-09,96,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE01411,405-025,405,2026-09-26,2026-10-12,2026-10-01,2026-10-14,48,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01412,405-025,405,2026-09-28,2026-10-12,2026-10-01,2026-10-14,48,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01413,405-025,405,2026-10-07,2026-10-12,2026-10-01,2026-10-14,48,N,,General disorders,Fatigue,Mild,Not related
+AE01414,406-001,406,2025-05-14,2025-05-23,2025-05-01,2025-05-24,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01415,406-001,406,2025-08-10,2025-08-13,2025-08-01,2025-08-22,216,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01416,406-001,406,2025-08-31,2025-10-16,2025-10-01,2025-10-17,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01417,406-001,406,2025-10-02,2025-10-16,2025-10-01,2025-10-17,24,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01418,406-003,406,2025-10-05,2025-10-28,2025-10-01,2025-11-03,144,N,,General disorders,Oedema peripheral,Severe,Not related
+AE01419,406-003,406,2026-01-22,2026-01-26,2026-01-01,2026-01-31,120,N,,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE01420,406-004,406,2025-06-03,2025-06-08,2025-06-01,2025-06-10,48,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01421,406-004,406,2026-01-07,2026-01-30,2026-01-01,2026-02-02,72,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01422,406-004,406,2026-04-24,2026-05-27,2026-05-01,2026-05-29,48,N,,Vascular disorders,Hypotension,Mild,Related
+AE01423,406-004,406,2026-03-07,2026-05-27,2026-05-01,2026-05-29,48,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE01424,406-005,406,2025-07-20,2025-07-26,2025-07-01,2025-07-27,24,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01425,406-005,406,2025-09-24,2025-10-11,2025-10-01,2025-10-15,96,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE01426,406-006,406,2025-07-22,2025-07-24,2025-07-01,2025-07-24,5.2,Y,N,Vascular disorders,Hypotension,Severe,Related
+AE01427,406-006,406,2025-08-09,2025-08-21,2025-08-01,2025-08-22,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01428,406-007,406,2025-07-17,2025-07-22,2025-07-01,2025-07-24,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE01429,406-007,406,2025-07-28,2025-08-06,2025-08-01,2025-08-09,72,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01430,406-007,406,2025-10-01,2025-10-11,2025-10-01,2025-10-13,48,N,,General disorders,Fatigue,Severe,Not related
+AE01431,406-007,406,2025-11-27,2025-12-22,2025-12-01,2025-12-26,96,N,,Gastrointestinal disorders,Abdominal pain,Mild,Related
+AE01432,406-007,406,2026-02-14,2026-03-22,2026-03-01,2026-03-26,96,N,,Vascular disorders,Hypertension,Severe,Not related
+AE01433,406-008,406,2025-09-02,2025-09-19,2025-09-01,2025-09-20,24,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01434,406-008,406,2025-12-14,2026-01-02,2026-01-01,2026-01-02,0,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01435,406-009,406,2025-10-04,2025-10-13,2025-10-01,2025-10-14,24,N,,General disorders,Oedema peripheral,Moderate,Related
+AE01436,406-009,406,2025-11-23,2025-12-01,2025-12-01,2025-12-03,48,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE01437,406-009,406,2026-02-16,2026-04-30,2026-04-01,2026-05-02,48,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01438,406-012,406,2025-08-30,2025-09-01,2025-09-01,2025-09-06,120,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01439,406-012,406,2025-09-15,2025-10-15,2025-10-01,2025-10-22,168,N,,General disorders,Oedema peripheral,Severe,Not related
+AE01440,406-012,406,2026-05-11,2026-08-16,2026-08-01,2026-08-21,120,N,,General disorders,Fatigue,Mild,Related
+AE01441,406-013,406,2025-09-06,2025-09-07,2025-09-01,2025-09-09,48,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Related
+AE01442,406-013,406,2025-09-25,2025-10-26,2025-10-01,2025-10-26,0,N,,Vascular disorders,Hypertension,Moderate,Related
+AE01443,406-013,406,2026-01-17,2026-02-12,2026-02-01,2026-02-14,48,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01444,406-017,406,2025-11-22,2025-12-02,2025-12-01,2025-12-10,192,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01445,406-017,406,2025-11-12,2025-12-02,2025-12-01,2025-12-10,192,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01446,406-017,406,2025-12-17,2025-12-17,2025-12-01,2025-12-17,7.6,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01447,406-017,406,2026-04-22,2026-06-24,2026-06-01,2026-06-26,48,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01448,406-018,406,2025-09-28,2025-10-07,2025-10-01,2025-10-11,96,N,,General disorders,Fatigue,Moderate,Related
+AE01449,406-018,406,2025-11-08,2025-11-24,2025-11-01,2025-11-29,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01450,406-019,406,2026-02-17,2026-03-25,2026-03-01,2026-03-29,96,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01451,406-019,406,2026-09-01,2026-10-08,2026-10-01,2026-10-10,48,N,,Gastrointestinal disorders,Abdominal pain,Severe,Not related
+AE01452,406-021,406,2025-11-06,2025-11-08,2025-11-01,2025-11-08,5.5,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01453,406-021,406,2025-11-19,2025-11-19,2025-11-01,2025-11-19,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01454,406-021,406,2025-11-16,2025-11-19,2025-11-01,2025-11-19,0,N,,Infections and infestations,Catheter site infection,Mild,Related
+AE01455,406-022,406,2025-11-07,2025-11-16,2025-11-01,2025-11-16,0,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01456,406-022,406,2026-01-16,2026-01-29,2026-01-01,2026-02-01,72,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Not related
+AE01457,406-023,406,2025-11-29,2025-11-29,2025-11-01,2025-11-29,10.8,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01458,406-023,406,2025-12-11,2025-12-20,2025-12-01,2025-12-20,0,N,,Infections and infestations,Peritonitis,Mild,Not related
+AE01459,406-023,406,2025-12-15,2025-12-20,2025-12-01,2025-12-20,0,N,,Vascular disorders,Hypotension,Moderate,Not related
+AE01460,406-023,406,2025-12-25,2026-01-03,2026-01-01,2026-01-03,0,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01461,406-025,406,2025-12-07,2025-12-15,2025-12-01,2025-12-16,24,N,,General disorders,Oedema peripheral,Moderate,Related
+AE01462,406-025,406,2026-01-16,2026-01-23,2026-01-01,2026-01-29,144,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01463,406-025,406,2026-03-11,2026-03-23,2026-03-01,2026-04-02,240,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01464,406-025,406,2026-03-15,2026-03-23,2026-03-01,2026-04-02,240,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01465,406-026,406,2026-01-26,2026-02-13,2026-02-01,2026-02-17,96,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01466,406-027,406,2025-12-24,2025-12-27,2025-12-01,2026-01-09,312,N,,Infections and infestations,Peritonitis,Moderate,Not related
+AE01467,406-027,406,2026-01-03,2026-01-07,2026-01-01,2026-01-12,120,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01468,406-028,406,2026-04-21,2026-04-22,2026-04-01,2026-04-22,1.4,Y,N,Infections and infestations,Catheter site infection,Severe,Related
+AE01469,406-028,406,2026-05-24,2026-05-31,2026-05-01,2026-06-01,24,N,,Infections and infestations,Catheter site infection,Severe,Related
+AE01470,406-028,406,2026-07-31,2026-10-14,2026-10-01,2026-10-15,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01471,406-029,406,2026-03-03,2026-03-17,2026-03-01,2026-03-18,24,N,,Blood and lymphatic system disorders,Anaemia,Mild,Not related
+AE01472,406-029,406,2026-03-05,2026-03-17,2026-03-01,2026-03-18,24,N,,General disorders,Fatigue,Moderate,Not related
+AE01473,406-029,406,2026-04-30,2026-05-07,2026-05-01,2026-05-10,72,N,,General disorders,Fatigue,Mild,Not related
+AE01474,406-030,406,2026-04-02,2026-04-10,2026-04-01,2026-04-11,24,N,,General disorders,Oedema peripheral,Moderate,Not related
+AE01475,406-030,406,2026-04-27,2026-04-30,2026-04-01,2026-05-08,192,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01476,406-031,406,2026-08-11,2026-10-22,2026-10-01,2026-10-28,144,N,,Vascular disorders,Hypertension,Mild,Related
+AE01477,406-032,406,2026-05-29,2026-06-19,2026-06-01,2026-06-21,48,N,,Gastrointestinal disorders,Nausea,Severe,Not related
+AE01478,406-033,406,2026-04-25,2026-04-28,2026-04-01,2026-05-03,120,N,,Metabolism and nutrition disorders,Fluid overload,Moderate,Not related
+AE01479,406-033,406,2026-04-28,2026-04-28,2026-04-01,2026-05-03,120,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01480,406-033,406,2026-06-05,2026-06-26,2026-06-01,2026-06-29,72,N,,General disorders,Oedema peripheral,Moderate,Related
+AE01481,406-034,406,2026-07-23,2026-08-01,2026-08-01,2026-08-01,0,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Related
+AE01482,406-034,406,2026-07-24,2026-07-26,2026-07-01,2026-07-26,2.2,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01483,406-035,406,2026-05-01,2026-05-14,2026-05-01,2026-05-15,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01484,406-036,406,2026-09-21,2026-10-21,2026-10-01,2026-10-25,96,N,,Metabolism and nutrition disorders,Fluid overload,Severe,Related
+AE01485,406-037,406,2026-07-29,2026-08-19,2026-08-01,2026-08-22,72,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01486,406-037,406,2026-10-16,2026-10-18,2026-10-01,2026-10-18,0,N,,Gastrointestinal disorders,Nausea,Mild,Related
+AE01487,406-039,406,2026-05-24,2026-06-12,2026-06-01,2026-06-17,120,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01488,406-039,406,2026-09-03,2026-09-04,2026-09-01,2026-09-08,96,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01489,406-039,406,2026-08-27,2026-09-04,2026-09-01,2026-09-08,96,N,,Gastrointestinal disorders,Nausea,Moderate,Not related
+AE01490,406-040,406,2026-06-05,2026-06-06,2026-06-01,2026-06-06,0,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Not related
+AE01491,406-040,406,2026-06-18,2026-06-20,2026-06-01,2026-06-24,96,N,,General disorders,Fatigue,Mild,Not related
+AE01492,406-040,406,2026-06-20,2026-06-20,2026-06-01,2026-06-24,96,N,,Infections and infestations,Catheter site infection,Mild,Not related
+AE01493,406-043,406,2026-08-08,2026-08-17,2026-08-01,2026-08-18,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01494,406-043,406,2026-07-31,2026-08-01,2026-08-01,2026-08-01,2.5,Y,N,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE01495,406-048,406,2026-09-01,2026-09-09,2026-09-01,2026-09-14,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01496,406-048,406,2026-10-19,2026-10-21,2026-10-01,2026-10-24,72,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01497,407-002,407,2025-08-25,2025-08-31,2025-08-01,2025-09-03,72,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01498,407-002,407,2026-01-17,2026-01-19,2026-01-01,2026-01-19,2.3,Y,N,Infections and infestations,Peritonitis,Severe,Related
+AE01499,407-003,407,2026-01-09,2026-01-09,2026-01-01,2026-01-09,7.2,Y,N,Infections and infestations,Catheter site infection,Severe,Not related
+AE01500,407-008,407,2026-01-17,2026-02-06,2026-02-01,2026-02-07,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01501,407-008,407,2026-01-21,2026-02-06,2026-02-01,2026-02-07,24,N,,Gastrointestinal disorders,Abdominal pain,Mild,Not related
+AE01502,407-008,407,2026-05-18,2026-05-18,2026-05-01,2026-05-18,20.7,Y,N,Infections and infestations,Peritonitis,Severe,Not related
+AE01503,407-009,407,2026-02-05,2026-03-05,2026-03-01,2026-03-12,168,N,,Gastrointestinal disorders,Abdominal pain,Moderate,Not related
+AE01504,407-009,407,2026-04-10,2026-05-24,2026-05-01,2026-06-08,360,N,,General disorders,Fatigue,Moderate,Not related
+AE01505,407-009,407,2026-08-14,2026-08-17,2026-08-01,2026-08-18,24,N,,Vascular disorders,Hypertension,Mild,Not related
+AE01506,407-015,407,2026-06-24,2026-07-03,2026-07-01,2026-07-04,24,N,,Blood and lymphatic system disorders,Anaemia,Severe,Not related
+AE01507,408-004,408,2025-07-03,2025-07-12,2025-07-01,2025-07-13,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Mild,Not related
+AE01508,408-005,408,2025-05-05,2025-05-08,2025-05-01,2025-05-09,24,N,,Infections and infestations,Catheter site infection,Moderate,Not related
+AE01509,408-005,408,2025-06-30,2025-07-31,2025-07-01,2025-08-03,72,N,,Vascular disorders,Hypotension,Mild,Related
+AE01510,408-005,408,2025-09-23,2025-10-04,2025-10-01,2025-10-07,72,N,,Blood and lymphatic system disorders,Anaemia,Mild,Related
+AE01511,408-006,408,2026-01-10,2026-01-16,2026-01-01,2026-01-19,72,N,,Metabolism and nutrition disorders,Fluid overload,Mild,Related
+AE01512,408-006,408,2026-02-14,2026-04-14,2026-04-01,2026-04-17,72,N,,Gastrointestinal disorders,Nausea,Severe,Related
+AE01513,408-006,408,2026-01-27,2026-04-14,2026-04-01,2026-04-17,72,N,,Vascular disorders,Hypotension,Mild,Related
+AE01514,408-009,408,2026-01-23,2026-03-04,2026-03-01,2026-03-08,96,N,,Vascular disorders,Hypotension,Moderate,Related
+AE01515,408-012,408,2025-10-17,2025-10-28,2025-10-01,2025-10-31,72,N,,Gastrointestinal disorders,Abdominal pain,Severe,Related
+AE01516,408-012,408,2025-12-17,2026-01-03,2026-01-01,2026-01-03,0,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01517,408-012,408,2026-10-08,2026-10-18,2026-10-01,2026-10-24,144,N,,Vascular disorders,Hypotension,Severe,Related
+AE01518,408-014,408,2026-08-12,2026-08-12,2026-08-01,2026-08-13,24,N,,Infections and infestations,Peritonitis,Severe,Related
+AE01519,408-015,408,2025-12-29,2026-01-01,2026-01-01,2026-01-03,48,N,,General disorders,Fatigue,Moderate,Related
+AE01520,408-015,408,2026-01-21,2026-01-27,2026-01-01,2026-01-28,24,N,,General disorders,Oedema peripheral,Mild,Related
+AE01521,408-015,408,2026-02-12,2026-02-25,2026-02-01,2026-02-26,24,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01522,408-015,408,2026-02-02,2026-02-25,2026-02-01,2026-02-26,24,N,,Metabolism and nutrition disorders,Hyperkalaemia,Moderate,Not related
+AE01523,408-015,408,2026-05-02,2026-05-20,2026-05-01,2026-05-25,120,N,,Vascular disorders,Hypertension,Moderate,Not related
+AE01524,408-016,408,2025-12-22,2025-12-22,2025-12-01,2025-12-28,144,N,,Infections and infestations,Catheter site infection,Severe,Not related
+AE01525,408-016,408,2026-02-05,2026-02-27,2026-02-01,2026-03-01,48,N,,General disorders,Fatigue,Mild,Related
+AE01526,408-017,408,2026-04-07,2026-04-16,2026-04-01,2026-04-25,216,N,,General disorders,Oedema peripheral,Mild,Not related
+AE01527,408-017,408,2026-08-01,2026-09-02,2026-09-01,2026-09-03,24,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01528,408-018,408,2026-02-15,2026-02-25,2026-02-01,2026-02-28,72,N,,Blood and lymphatic system disorders,Anaemia,Moderate,Not related
+AE01529,408-018,408,2026-04-30,2026-05-24,2026-05-01,2026-06-01,192,N,,Vascular disorders,Hypertension,Mild,Related
+AE01530,408-018,408,2026-05-20,2026-05-24,2026-05-01,2026-06-01,192,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01531,408-018,408,2026-06-16,2026-07-08,2026-07-01,2026-07-09,24,N,,General disorders,Fatigue,Severe,Not related
+AE01532,408-018,408,2026-07-30,2026-10-11,2026-10-01,2026-10-16,120,N,,Vascular disorders,Hypotension,Mild,Not related
+AE01533,408-019,408,2026-02-14,2026-02-16,2026-02-01,2026-02-18,48,N,,Gastrointestinal disorders,Nausea,Mild,Not related
+AE01534,408-022,408,2026-05-16,2026-06-01,2026-06-01,2026-06-02,24,N,,Vascular disorders,Hypertension,Mild,Related

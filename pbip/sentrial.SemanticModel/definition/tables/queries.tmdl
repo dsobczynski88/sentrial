@@ -1,0 +1,124 @@
+table queries
+	lineageTag: cfcd5264-5d11-5ab4-a6d2-3e89f8fc481b
+
+	/// Query identifier.
+	column query_id
+		dataType: string
+		lineageTag: 5ac62338-f3b6-51fa-a79e-4b77b2129af4
+		summarizeBy: none
+		sourceColumn: query_id
+
+		annotation SummarizationSetBy = User
+
+	/// Subject.
+	column subject_id
+		dataType: string
+		lineageTag: e9aca8b6-2aee-5921-8613-b06c874a04af
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = User
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: 9534456c-16b4-5a5e-95bf-aa86d5e28a52
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Visit.
+	column visit_id
+		dataType: string
+		lineageTag: e538e540-b027-5e20-90f5-85b90af48782
+		summarizeBy: none
+		sourceColumn: visit_id
+
+		annotation SummarizationSetBy = User
+
+	/// 'Automatic' (edit check) or 'Manual' (data review).
+	column query_type
+		dataType: string
+		lineageTag: 89364f74-1b65-501c-989e-4d87a8710270
+		summarizeBy: none
+		sourceColumn: query_type
+
+		annotation SummarizationSetBy = User
+
+	/// Opened.
+	column opened_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b0b329f6-5ba9-5d8a-beac-0cdd3db0715e
+		summarizeBy: none
+		sourceColumn: opened_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First day of the opening month (dim_month).
+	column opened_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 0bd219bc-9eb3-51b1-819d-d6b4374bff7f
+		summarizeBy: none
+		sourceColumn: opened_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Closed (blank if open at the data cut).
+	column closed_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: affe3069-71c9-5ab6-a6db-661efcf53d24
+		summarizeBy: none
+		sourceColumn: closed_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// 'Closed' or 'Open'.
+	column query_status
+		dataType: string
+		lineageTag: b4555f95-47f9-5eed-ae4d-44640440f874
+		summarizeBy: none
+		sourceColumn: query_status
+
+		annotation SummarizationSetBy = User
+
+	/// Days open (to closure, or to the data cut if open).
+	column age_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 14bade7a-ad19-5621-810d-c2c2911615e9
+		summarizeBy: none
+		sourceColumn: age_days
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' when open more than 30 days at the data cut.
+	column aged_over_30
+		dataType: string
+		lineageTag: 7c7149e3-88bc-54df-a1d1-0a779b168ec2
+		summarizeBy: none
+		sourceColumn: aged_over_30
+
+		annotation SummarizationSetBy = User
+
+	partition queries = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\queries.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"opened_date", "opened_month", "closed_date", "age_days"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"query_id", type text}, {"subject_id", type text}, {"site_id", type text}, {"visit_id", type text}, {"query_type", type text}, {"opened_date", type date}, {"opened_month", type date}, {"closed_date", type date}, {"query_status", type text}, {"age_days", Int64.Type}, {"aged_over_30", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

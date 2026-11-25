@@ -1,0 +1,153 @@
+table adverse_events
+	lineageTag: d5a8ff92-ddb0-5c72-96bb-9ce534700d2c
+
+	/// AE identifier.
+	column ae_id
+		dataType: string
+		lineageTag: e5078fc8-7a02-56fa-b6c3-54d9c379c017
+		summarizeBy: none
+		sourceColumn: ae_id
+
+		annotation SummarizationSetBy = User
+
+	/// Subject.
+	column subject_id
+		dataType: string
+		lineageTag: 94a7cac3-a107-5610-924e-fb8abebb39d4
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = User
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: c4562d93-57a9-5235-8139-f5ba94b2bbd0
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Onset.
+	column onset_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bb5f413d-14e8-50bb-b241-89a3f01e8eb5
+		summarizeBy: none
+		sourceColumn: onset_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Site became aware.
+	column awareness_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 170d2a44-0eec-51b2-b8e3-c5092e0cea5b
+		summarizeBy: none
+		sourceColumn: awareness_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First day of the awareness month (dim_month).
+	column awareness_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7fdb0f7e-0fb4-5436-809c-1acac8721d55
+		summarizeBy: none
+		sourceColumn: awareness_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Reported in the safety database (blank if not yet reported).
+	column report_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 6ebf198a-d83a-51c4-b82f-eaa2de117ada
+		summarizeBy: none
+		sourceColumn: report_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Hours from awareness to report.
+	column report_delay_hours
+		dataType: double
+		lineageTag: 072e37d5-2564-5cba-99fc-c193af99015e
+		summarizeBy: none
+		sourceColumn: report_delay_hours
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' for SAEs.
+	column serious
+		dataType: string
+		lineageTag: 9cda8144-17f9-5fbc-a04c-6df66c995300
+		summarizeBy: none
+		sourceColumn: serious
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' for SAEs reported more than 24 h after awareness.
+	column reported_late
+		dataType: string
+		lineageTag: ac307d93-6fc3-5be6-9e89-7149fc46a25c
+		summarizeBy: none
+		sourceColumn: reported_late
+
+		annotation SummarizationSetBy = User
+
+	/// System organ class (MedDRA-like, synthetic list).
+	column soc
+		dataType: string
+		lineageTag: 5fe4e10d-b8f9-550d-b0c8-9544c2a257ee
+		summarizeBy: none
+		sourceColumn: soc
+
+		annotation SummarizationSetBy = User
+
+	/// Preferred term (MedDRA-like, synthetic list).
+	column preferred_term
+		dataType: string
+		lineageTag: 39bab47d-a54f-5ad4-a7d3-246bb165bfc4
+		summarizeBy: none
+		sourceColumn: preferred_term
+
+		annotation SummarizationSetBy = User
+
+	/// Mild, Moderate or Severe.
+	column severity
+		dataType: string
+		lineageTag: 285c6371-ea14-5805-9448-dd32e87b29e1
+		summarizeBy: none
+		sourceColumn: severity
+
+		annotation SummarizationSetBy = User
+
+	/// Investigator causality.
+	column related
+		dataType: string
+		lineageTag: d88efe34-a2dc-560f-9c2a-449e645e8231
+		summarizeBy: none
+		sourceColumn: related
+
+		annotation SummarizationSetBy = User
+
+	partition adverse_events = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\adverse_events.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"onset_date", "awareness_date", "awareness_month", "report_date", "report_delay_hours"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"ae_id", type text}, {"subject_id", type text}, {"site_id", type text}, {"onset_date", type date}, {"awareness_date", type date}, {"awareness_month", type date}, {"report_date", type date}, {"report_delay_hours", type number}, {"serious", type text}, {"reported_late", type text}, {"soc", type text}, {"preferred_term", type text}, {"severity", type text}, {"related", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,81 @@
+table historical_qtl_monthly
+	lineageTag: 0e6e2dfb-8504-5891-8cee-e11c6f0a5c18
+
+	/// Completed prior study (fictitious).
+	column historical_study_id
+		dataType: string
+		lineageTag: 1f5363b9-10d2-55ba-868a-184ce9448017
+		summarizeBy: none
+		sourceColumn: historical_study_id
+
+		annotation SummarizationSetBy = User
+
+	/// QTL (dim_metric).
+	column metric_id
+		dataType: string
+		lineageTag: 76718743-362a-548c-be9d-9cb954b1fb46
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Month of that study (1 = first).
+	column study_month_index
+		dataType: int64
+		formatString: 0
+		lineageTag: a6d98065-c9f3-50f4-98dc-6b90f80cff16
+		summarizeBy: none
+		sourceColumn: study_month_index
+
+		annotation SummarizationSetBy = User
+
+	/// Numerator.
+	column x
+		dataType: int64
+		formatString: 0
+		lineageTag: 551bf3e4-e16f-56ca-bb61-5f572ce34127
+		summarizeBy: none
+		sourceColumn: x
+
+		annotation SummarizationSetBy = User
+
+	/// Denominator.
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: 692ae10b-8cb3-517a-bc61-576ea7aee269
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	/// x / n in %.
+	column rate_pct
+		dataType: double
+		lineageTag: 8f2b2703-e4a0-5103-8ad3-368751a87c26
+		summarizeBy: none
+		sourceColumn: rate_pct
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' when n reaches the minimum denominator.
+	column used_in_baseline
+		dataType: string
+		lineageTag: 1ae2611f-30fa-56f8-9745-1bc37f20fb2c
+		summarizeBy: none
+		sourceColumn: used_in_baseline
+
+		annotation SummarizationSetBy = User
+
+	partition historical_qtl_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\historical_qtl_monthly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"study_month_index", "x", "n", "rate_pct"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"historical_study_id", type text}, {"metric_id", type text}, {"study_month_index", Int64.Type}, {"x", Int64.Type}, {"n", Int64.Type}, {"rate_pct", type number}, {"used_in_baseline", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,84 @@
+table enrollment_tracking
+	lineageTag: 5b658a5b-c9a8-5e9c-8abf-f6b4592be282
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: 6f52374f-3ad5-5fb2-8e0e-81e1575aca65
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Month (dim_month).
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 6c817f7b-cdf1-5e3d-9fb0-05595a17c183
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Subjects screened in the month.
+	column screened
+		dataType: int64
+		formatString: 0
+		lineageTag: 7089bfd4-23a7-5c4d-a32f-39e103fcf25c
+		summarizeBy: none
+		sourceColumn: screened
+
+		annotation SummarizationSetBy = User
+
+	/// Subjects randomized in the month.
+	column randomized
+		dataType: int64
+		formatString: 0
+		lineageTag: c0b77253-d8f7-548f-bbc5-9e8777c6c965
+		summarizeBy: none
+		sourceColumn: randomized
+
+		annotation SummarizationSetBy = User
+
+	/// Planned cumulative randomized by month end.
+	column planned_randomized_cum
+		dataType: double
+		lineageTag: 91f74331-6f09-513c-b041-252c95171744
+		summarizeBy: none
+		sourceColumn: planned_randomized_cum
+
+		annotation SummarizationSetBy = User
+
+	/// Actual cumulative randomized by month end.
+	column actual_randomized_cum
+		dataType: int64
+		formatString: 0
+		lineageTag: ae47db6a-0b15-5b9a-914b-504ffe6edcf1
+		summarizeBy: none
+		sourceColumn: actual_randomized_cum
+
+		annotation SummarizationSetBy = User
+
+	/// Actual / planned cumulative (blank before the site has a plan).
+	column actual_vs_plan
+		dataType: double
+		lineageTag: be566549-4aca-5ee5-a062-4508cd25a33f
+		summarizeBy: none
+		sourceColumn: actual_vs_plan
+
+		annotation SummarizationSetBy = User
+
+	partition enrollment_tracking = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\enrollment_tracking.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"month", "screened", "randomized", "planned_randomized_cum", "actual_randomized_cum", "actual_vs_plan"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"site_id", type text}, {"month", type date}, {"screened", Int64.Type}, {"randomized", Int64.Type}, {"planned_randomized_cum", type number}, {"actual_randomized_cum", Int64.Type}, {"actual_vs_plan", type number}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

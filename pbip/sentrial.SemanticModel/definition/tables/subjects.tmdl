@@ -1,0 +1,207 @@
+table subjects
+	lineageTag: 7ac83e79-9bc0-5a1f-a228-75d84d983b30
+
+	/// Subject number '<site>-<seq>'.
+	column subject_id
+		dataType: string
+		lineageTag: c413bf2d-b0aa-5fc1-b6a0-438b7fe84ac7
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = User
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: ef8cb387-dbed-5f43-b24e-c2a3ca959efb
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Informed consent signed.
+	column consent_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b1c695cf-6e42-556b-a191-0eb9fa23df86
+		summarizeBy: none
+		sourceColumn: consent_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// ICF version signed.
+	column icf_version
+		dataType: string
+		lineageTag: 0813a8a7-f9fd-55ae-b3d5-b9050a1a9e12
+		summarizeBy: none
+		sourceColumn: icf_version
+
+		annotation SummarizationSetBy = User
+
+	/// Screening visit.
+	column screening_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d41af323-7b23-520f-80ce-45cdf0a7ace2
+		summarizeBy: none
+		sourceColumn: screening_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First day of the screening month (dim_month).
+	column screening_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f3ea12a5-c57d-5336-862d-6c6802286bc2
+		summarizeBy: none
+		sourceColumn: screening_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Date the eligibility decision was made.
+	column screening_outcome_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 57b74599-3877-57b6-a781-04215a020a71
+		summarizeBy: none
+		sourceColumn: screening_outcome_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// 'Randomized' or 'Screen failure'.
+	column screening_outcome
+		dataType: string
+		lineageTag: 2244537d-f5c7-5245-bed8-f7772a0a2e6e
+		summarizeBy: none
+		sourceColumn: screening_outcome
+
+		annotation SummarizationSetBy = User
+
+	/// Main screen-failure reason (blank if randomized).
+	column screen_fail_reason
+		dataType: string
+		lineageTag: 985e7837-4238-5b61-9829-375e0e7aaa44
+		summarizeBy: none
+		sourceColumn: screen_fail_reason
+
+		annotation SummarizationSetBy = User
+
+	/// Criterion number behind the screen failure.
+	column screen_fail_criterion
+		dataType: string
+		lineageTag: 66bb9e59-0d85-5145-bd82-d58b4c42db48
+		summarizeBy: none
+		sourceColumn: screen_fail_criterion
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' / 'N'.
+	column randomized
+		dataType: string
+		lineageTag: 2101be5a-9d7b-561c-b91c-baea9a231517
+		summarizeBy: none
+		sourceColumn: randomized
+
+		annotation SummarizationSetBy = User
+
+	/// Randomization (Day 1).
+	column randomization_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 06a9623d-ca29-5dc4-ba9c-f582bf44c07f
+		summarizeBy: none
+		sourceColumn: randomization_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Blinded arm label.
+	column arm
+		dataType: string
+		lineageTag: 27eed401-6ada-5c00-a7d2-9ac0331ce48b
+		summarizeBy: none
+		sourceColumn: arm
+
+		annotation SummarizationSetBy = User
+
+	/// Peritoneal dialysis modality at baseline.
+	column dialysis_modality
+		dataType: string
+		lineageTag: 4a41fe79-2ae2-5332-bf67-75a13c97cf71
+		summarizeBy: none
+		sourceColumn: dialysis_modality
+
+		annotation SummarizationSetBy = User
+
+	/// Screen failure, Ongoing, Completed or Discontinued (at the data cut).
+	column subject_status
+		dataType: string
+		lineageTag: 97cf9e13-18f5-5164-b124-842c87307223
+		summarizeBy: none
+		sourceColumn: subject_status
+
+		annotation SummarizationSetBy = User
+
+	/// Early discontinuation date.
+	column discontinuation_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 01271c70-12c9-5a5c-89e3-472a5e505750
+		summarizeBy: none
+		sourceColumn: discontinuation_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Early discontinuation reason.
+	column discontinuation_reason
+		dataType: string
+		lineageTag: dfc08e22-1177-5de0-a432-7853e7f0fa11
+		summarizeBy: none
+		sourceColumn: discontinuation_reason
+
+		annotation SummarizationSetBy = User
+
+	/// Week 52 completion date.
+	column completion_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 101fa999-817e-5f73-9fe4-d552dbb7c1f7
+		summarizeBy: none
+		sourceColumn: completion_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Furthest stage reached: Screened, Randomized, Week 24 reached, Completed.
+	column funnel_stage
+		dataType: string
+		lineageTag: a37159bb-0348-5bcc-90ea-e4c76393a784
+		summarizeBy: none
+		sourceColumn: funnel_stage
+
+		annotation SummarizationSetBy = User
+
+	partition subjects = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\subjects.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"consent_date", "screening_date", "screening_month", "screening_outcome_date", "randomization_date", "discontinuation_date", "completion_date"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"subject_id", type text}, {"site_id", type text}, {"consent_date", type date}, {"icf_version", type text}, {"screening_date", type date}, {"screening_month", type date}, {"screening_outcome_date", type date}, {"screening_outcome", type text}, {"screen_fail_reason", type text}, {"screen_fail_criterion", type text}, {"randomized", type text}, {"randomization_date", type date}, {"arm", type text}, {"dialysis_modality", type text}, {"subject_status", type text}, {"discontinuation_date", type date}, {"discontinuation_reason", type text}, {"completion_date", type date}, {"funnel_stage", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

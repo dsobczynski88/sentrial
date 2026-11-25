@@ -1,0 +1,819 @@
+pd_id,subject_id,site_id,visit_id,pd_date,pd_month,category,description,important,informed_consent,amendment_period
+PD00001,101-001,101,101-001-W12,2025-04-16,2025-04-01,Safety reporting,AE not recorded within the required timeframe,N,N,Pre amendment 2
+PD00002,101-001,101,101-001-W24,2025-07-11,2025-07-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00003,101-001,101,101-001-W36,2025-09-30,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00004,101-008,101,101-008-W52,2026-07-29,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00005,101-010,101,101-010-W52,2026-09-28,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00006,101-011,101,101-011-W12,2026-01-12,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00007,101-011,101,101-011-W16,2026-02-06,2026-02-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00008,101-013,101,101-013-W00,2025-10-25,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00009,101-016,101,101-016-W08,2026-04-01,2026-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00010,101-016,101,101-016-W24,2026-07-19,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00011,102-006,102,102-006-W02,2025-08-31,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00012,102-006,102,102-006-W52,2026-08-20,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00013,102-007,102,102-007-W00,2025-08-19,2025-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00014,102-007,102,102-007-W08,2025-10-14,2025-10-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00015,102-010,102,,2025-10-01,2025-10-01,Informed consent,ICF page missing subject initials,Y,Y,Pre amendment 2
+PD00016,102-010,102,102-010-W08,2025-12-04,2025-12-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00017,102-012,102,,2025-12-12,2025-12-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00018,102-012,102,102-012-W24,2026-06-24,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00019,102-013,102,102-013-W12,2026-04-17,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00020,102-016,102,102-016-W12,2026-07-01,2026-07-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00021,102-016,102,102-016-W24,2026-09-25,2026-09-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00022,103-001,103,103-001-W02,2025-05-07,2025-05-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00023,103-001,103,103-001-W16,2025-08-10,2025-08-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00024,103-001,103,103-001-W24,2025-09-30,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00025,103-003,103,103-003-W08,2025-07-17,2025-07-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00026,103-006,103,103-006-W02,2025-06-18,2025-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00027,103-006,103,103-006-W36,2026-02-16,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00028,103-006,103,103-006-W52,2026-05-29,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00029,103-012,103,103-012-W02,2025-11-03,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00030,103-012,103,103-012-W16,2026-02-05,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00031,103-015,103,103-015-W04,2026-02-06,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00032,103-016,103,103-016-W36,2026-10-23,2026-10-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00033,103-018,103,103-018-W02,2026-02-14,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00034,103-025,103,103-025-W00,2026-07-11,2026-07-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00035,103-025,103,103-025-W02,2026-07-27,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00036,103-028,103,,2026-08-14,2026-08-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00037,104-001,104,104-001-W00,2024-12-28,2024-12-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00038,104-002,104,104-002-W36,2025-09-22,2025-09-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00039,104-011,104,104-011-W04,2025-06-19,2025-06-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00040,104-012,104,104-012-W04,2025-08-01,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00041,104-013,104,,2026-07-09,2026-07-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00042,104-014,104,104-014-W16,2025-10-20,2025-10-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00043,104-014,104,104-014-W36,2026-03-13,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00044,104-018,104,104-018-W24,2026-02-09,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00045,104-023,104,104-023-W12,2026-01-08,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00046,104-024,104,104-024-W08,2025-12-09,2025-12-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00047,104-024,104,104-024-W16,2026-02-06,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00048,104-024,104,104-024-W36,2026-06-25,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00049,104-026,104,104-026-W02,2025-12-17,2025-12-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00050,104-026,104,104-026-W24,2026-05-13,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00051,104-027,104,104-027-W08,2026-02-22,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00052,104-029,104,104-029-W02,2026-02-13,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00053,104-030,104,104-030-W16,2026-06-11,2026-06-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00054,104-030,104,104-030-W16,2026-06-11,2026-06-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00055,104-032,104,104-032-W02,2026-04-01,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00056,104-033,104,104-033-W00,2026-06-19,2026-06-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00057,104-035,104,,2026-06-14,2026-06-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00058,104-037,104,104-037-W02,2026-08-13,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00059,104-040,104,104-040-W04,2026-09-09,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00060,104-040,104,104-040-W08,2026-10-10,2026-10-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00061,105-005,105,105-005-W04,2025-06-10,2025-06-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00062,105-010,105,105-010-W24,2026-01-26,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00063,105-011,105,105-011-W24,2026-01-13,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00064,105-011,105,105-011-W36,2026-04-07,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00065,105-012,105,105-012-W02,2025-09-04,2025-09-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00066,105-015,105,105-015-W16,2026-01-14,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00067,105-015,105,105-015-W52,2026-09-24,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00068,105-020,105,105-020-W04,2026-02-03,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00069,105-021,105,105-021-W24,2026-07-31,2026-07-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00070,105-022,105,105-022-W02,2026-03-04,2026-03-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00071,105-025,105,105-025-W04,2026-04-02,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00072,105-028,105,105-028-W02,2026-05-01,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00073,105-033,105,105-033-W16,2026-09-25,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00074,105-034,105,105-034-W04,2026-08-01,2026-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00075,105-034,105,105-034-W08,2026-08-28,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00076,105-034,105,105-034-W08,2026-08-28,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00077,105-034,105,105-034-W12,2026-09-27,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00078,105-035,105,105-035-W16,2026-10-24,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00079,105-036,105,105-036-W00,2026-07-18,2026-07-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00080,105-038,105,105-038-W04,2026-09-06,2026-09-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00081,105-040,105,,2026-08-22,2026-08-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00082,105-041,105,105-041-W02,2026-09-30,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00083,105-041,105,105-041-W04,2026-10-18,2026-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00084,106-001,106,106-001-W16,2025-07-29,2025-07-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00085,106-001,106,106-001-W24,2025-09-29,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00086,106-002,106,106-002-W12,2025-09-09,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00087,106-002,106,106-002-W36,2026-03-01,2026-03-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00088,106-002,106,106-002-W52,2026-06-13,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00089,106-006,106,106-006-W12,2026-01-11,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00090,106-007,106,106-007-W08,2025-12-17,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00091,106-007,106,106-007-W36,2026-06-29,2026-06-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00092,106-010,106,106-010-W00,2025-11-11,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00093,106-012,106,106-012-W08,2026-01-19,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00094,106-013,106,106-013-W16,2026-04-05,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00095,106-014,106,106-014-W04,2026-01-28,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00096,106-016,106,106-016-W36,2026-10-20,2026-10-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00097,106-016,106,106-016-W36,2026-10-20,2026-10-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00098,106-016,106,106-016-W36,2026-10-20,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00099,106-017,106,106-017-W00,2026-03-04,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00100,106-017,106,106-017-W12,2026-05-28,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00101,106-021,106,106-021-W00,2026-08-22,2026-08-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00102,106-022,106,106-022-W04,2026-10-04,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00103,107-012,107,,2025-04-04,2025-04-01,Informed consent,ICF page missing subject initials,Y,Y,Pre amendment 2
+PD00104,107-015,107,107-015-W36,2026-02-11,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00105,107-017,107,107-017-W04,2025-07-16,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00106,107-018,107,107-018-W08,2025-08-29,2025-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00107,107-018,107,107-018-W52,2026-07-15,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00108,107-020,107,,2025-11-15,2025-11-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00109,107-023,107,107-023-W12,2025-11-15,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00110,107-025,107,107-025-W24,2026-02-10,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00111,107-026,107,107-026-W12,2025-11-17,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00112,107-026,107,,2025-11-30,2025-11-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00113,107-027,107,,2026-04-15,2026-04-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00114,107-031,107,107-031-W24,2026-05-13,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00115,107-041,107,107-041-W12,2026-06-28,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00116,107-042,107,,2026-03-23,2026-03-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00117,107-045,107,107-045-W12,2026-07-24,2026-07-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00118,107-046,107,107-046-W02,2026-05-16,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00119,107-048,107,,2026-05-14,2026-05-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Post amendment 2
+PD00120,107-051,107,107-051-W12,2026-10-05,2026-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00121,107-051,107,107-051-W16,2026-10-29,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00122,108-003,108,108-003-W04,2025-06-14,2025-06-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00123,108-004,108,108-004-W00,2025-06-25,2025-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00124,108-007,108,108-007-W08,2025-09-30,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00125,108-008,108,,2025-07-31,2025-07-01,Informed consent,ICF page missing subject initials,Y,Y,Pre amendment 2
+PD00126,108-014,108,108-014-W08,2026-07-03,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00127,108-015,108,,2026-04-29,2026-04-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00128,108-015,108,108-015-W16,2026-09-01,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00129,108-018,108,108-018-W16,2026-10-22,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00130,109-001,109,109-001-W04,2024-12-28,2024-12-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00131,109-001,109,109-001-W52,2025-12-02,2025-12-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00132,109-003,109,109-003-W02,2025-01-30,2025-01-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00133,109-003,109,109-003-W52,2026-01-13,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00134,109-004,109,109-004-W00,2025-02-27,2025-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00135,109-004,109,109-004-W12,2025-05-21,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00136,109-007,109,109-007-W16,2025-12-12,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00137,109-007,109,109-007-W52,2026-08-09,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00138,109-009,109,109-009-W02,2025-11-24,2025-11-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00139,109-010,109,109-010-W12,2026-02-20,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00140,109-011,109,109-011-W12,2026-03-24,2026-03-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00141,109-011,109,109-011-W36,2026-09-11,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00142,109-012,109,109-012-W00,2026-01-10,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00143,109-013,109,109-013-W04,2026-03-19,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00144,109-014,109,109-014-W04,2026-03-27,2026-03-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00145,109-015,109,109-015-W12,2026-05-29,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00146,109-018,109,109-018-W24,2026-10-07,2026-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00147,109-025,109,109-025-W02,2026-09-17,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00148,110-001,110,110-001-W36,2025-12-13,2025-12-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00149,110-003,110,110-003-W02,2025-06-20,2025-06-01,Safety reporting,AE not recorded within the required timeframe,N,N,Pre amendment 2
+PD00150,110-003,110,110-003-W36,2026-02-14,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00151,110-012,110,110-012-W12,2026-04-04,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00152,110-015,110,110-015-W16,2026-09-26,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00153,111-004,111,111-004-W02,2025-04-04,2025-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00154,111-004,111,111-004-W36,2025-11-24,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00155,111-005,111,111-005-W12,2025-07-05,2025-07-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00156,111-006,111,111-006-W00,2025-04-27,2025-04-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00157,111-006,111,111-006-W08,2025-06-25,2025-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00158,111-008,111,,2025-07-12,2025-07-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Pre amendment 2
+PD00159,111-010,111,111-010-W12,2025-10-31,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00160,111-011,111,111-011-W02,2025-09-12,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00161,111-011,111,111-011-W02,2025-09-12,2025-09-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00162,111-012,111,111-012-W08,2025-11-15,2025-11-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00163,111-012,111,111-012-W24,2026-03-06,2026-03-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00164,111-014,111,111-014-W04,2025-11-20,2025-11-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00165,111-014,111,111-014-W16,2026-02-09,2026-02-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00166,111-016,111,111-016-W16,2026-03-15,2026-03-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00167,111-016,111,111-016-W24,2026-05-23,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00168,112-001,112,112-001-W52,2026-05-10,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00169,112-006,112,112-006-W12,2025-11-10,2025-11-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00170,112-007,112,112-007-W00,2025-08-19,2025-08-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00171,112-008,112,112-008-W16,2026-04-17,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00172,112-009,112,112-009-W08,2026-03-12,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00173,112-009,112,112-009-W36,2026-09-24,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00174,112-012,112,112-012-W08,2026-05-26,2026-05-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00175,112-014,112,112-014-W12,2026-09-05,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00176,113-001,113,113-001-W00,2025-05-07,2025-05-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00177,113-002,113,113-002-W16,2025-12-12,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00178,113-002,113,113-002-W52,2026-08-18,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00179,113-006,113,113-006-W00,2025-10-31,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00180,113-006,113,113-006-W16,2026-02-21,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00181,113-006,113,113-006-W24,2026-04-13,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00182,113-006,113,113-006-W24,2026-04-13,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00183,113-008,113,113-008-W04,2026-01-22,2026-01-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00184,113-008,113,113-008-W04,2026-01-22,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00185,113-009,113,113-009-W12,2026-05-26,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00186,113-011,113,113-011-W08,2026-07-30,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00187,114-001,114,114-001-W08,2025-04-30,2025-04-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00188,114-001,114,114-001-W12,2025-05-27,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00189,114-002,114,114-002-W00,2025-04-06,2025-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00190,114-002,114,114-002-W02,2025-04-19,2025-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00191,114-002,114,114-002-W04,2025-05-06,2025-05-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00192,114-002,114,114-002-W16,2025-07-24,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00193,114-002,114,114-002-W16,2025-07-24,2025-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00194,114-003,114,114-003-W00,2025-03-26,2025-03-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00195,114-004,114,114-004-W08,2025-06-02,2025-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00196,114-005,114,,2025-03-20,2025-03-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Pre amendment 2
+PD00197,114-012,114,114-012-W08,2025-11-01,2025-11-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00198,114-013,114,114-013-W00,2025-09-30,2025-09-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00199,114-013,114,114-013-W24,2026-03-16,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00200,114-013,114,114-013-W36,2026-06-21,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00201,114-018,114,114-018-W04,2026-02-06,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00202,114-018,114,114-018-W36,2026-09-08,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00203,114-020,114,114-020-W00,2026-01-26,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00204,114-022,114,114-022-W02,2026-03-05,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00205,114-022,114,114-022-W12,2026-05-08,2026-05-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00206,114-023,114,114-023-W00,2026-02-19,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00207,114-023,114,114-023-W08,2026-04-12,2026-04-01,Eligibility,Subject randomized without meeting an eligibility criterion,N,N,Post amendment 2
+PD00208,114-023,114,114-023-W36,2026-10-23,2026-10-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00209,114-024,114,,2026-02-01,2026-02-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Post amendment 2
+PD00210,114-024,114,114-024-W24,2026-08-17,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00211,114-025,114,114-025-W02,2026-03-23,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00212,114-025,114,114-025-W04,2026-04-09,2026-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00213,114-026,114,,2026-02-11,2026-02-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Post amendment 2
+PD00214,114-026,114,114-026-W04,2026-04-17,2026-04-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00215,114-026,114,114-026-W08,2026-05-07,2026-05-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00216,114-026,114,114-026-W24,2026-08-26,2026-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00217,114-028,114,114-028-W00,2026-03-26,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00218,114-029,114,114-029-W02,2026-04-12,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00219,114-029,114,114-029-W02,2026-04-12,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00220,114-029,114,114-029-W08,2026-06-01,2026-06-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00221,114-029,114,,2026-06-06,2026-06-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00222,114-029,114,114-029-W24,2026-09-12,2026-09-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00223,114-031,114,114-031-W04,2026-05-05,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00224,114-031,114,114-031-W04,2026-05-05,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00225,114-035,114,114-035-W02,2026-08-01,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00226,201-001,201,201-001-W36,2025-11-24,2025-11-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00227,201-004,201,201-004-W36,2026-01-11,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00228,201-004,201,201-004-W52,2026-05-14,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00229,201-004,201,201-004-W52,2026-05-14,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00230,201-006,201,201-006-W08,2025-12-02,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00231,201-008,201,201-008-W12,2026-05-23,2026-05-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00232,201-009,201,201-009-W24,2026-08-26,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00233,201-013,201,,2026-04-15,2026-04-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00234,201-016,201,201-016-W12,2026-10-30,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00235,202-002,202,202-002-W12,2025-05-30,2025-05-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00236,202-008,202,202-008-W08,2025-05-30,2025-05-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00237,202-009,202,202-009-W02,2025-04-24,2025-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00238,202-013,202,202-013-W02,2025-09-15,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00239,202-013,202,202-013-W52,2026-09-05,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00240,202-013,202,202-013-W52,2026-09-05,2026-09-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00241,202-014,202,202-014-W08,2025-11-10,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00242,202-015,202,,2025-12-10,2025-12-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00243,202-019,202,202-019-W04,2026-03-01,2026-03-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00244,202-019,202,202-019-W12,2026-04-28,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00245,202-030,202,,2026-09-11,2026-09-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00246,202-031,202,202-031-W00,2026-08-20,2026-08-01,Visit schedule,Visit performed outside the protocol window,Y,N,Post amendment 2
+PD00247,202-031,202,202-031-W04,2026-09-15,2026-09-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00248,203-001,203,203-001-W02,2025-05-19,2025-05-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00249,203-002,203,,2025-04-22,2025-04-01,Informed consent,ICF page missing subject initials,Y,Y,Pre amendment 2
+PD00250,203-003,203,203-003-W04,2025-07-08,2025-07-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00251,203-006,203,203-006-W16,2025-11-22,2025-11-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00252,203-009,203,203-009-W02,2025-09-18,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00253,203-010,203,203-010-W02,2025-10-14,2025-10-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00254,203-010,203,203-010-W16,2026-01-15,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00255,203-011,203,203-011-W04,2025-11-08,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00256,203-012,203,203-012-W12,2026-01-26,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00257,203-017,203,203-017-W36,2026-08-30,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00258,203-019,203,203-019-W36,2026-10-03,2026-10-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00259,203-021,203,203-021-W00,2026-03-05,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00260,203-021,203,203-021-W12,2026-05-31,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00261,203-022,203,203-022-W24,2026-08-15,2026-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00262,203-023,203,203-023-W00,2026-04-15,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00263,203-023,203,203-023-W12,2026-07-08,2026-07-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00264,203-024,203,203-024-W02,2026-04-26,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00265,203-024,203,203-024-W08,2026-06-11,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00266,203-028,203,203-028-W08,2026-08-06,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00267,203-031,203,203-031-W08,2026-10-01,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00268,203-032,203,203-032-W08,2026-10-01,2026-10-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00269,204-001,204,204-001-W24,2025-05-17,2025-05-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00270,204-003,204,204-003-W02,2025-01-23,2025-01-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00271,204-003,204,204-003-W04,2025-02-07,2025-02-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00272,204-003,204,204-003-W12,2025-04-08,2025-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00273,204-007,204,204-007-W12,2025-06-09,2025-06-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00274,204-007,204,204-007-W12,2025-06-09,2025-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00275,204-008,204,204-008-W16,2025-07-05,2025-07-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00276,204-008,204,204-008-W24,2025-09-09,2025-09-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00277,204-009,204,204-009-W02,2025-04-12,2025-04-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00278,204-009,204,204-009-W08,2025-06-01,2025-06-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00279,204-009,204,204-009-W16,2025-07-29,2025-07-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Pre amendment 2
+PD00280,204-009,204,204-009-W24,2025-09-13,2025-09-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00281,204-009,204,204-009-W36,2025-12-02,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00282,204-012,204,204-012-W00,2025-05-18,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00283,204-012,204,204-012-W00,2025-05-18,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00284,204-012,204,204-012-W02,2025-05-31,2025-05-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00285,204-013,204,204-013-W36,2026-01-14,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00286,204-014,204,204-014-W02,2025-06-24,2025-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00287,204-014,204,204-014-W16,2025-10-01,2025-10-01,Safety reporting,AE not recorded within the required timeframe,N,N,Pre amendment 2
+PD00288,204-014,204,204-014-W24,2025-11-23,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00289,204-014,204,204-014-W24,2025-11-23,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00290,204-016,204,204-016-W04,2025-08-18,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00291,204-018,204,204-018-W02,2025-08-02,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00292,204-018,204,204-018-W08,2025-09-17,2025-09-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00293,204-018,204,204-018-W08,2025-09-17,2025-09-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00294,204-020,204,204-020-W24,2026-01-15,2026-01-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00295,204-020,204,204-020-W52,2026-07-22,2026-07-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00296,204-021,204,204-021-W08,2025-09-30,2025-09-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00297,204-024,204,204-024-W02,2025-09-27,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00298,204-024,204,204-024-W36,2026-05-21,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00299,204-024,204,204-024-W36,2026-05-21,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00300,204-024,204,204-024-W52,2026-09-17,2026-09-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00301,204-024,204,204-024-W52,2026-09-17,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00302,204-025,204,204-025-W52,2026-10-26,2026-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00303,204-026,204,204-026-W52,2026-10-28,2026-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00304,204-027,204,204-027-W00,2025-11-05,2025-11-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00305,204-027,204,204-027-W12,2026-02-02,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00306,204-027,204,204-027-W12,2026-02-02,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00307,204-029,204,204-029-W16,2026-03-21,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00308,204-030,204,204-030-W00,2025-12-25,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00309,204-030,204,204-030-W00,2025-12-25,2025-12-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00310,204-031,204,204-031-W12,2026-04-25,2026-04-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00311,204-031,204,204-031-W36,2026-10-15,2026-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00312,204-033,204,204-033-W04,2026-04-08,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00313,204-036,204,204-036-W08,2026-06-10,2026-06-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00314,204-036,204,204-036-W16,2026-08-02,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00315,204-037,204,204-037-W02,2026-05-28,2026-05-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00316,204-037,204,204-037-W04,2026-06-12,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00317,204-037,204,204-037-W24,2026-10-25,2026-10-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00318,204-038,204,204-038-W02,2026-06-10,2026-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00319,204-038,204,204-038-W04,2026-06-24,2026-06-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00320,204-045,204,204-045-W02,2026-09-01,2026-09-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00321,204-045,204,204-045-W04,2026-09-16,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00322,205-002,205,205-002-W08,2025-07-20,2025-07-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00323,205-004,205,205-004-W36,2026-02-06,2026-02-01,Visit schedule,Visit performed outside the protocol window,Y,N,Post amendment 2
+PD00324,205-006,205,,2025-05-15,2025-05-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Pre amendment 2
+PD00325,205-007,205,205-007-W52,2026-07-18,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00326,205-008,205,,2025-06-26,2025-06-01,Informed consent,ICF page missing subject initials,Y,Y,Pre amendment 2
+PD00327,205-011,205,,2025-08-19,2025-08-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Pre amendment 2
+PD00328,205-015,205,205-015-W36,2026-07-12,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00329,205-015,205,205-015-W36,2026-07-12,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00330,205-017,205,205-017-W12,2026-03-04,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00331,205-017,205,205-017-W36,2026-08-17,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00332,205-018,205,,2025-12-13,2025-12-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00333,205-018,205,205-018-W00,2025-12-23,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00334,205-019,205,205-019-W24,2026-06-27,2026-06-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00335,205-028,205,205-028-W04,2026-05-08,2026-05-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00336,205-032,205,205-032-W24,2026-10-23,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00337,205-037,205,205-037-W12,2026-10-23,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00338,206-004,206,206-004-W36,2025-12-07,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00339,206-004,206,206-004-W36,2025-12-07,2025-12-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00340,206-007,206,206-007-W36,2026-03-25,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00341,206-010,206,206-010-W00,2025-09-22,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00342,206-010,206,206-010-W00,2025-09-22,2025-09-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00343,206-013,206,206-013-W52,2026-09-23,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00344,206-014,206,206-014-W24,2026-05-21,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00345,206-015,206,206-015-W00,2025-12-24,2025-12-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00346,206-015,206,206-015-W08,2026-02-22,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00347,206-016,206,206-016-W08,2026-03-16,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00348,206-016,206,206-016-W24,2026-07-01,2026-07-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00349,206-017,206,206-017-W04,2026-04-22,2026-04-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00350,206-017,206,206-017-W04,2026-04-22,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00351,206-017,206,206-017-W08,2026-05-21,2026-05-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00352,206-020,206,206-020-W04,2026-08-27,2026-08-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00353,206-021,206,206-021-W08,2026-10-05,2026-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00354,207-002,207,207-002-W00,2025-01-14,2025-01-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00355,207-002,207,207-002-W16,2025-05-04,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00356,207-006,207,207-006-W52,2026-02-13,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00357,207-008,207,207-008-W36,2026-02-19,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00358,207-009,207,,2025-06-05,2025-06-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Pre amendment 2
+PD00359,207-010,207,207-010-W02,2025-07-29,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00360,207-011,207,207-011-W12,2025-09-27,2025-09-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00361,207-011,207,207-011-W24,2025-12-30,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00362,207-011,207,207-011-W36,2026-03-23,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00363,207-011,207,207-011-W36,2026-03-23,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00364,207-015,207,207-015-W36,2026-05-11,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00365,207-015,207,207-015-W52,2026-08-24,2026-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00366,207-016,207,207-016-W08,2025-10-16,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00367,207-016,207,207-016-W52,2026-08-19,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00368,207-017,207,207-017-W12,2025-11-13,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00369,207-017,207,207-017-W24,2026-02-05,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00370,207-018,207,207-018-W24,2026-03-03,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00371,207-020,207,207-020-W36,2026-06-05,2026-06-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00372,207-021,207,207-021-W36,2026-05-30,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00373,207-024,207,207-024-W24,2026-04-07,2026-04-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00374,207-027,207,207-027-W00,2025-12-08,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00375,207-027,207,207-027-W12,2026-03-05,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00376,207-033,207,207-033-W08,2026-04-16,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00377,207-037,207,207-037-W08,2026-06-11,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00378,207-038,207,207-038-W02,2026-05-18,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00379,207-041,207,207-041-W12,2026-08-10,2026-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00380,207-042,207,,2026-05-16,2026-05-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00381,207-042,207,207-042-W02,2026-06-25,2026-06-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00382,207-043,207,207-043-W12,2026-09-30,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00383,207-044,207,207-044-W08,2026-09-20,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00384,208-002,208,208-002-W16,2025-09-20,2025-09-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00385,208-003,208,208-003-W16,2025-10-17,2025-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00386,208-013,208,208-013-W08,2025-12-02,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00387,208-016,208,,2025-11-08,2025-11-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00388,208-020,208,208-020-W16,2026-05-08,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00389,208-021,208,208-021-W04,2026-02-22,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00390,208-024,208,208-024-W24,2026-08-13,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00391,208-032,208,208-032-W02,2026-08-10,2026-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00392,208-032,208,208-032-W02,2026-08-10,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00393,209-005,209,209-005-W16,2026-01-27,2026-01-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00394,209-006,209,209-006-W04,2025-12-31,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00395,209-006,209,209-006-W08,2026-01-31,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00396,209-006,209,209-006-W16,2026-04-01,2026-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00397,209-009,209,209-009-W36,2026-10-22,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00398,209-012,209,209-012-W04,2026-05-22,2026-05-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00399,209-012,209,209-012-W12,2026-07-19,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00400,209-012,209,209-012-W12,2026-07-19,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00401,209-014,209,209-014-W02,2026-05-21,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00402,209-014,209,209-014-W04,2026-06-04,2026-06-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00403,209-016,209,209-016-W00,2026-05-27,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00404,210-003,210,210-003-W52,2026-05-16,2026-05-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00405,210-007,210,210-007-W16,2025-09-13,2025-09-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00406,210-008,210,210-008-W12,2025-08-24,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00407,210-008,210,210-008-W24,2025-11-20,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00408,210-012,210,210-012-W00,2025-06-16,2025-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00409,210-012,210,210-012-W36,2026-02-22,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00410,210-013,210,210-013-W02,2025-07-04,2025-07-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00411,210-013,210,210-013-W12,2025-09-12,2025-09-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00412,210-013,210,210-013-W16,2025-10-19,2025-10-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00413,210-014,210,210-014-W02,2025-07-10,2025-07-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Pre amendment 2
+PD00414,210-014,210,210-014-W16,2025-10-21,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00415,210-014,210,210-014-W36,2026-03-12,2026-03-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00416,210-014,210,210-014-W36,2026-03-12,2026-03-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00417,210-017,210,210-017-W00,2025-08-07,2025-08-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Pre amendment 2
+PD00418,210-017,210,210-017-W16,2025-11-30,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00419,210-017,210,210-017-W36,2026-04-24,2026-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00420,210-017,210,210-017-W52,2026-08-06,2026-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00421,210-018,210,210-018-W16,2025-11-09,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00422,210-018,210,210-018-W16,2025-11-09,2025-11-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00423,210-023,210,210-023-W02,2025-09-04,2025-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00424,210-023,210,210-023-W24,2026-02-16,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00425,210-024,210,210-024-W36,2026-05-30,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00426,210-026,210,210-026-W02,2025-10-12,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00427,210-026,210,210-026-W36,2026-06-05,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00428,210-027,210,210-027-W08,2025-11-21,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00429,210-027,210,210-027-W12,2025-12-18,2025-12-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00430,210-028,210,210-028-W02,2025-11-01,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00431,210-028,210,210-028-W12,2026-01-13,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00432,210-028,210,210-028-W16,2026-02-13,2026-02-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00433,210-030,210,,2025-10-13,2025-10-01,Informed consent,ICF signed after the first study procedure,Y,Y,Pre amendment 2
+PD00434,210-030,210,210-030-W52,2026-10-23,2026-10-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00435,210-034,210,210-034-W08,2026-02-04,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00436,210-034,210,210-034-W36,2026-08-18,2026-08-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00437,210-037,210,210-037-W12,2026-04-01,2026-04-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00438,210-037,210,210-037-W12,2026-04-01,2026-04-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00439,210-041,210,210-041-W02,2026-03-10,2026-03-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00440,210-041,210,210-041-W24,2026-08-07,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00441,210-044,210,210-044-W00,2026-03-27,2026-03-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00442,210-044,210,210-044-W02,2026-04-21,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00443,210-044,210,210-044-W24,2026-09-02,2026-09-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00444,210-048,210,210-048-W00,2026-05-21,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00445,210-048,210,210-048-W02,2026-06-08,2026-06-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00446,210-049,210,210-049-W02,2026-06-08,2026-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00447,210-049,210,210-049-W08,2026-07-24,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00448,210-050,210,210-050-W00,2026-05-29,2026-05-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00449,210-051,210,210-051-W00,2026-06-18,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00450,210-053,210,,2026-05-29,2026-05-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00451,210-055,210,210-055-W00,2026-07-03,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00452,210-055,210,210-055-W08,2026-08-27,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00453,210-055,210,210-055-W08,2026-08-27,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00454,210-055,210,210-055-W08,2026-08-27,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00455,210-058,210,210-058-W00,2026-07-17,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00456,210-058,210,210-058-W02,2026-08-03,2026-08-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00457,210-059,210,210-059-W02,2026-08-12,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00458,210-062,210,,2026-09-05,2026-09-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00459,210-062,210,210-062-W08,2026-10-24,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00460,301-002,301,301-002-W00,2025-03-07,2025-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00461,301-004,301,301-004-W02,2025-07-02,2025-07-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00462,301-005,301,301-005-W24,2025-12-15,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00463,301-006,301,301-006-W36,2026-05-25,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00464,301-008,301,301-008-W00,2025-10-22,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00465,301-008,301,301-008-W00,2025-10-22,2025-10-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00466,301-008,301,301-008-W12,2026-01-17,2026-01-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00467,301-009,301,301-009-W00,2025-10-26,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00468,301-009,301,301-009-W02,2025-11-08,2025-11-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00469,301-009,301,301-009-W04,2025-11-21,2025-11-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00470,301-009,301,301-009-W08,2025-12-18,2025-12-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00471,301-010,301,301-010-W36,2026-07-23,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00472,301-014,301,301-014-W00,2026-07-05,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00473,301-014,301,301-014-W12,2026-09-25,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00474,301-014,301,301-014-W16,2026-10-21,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00475,301-015,301,301-015-W04,2026-07-29,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00476,302-002,302,302-002-W24,2025-11-05,2025-11-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00477,302-003,302,302-003-W00,2025-05-17,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00478,302-005,302,302-005-W02,2025-07-24,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00479,302-006,302,302-006-W52,2026-07-08,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00480,302-007,302,302-007-W02,2025-08-11,2025-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00481,302-009,302,,2025-09-14,2025-09-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Pre amendment 2
+PD00482,302-011,302,302-011-W52,2026-08-17,2026-08-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00483,302-015,302,,2025-12-13,2025-12-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00484,302-015,302,302-015-W02,2026-01-09,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00485,302-015,302,302-015-W02,2026-01-09,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00486,302-016,302,302-016-W02,2026-02-24,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00487,302-018,302,302-018-W16,2026-07-02,2026-07-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00488,302-019,302,302-019-W02,2026-04-17,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00489,302-019,302,302-019-W04,2026-04-26,2026-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00490,302-020,302,302-020-W04,2026-08-30,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00491,302-021,302,302-021-W04,2026-09-11,2026-09-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00492,303-001,303,303-001-W04,2025-01-10,2025-01-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00493,303-001,303,303-001-W52,2025-12-23,2025-12-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00494,303-002,303,303-002-W00,2024-12-27,2024-12-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00495,303-003,303,303-003-W36,2025-09-09,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00496,303-003,303,303-003-W52,2025-12-24,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00497,303-004,303,,2025-01-29,2025-01-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Pre amendment 2
+PD00498,303-004,303,303-004-W08,2025-03-09,2025-03-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00499,303-006,303,303-006-W02,2025-03-04,2025-03-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00500,303-007,303,303-007-W12,2025-05-02,2025-05-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00501,303-007,303,303-007-W24,2025-08-03,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00502,303-008,303,303-008-W12,2025-05-17,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00503,303-008,303,303-008-W52,2026-02-25,2026-02-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00504,303-010,303,303-010-W12,2025-08-02,2025-08-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00505,303-011,303,303-011-W04,2025-06-03,2025-06-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00506,303-011,303,303-011-W52,2026-05-04,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00507,303-015,303,303-015-W16,2025-11-05,2025-11-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00508,303-018,303,303-018-W12,2025-11-13,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00509,303-022,303,303-022-W04,2025-12-10,2025-12-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00510,303-022,303,303-022-W24,2026-05-05,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00511,303-025,303,,2025-11-03,2025-11-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00512,303-025,303,303-025-W02,2025-11-29,2025-11-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00513,303-025,303,303-025-W04,2025-12-13,2025-12-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00514,303-026,303,303-026-W04,2026-01-01,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00515,303-026,303,303-026-W04,2026-01-01,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00516,303-026,303,303-026-W08,2026-01-31,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00517,303-027,303,303-027-W00,2026-01-10,2026-01-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00518,303-027,303,303-027-W02,2026-01-21,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00519,303-027,303,303-027-W16,2026-05-16,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00520,303-028,303,303-028-W02,2026-01-29,2026-01-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00521,303-029,303,303-029-W24,2026-08-24,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00522,303-030,303,303-030-W12,2026-06-09,2026-06-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00523,303-030,303,303-030-W16,2026-07-04,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00524,303-030,303,303-030-W24,2026-09-01,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00525,303-032,303,,2026-03-15,2026-03-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00526,303-032,303,303-032-W24,2026-09-02,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00527,303-033,303,303-033-W12,2026-06-21,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00528,303-033,303,303-033-W16,2026-07-21,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00529,303-035,303,303-035-W04,2026-05-20,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00530,303-036,303,303-036-W12,2026-08-04,2026-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00531,303-036,303,303-036-W12,2026-08-04,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00532,303-037,303,303-037-W00,2026-06-29,2026-06-01,Visit schedule,Visit performed outside the protocol window,Y,N,Post amendment 2
+PD00533,304-001,304,304-001-W52,2026-05-17,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00534,304-004,304,304-004-W24,2025-12-30,2025-12-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00535,304-005,304,304-005-W02,2025-08-22,2025-08-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00536,304-008,304,304-008-W16,2025-12-14,2025-12-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00537,304-010,304,304-010-W16,2025-12-31,2025-12-01,Eligibility,Subject randomized without meeting an eligibility criterion,N,N,Post amendment 2
+PD00538,304-011,304,304-011-W00,2025-09-25,2025-09-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00539,304-011,304,304-011-W00,2025-09-25,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00540,304-011,304,304-011-W08,2025-11-20,2025-11-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00541,304-012,304,304-012-W36,2026-06-15,2026-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00542,304-013,304,304-013-W04,2025-11-25,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00543,304-019,304,304-019-W08,2026-03-05,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00544,304-019,304,304-019-W16,2026-04-26,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00545,304-020,304,304-020-W04,2026-02-27,2026-02-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00546,304-022,304,304-022-W16,2026-06-22,2026-06-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00547,304-022,304,304-022-W16,2026-06-22,2026-06-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00548,304-025,304,304-025-W16,2026-08-19,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00549,304-029,304,304-029-W04,2026-08-01,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00550,304-029,304,304-029-W08,2026-08-31,2026-08-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00551,304-030,304,304-030-W02,2026-07-29,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00552,304-030,304,304-030-W04,2026-08-11,2026-08-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00553,304-031,304,304-031-W02,2026-08-06,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00554,304-032,304,304-032-W04,2026-08-14,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00555,304-032,304,304-032-W12,2026-10-05,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00556,304-033,304,304-033-W04,2026-09-05,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00557,304-033,304,304-033-W08,2026-09-30,2026-09-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00558,305-001,305,305-001-W02,2025-07-06,2025-07-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00559,305-001,305,305-001-W24,2025-12-03,2025-12-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00560,305-002,305,305-002-W00,2025-08-08,2025-08-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00561,305-004,305,305-004-W00,2025-09-22,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00562,305-004,305,305-004-W52,2026-09-22,2026-09-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00563,305-005,305,305-005-W24,2026-08-16,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00564,305-006,305,305-006-W08,2026-07-23,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00565,306-001,306,306-001-W16,2025-09-05,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00566,306-002,306,306-002-W04,2025-07-06,2025-07-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00567,306-003,306,306-003-W04,2025-07-08,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00568,306-003,306,306-003-W52,2026-06-07,2026-06-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00569,306-006,306,306-006-W36,2026-04-10,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00570,306-007,306,,2025-10-12,2025-10-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Pre amendment 2
+PD00571,306-007,306,,2026-08-08,2026-08-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00572,306-009,306,306-009-W16,2026-01-03,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00573,306-011,306,306-011-W02,2025-10-13,2025-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00574,306-012,306,306-012-W02,2025-10-31,2025-10-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00575,306-014,306,306-014-W52,2026-10-30,2026-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00576,306-015,306,,2025-11-05,2025-11-01,Informed consent,ICF signed after the first study procedure,Y,Y,Post amendment 2
+PD00577,306-017,306,306-017-W00,2025-12-16,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00578,306-019,306,306-019-W24,2026-05-26,2026-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00579,306-022,306,306-022-W00,2026-01-31,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00580,306-024,306,306-024-W02,2026-03-02,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00581,306-024,306,306-024-W24,2026-07-29,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00582,306-027,306,306-027-W24,2026-08-10,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00583,306-028,306,306-028-W00,2026-03-06,2026-03-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00584,306-028,306,306-028-W12,2026-05-31,2026-05-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00585,306-031,306,306-031-W02,2026-06-17,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00586,306-031,306,306-031-W02,2026-06-17,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00587,306-031,306,306-031-W16,2026-09-25,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00588,306-032,306,306-032-W02,2026-06-25,2026-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00589,306-033,306,306-033-W02,2026-07-08,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00590,306-034,306,306-034-W02,2026-07-10,2026-07-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00591,306-037,306,,2026-08-26,2026-08-01,Informed consent,ICF page missing subject initials,Y,Y,Post amendment 2
+PD00592,307-001,307,307-001-W08,2025-04-19,2025-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00593,307-001,307,307-001-W52,2026-02-17,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00594,307-003,307,307-003-W00,2025-02-21,2025-02-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00595,307-003,307,307-003-W00,2025-02-21,2025-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00596,307-003,307,307-003-W02,2025-03-09,2025-03-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00597,307-003,307,307-003-W24,2025-08-06,2025-08-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00598,307-004,307,307-004-W36,2025-12-17,2025-12-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00599,307-009,307,307-009-W24,2025-11-13,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00600,307-010,307,307-010-W02,2025-06-24,2025-06-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00601,307-010,307,307-010-W36,2026-02-18,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00602,307-010,307,307-010-W52,2026-06-11,2026-06-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00603,307-012,307,307-012-W16,2025-10-19,2025-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00604,307-012,307,307-012-W24,2025-12-16,2025-12-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00605,307-014,307,,2025-07-12,2025-07-01,Informed consent,ICF signed after the first study procedure,Y,Y,Pre amendment 2
+PD00606,307-015,307,307-015-W02,2025-08-30,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00607,307-015,307,307-015-W02,2025-08-30,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00608,307-016,307,307-016-W36,2026-04-23,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00609,307-018,307,307-018-W08,2025-11-13,2025-11-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00610,307-018,307,307-018-W08,2025-11-13,2025-11-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00611,307-018,307,307-018-W16,2025-12-31,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00612,307-019,307,307-019-W00,2025-09-16,2025-09-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00613,307-019,307,307-019-W24,2026-03-07,2026-03-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00614,307-020,307,307-020-W52,2026-10-15,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00615,307-021,307,307-021-W16,2026-02-21,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00616,307-021,307,307-021-W24,2026-04-09,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00617,307-023,307,307-023-W02,2025-12-27,2025-12-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00618,307-025,307,307-025-W00,2025-12-31,2025-12-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00619,307-025,307,307-025-W16,2026-04-26,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00620,307-025,307,307-025-W16,2026-04-26,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00621,307-030,307,307-030-W02,2026-01-06,2026-01-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00622,307-030,307,307-030-W02,2026-01-06,2026-01-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00623,307-030,307,307-030-W12,2026-03-16,2026-03-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00624,307-031,307,307-031-W04,2026-02-02,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00625,307-031,307,307-031-W04,2026-02-02,2026-02-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00626,307-031,307,307-031-W08,2026-02-28,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00627,307-032,307,307-032-W02,2026-02-03,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00628,307-035,307,307-035-W12,2026-06-06,2026-06-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00629,307-036,307,307-036-W00,2026-05-04,2026-05-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00630,307-036,307,307-036-W08,2026-06-24,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00631,307-037,307,307-037-W08,2026-07-22,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00632,307-039,307,307-039-W04,2026-07-10,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00633,307-039,307,307-039-W16,2026-09-28,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00634,307-042,307,307-042-W04,2026-09-03,2026-09-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00635,307-043,307,307-043-W12,2026-10-26,2026-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00636,307-047,307,307-047-W04,2026-10-06,2026-10-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00637,308-002,308,308-002-W00,2025-01-12,2025-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00638,308-003,308,308-003-W52,2026-01-16,2026-01-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00639,308-003,308,308-003-W52,2026-01-16,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00640,308-004,308,308-004-W04,2025-03-08,2025-03-01,IP administration,Dialysis prescription not per protocol,N,N,Pre amendment 2
+PD00641,308-007,308,308-007-W52,2026-03-25,2026-03-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00642,308-007,308,308-007-W52,2026-03-25,2026-03-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00643,308-008,308,308-008-W36,2025-12-16,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00644,308-011,308,308-011-W52,2026-08-04,2026-08-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00645,308-013,308,308-013-W24,2026-03-05,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00646,308-015,308,308-015-W24,2026-04-07,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00647,308-015,308,308-015-W36,2026-06-30,2026-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00648,308-017,308,308-017-W02,2026-02-25,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00649,308-021,308,308-021-W08,2026-07-28,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00650,308-021,308,308-021-W16,2026-10-06,2026-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00651,308-022,308,308-022-W04,2026-08-14,2026-08-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00652,308-024,308,308-024-W00,2026-07-23,2026-07-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00653,401-002,401,401-002-W08,2025-06-04,2025-06-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00654,401-005,401,401-005-W16,2026-01-01,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00655,401-005,401,401-005-W24,2026-02-28,2026-02-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00656,401-005,401,,2026-02-08,2026-02-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00657,401-007,401,401-007-W04,2025-12-23,2025-12-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00658,401-007,401,401-007-W16,2026-03-12,2026-03-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00659,401-009,401,401-009-W08,2026-02-11,2026-02-01,Visit schedule,Visit performed outside the protocol window,Y,N,Post amendment 2
+PD00660,401-010,401,401-010-W04,2026-01-24,2026-01-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00661,401-022,401,401-022-W16,2026-07-21,2026-07-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00662,401-023,401,401-023-W04,2026-04-30,2026-04-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00663,401-023,401,401-023-W08,2026-06-03,2026-06-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00664,401-024,401,401-024-W00,2026-04-20,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00665,401-025,401,401-025-W00,2026-05-18,2026-05-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00666,401-027,401,401-027-W12,2026-08-31,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00667,401-028,401,401-028-W04,2026-07-31,2026-07-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00668,402-001,402,402-001-W08,2025-07-17,2025-07-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00669,402-001,402,402-001-W52,2026-05-21,2026-05-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00670,402-002,402,402-002-W04,2025-07-04,2025-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00671,402-005,402,402-005-W36,2026-02-26,2026-02-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00672,402-007,402,402-007-W52,2026-07-12,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00673,402-011,402,402-011-W04,2025-08-31,2025-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00674,402-011,402,402-011-W24,2026-01-19,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00675,402-012,402,402-012-W52,2026-09-13,2026-09-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00676,402-012,402,402-012-W52,2026-09-13,2026-09-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00677,402-024,402,402-024-W00,2026-04-21,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00678,402-024,402,402-024-W04,2026-05-19,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00679,402-024,402,402-024-W12,2026-07-13,2026-07-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00680,402-025,402,402-025-W02,2026-06-13,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00681,402-026,402,402-026-W00,2026-06-17,2026-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00682,402-026,402,402-026-W12,2026-09-09,2026-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00683,402-026,402,402-026-W16,2026-10-06,2026-10-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00684,402-027,402,402-027-W04,2026-07-21,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00685,403-003,403,403-003-W02,2025-07-31,2025-07-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00686,403-005,403,403-005-W36,2026-04-15,2026-04-01,IP administration,Dialysis prescription not per protocol,Y,N,Post amendment 2
+PD00687,403-009,403,403-009-W16,2026-03-22,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00688,403-011,403,403-011-W08,2026-01-20,2026-01-01,Visit schedule,Visit performed outside the protocol window,Y,N,Post amendment 2
+PD00689,403-012,403,,2026-02-04,2026-02-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Post amendment 2
+PD00690,403-013,403,403-013-W02,2026-01-07,2026-01-01,Visit schedule,Visit performed outside the protocol window,Y,N,Post amendment 2
+PD00691,403-013,403,403-013-W12,2026-03-21,2026-03-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00692,403-014,403,403-014-W08,2026-04-09,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00693,403-014,403,403-014-W16,2026-05-31,2026-05-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00694,403-015,403,403-015-W16,2026-09-09,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00695,403-018,403,403-018-W16,2026-09-23,2026-09-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00696,403-019,403,403-019-W08,2026-08-18,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00697,403-021,403,403-021-W00,2026-07-19,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00698,404-004,404,404-004-W00,2025-04-11,2025-04-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00699,404-005,404,,2025-06-10,2025-06-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Pre amendment 2
+PD00700,404-005,404,404-005-W36,2026-01-03,2026-01-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00701,404-006,404,404-006-W52,2026-05-21,2026-05-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00702,404-008,404,404-008-W04,2025-06-30,2025-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00703,404-008,404,404-008-W08,2025-08-09,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00704,404-008,404,404-008-W24,2025-11-24,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00705,404-010,404,,2025-07-17,2025-07-01,Safety reporting,SAE reported more than 24 hours after awareness,Y,N,Pre amendment 2
+PD00706,404-010,404,404-010-W08,2025-09-01,2025-09-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00707,404-010,404,404-010-W08,2025-09-01,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00708,404-012,404,404-012-W12,2025-10-25,2025-10-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00709,404-012,404,404-012-W16,2025-11-20,2025-11-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00710,404-012,404,404-012-W52,2026-08-06,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00711,404-017,404,404-017-W12,2025-11-12,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00712,404-018,404,404-018-W52,2026-09-12,2026-09-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00713,404-018,404,404-018-W52,2026-09-12,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00714,404-020,404,404-020-W04,2025-12-03,2025-12-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00715,404-021,404,404-021-W04,2026-02-10,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00716,404-021,404,404-021-W08,2026-03-09,2026-03-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00717,404-023,404,404-023-W02,2026-03-02,2026-03-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00718,404-023,404,404-023-W24,2026-08-09,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00719,404-030,404,404-030-W00,2026-07-27,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00720,404-032,404,404-032-W00,2026-07-19,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00721,404-034,404,404-034-W04,2026-09-02,2026-09-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00722,404-036,404,404-036-W04,2026-09-29,2026-09-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00723,405-006,405,405-006-W08,2025-11-07,2025-11-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00724,405-008,405,405-008-W02,2025-10-04,2025-10-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00725,405-008,405,405-008-W36,2026-06-16,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00726,405-009,405,405-009-W02,2025-11-05,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00727,405-010,405,405-010-W16,2026-02-14,2026-02-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00728,405-011,405,405-011-W16,2026-02-21,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00729,405-013,405,405-013-W12,2026-03-10,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00730,405-016,405,405-016-W24,2026-08-14,2026-08-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00731,405-019,405,405-019-W24,2026-08-23,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00732,405-021,405,405-021-W00,2026-04-03,2026-04-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00733,405-022,405,405-022-W00,2026-05-09,2026-05-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2
+PD00734,405-022,405,405-022-W08,2026-07-06,2026-07-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00735,405-024,405,405-024-W08,2026-07-27,2026-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00736,405-025,405,405-025-W08,2026-08-18,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00737,405-025,405,405-025-W12,2026-09-23,2026-09-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00738,406-003,406,406-003-W08,2025-07-03,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00739,406-003,406,406-003-W24,2025-10-28,2025-10-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00740,406-004,406,406-004-W02,2025-06-08,2025-06-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00741,406-004,406,406-004-W24,2025-11-11,2025-11-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00742,406-005,406,406-005-W02,2025-07-26,2025-07-01,IP administration,Dialysis prescription not per protocol,Y,N,Pre amendment 2
+PD00743,406-005,406,406-005-W04,2025-08-11,2025-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00744,406-005,406,406-005-W08,2025-09-13,2025-09-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00745,406-005,406,406-005-W12,2025-10-11,2025-10-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00746,406-005,406,406-005-W52,2026-07-16,2026-07-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00747,406-006,406,406-006-W00,2025-07-21,2025-07-01,Safety reporting,AE not recorded within the required timeframe,N,N,Pre amendment 2
+PD00748,406-006,406,406-006-W16,2025-11-11,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00749,406-007,406,406-007-W24,2025-12-22,2025-12-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00750,406-007,406,406-007-W36,2026-03-22,2026-03-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00751,406-009,406,406-009-W08,2025-10-13,2025-10-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00752,406-009,406,406-009-W12,2025-11-03,2025-11-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00753,406-012,406,406-012-W00,2025-08-20,2025-08-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Pre amendment 2
+PD00754,406-012,406,406-012-W02,2025-09-01,2025-09-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Pre amendment 2
+PD00755,406-012,406,406-012-W02,2025-09-01,2025-09-01,Study procedures,Protocol-required assessment not performed,N,N,Pre amendment 2
+PD00756,406-012,406,406-012-W08,2025-10-15,2025-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00757,406-013,406,406-013-W08,2025-10-26,2025-10-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Pre amendment 2
+PD00758,406-013,406,406-013-W08,2025-10-26,2025-10-01,Visit schedule,Visit performed outside the protocol window,Y,N,Pre amendment 2
+PD00759,406-013,406,406-013-W16,2025-12-16,2025-12-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00760,406-017,406,,2025-09-10,2025-09-01,Informed consent,ICF signed after the first study procedure,Y,Y,Pre amendment 2
+PD00761,406-017,406,406-017-W08,2025-12-02,2025-12-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00762,406-019,406,406-019-W02,2025-10-26,2025-10-01,Lab / sample handling,Sample processed outside stability limits,N,N,Pre amendment 2
+PD00763,406-019,406,406-019-W36,2026-06-21,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00764,406-021,406,406-021-W02,2025-11-05,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00765,406-021,406,406-021-W52,2026-10-20,2026-10-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00766,406-023,406,406-023-W16,2026-03-03,2026-03-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00767,406-024,406,406-024-W08,2026-01-19,2026-01-01,Safety reporting,AE not recorded within the required timeframe,N,N,Post amendment 2
+PD00768,406-024,406,406-024-W12,2026-02-07,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00769,406-024,406,406-024-W12,2026-02-07,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00770,406-027,406,406-027-W04,2026-01-07,2026-01-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00771,406-027,406,406-027-W04,2026-01-07,2026-01-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00772,406-030,406,406-030-W00,2026-02-10,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00773,406-030,406,406-030-W00,2026-02-10,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00774,406-030,406,406-030-W16,2026-05-31,2026-05-01,Eligibility,Subject randomized without meeting an eligibility criterion,N,N,Post amendment 2
+PD00775,406-031,406,406-031-W08,2026-04-06,2026-04-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00776,406-032,406,406-032-W08,2026-05-23,2026-05-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00777,406-033,406,406-033-W08,2026-05-27,2026-05-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00778,406-035,406,406-035-W16,2026-08-07,2026-08-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00779,406-036,406,406-036-W02,2026-05-17,2026-05-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00780,406-036,406,406-036-W04,2026-05-26,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00781,406-036,406,406-036-W12,2026-07-25,2026-07-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00782,406-037,406,406-037-W12,2026-07-23,2026-07-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00783,406-039,406,406-039-W08,2026-07-09,2026-07-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00784,406-039,406,406-039-W12,2026-08-06,2026-08-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00785,406-040,406,406-040-W02,2026-06-06,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00786,406-044,406,406-044-W00,2026-08-07,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00787,406-044,406,406-044-W02,2026-08-20,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00788,406-045,406,406-045-W08,2026-10-23,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00789,406-046,406,,2026-08-02,2026-08-01,Informed consent,Consent signed on an outdated ICF version,Y,Y,Post amendment 2
+PD00790,406-048,406,406-048-W00,2026-08-29,2026-08-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00791,406-048,406,406-048-W04,2026-09-27,2026-09-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00792,407-009,407,407-009-W08,2026-02-01,2026-02-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00793,407-011,407,407-011-W00,2026-02-28,2026-02-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00794,407-011,407,407-011-W02,2026-03-14,2026-03-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00795,407-011,407,407-011-W16,2026-06-20,2026-06-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00796,407-012,407,407-012-W16,2026-06-25,2026-06-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00797,408-001,408,408-001-W12,2025-07-02,2025-07-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00798,408-004,408,408-004-W02,2025-04-29,2025-04-01,Study procedures,Protocol-required assessment not performed,Y,N,Pre amendment 2
+PD00799,408-005,408,408-005-W02,2025-05-08,2025-05-01,Visit schedule,Visit performed outside the protocol window,N,N,Pre amendment 2
+PD00800,408-005,408,408-005-W08,2025-06-13,2025-06-01,Safety reporting,AE not recorded within the required timeframe,N,N,Pre amendment 2
+PD00801,408-006,408,408-006-W00,2025-07-29,2025-07-01,Safety reporting,AE not recorded within the required timeframe,N,N,Pre amendment 2
+PD00802,408-006,408,408-006-W16,2025-11-16,2025-11-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00803,408-009,408,408-009-W16,2026-01-06,2026-01-01,Lab / sample handling,Sample processed outside stability limits,N,N,Post amendment 2
+PD00804,408-012,408,408-012-W16,2026-02-02,2026-02-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00805,408-012,408,408-012-W24,2026-04-03,2026-04-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00806,408-015,408,408-015-W00,2025-12-03,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00807,408-015,408,408-015-W12,2026-02-25,2026-02-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00808,408-016,408,408-016-W02,2025-12-22,2025-12-01,Lab / sample handling,Sample processed outside stability limits,Y,N,Post amendment 2
+PD00809,408-016,408,408-016-W04,2025-12-30,2025-12-01,Visit schedule,Visit performed outside the protocol window,N,N,Post amendment 2
+PD00810,408-016,408,408-016-W24,2026-05-17,2026-05-01,Study procedures,Kt/V sampling not performed per amendment 2,Y,N,Post amendment 2
+PD00811,408-016,408,408-016-W36,2026-08-08,2026-08-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00812,408-018,408,408-018-W12,2026-04-18,2026-04-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00813,408-018,408,408-018-W24,2026-07-08,2026-07-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00814,408-019,408,408-019-W36,2026-10-13,2026-10-01,Study procedures,Protocol-required assessment not performed,N,N,Post amendment 2
+PD00815,408-022,408,408-022-W00,2026-02-04,2026-02-01,Study procedures,Protocol-required assessment not performed,Y,N,Post amendment 2
+PD00816,408-022,408,408-022-W04,2026-03-06,2026-03-01,IP administration,Dialysis prescription not per protocol,N,N,Post amendment 2
+PD00817,408-022,408,408-022-W12,2026-04-24,2026-04-01,Safety reporting,AE not recorded within the required timeframe,Y,N,Post amendment 2
+PD00818,408-022,408,408-022-W24,2026-07-19,2026-07-01,Eligibility,Subject randomized without meeting an eligibility criterion,Y,N,Post amendment 2

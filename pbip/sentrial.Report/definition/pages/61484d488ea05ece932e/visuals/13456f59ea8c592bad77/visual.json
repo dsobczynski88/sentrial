@@ -1,0 +1,257 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "13456f59ea8c592bad77",
+  "position": {
+    "x": 16,
+    "y": 280,
+    "z": 3000,
+    "height": 200,
+    "width": 1248,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "signal_id"
+                }
+              },
+              "queryRef": "signal_detection.signal_id",
+              "nativeQueryRef": "signal_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "metric_id"
+                }
+              },
+              "queryRef": "signal_detection.metric_id",
+              "nativeQueryRef": "metric_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "site_id"
+                }
+              },
+              "queryRef": "signal_detection.site_id",
+              "nativeQueryRef": "site_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "start_month"
+                }
+              },
+              "queryRef": "signal_detection.start_month",
+              "nativeQueryRef": "start_month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "first_flag_month"
+                }
+              },
+              "queryRef": "signal_detection.first_flag_month",
+              "nativeQueryRef": "first_flag_month"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "signal_detection"
+                        }
+                      },
+                      "Property": "months_to_flag"
+                    }
+                  },
+                  "Function": 3
+                }
+              },
+              "queryRef": "Min(signal_detection.months_to_flag)",
+              "nativeQueryRef": "Months to flag",
+              "displayName": "Months to flag"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "first_action_month"
+                }
+              },
+              "queryRef": "signal_detection.first_action_month",
+              "nativeQueryRef": "first_action_month"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "signal_detection"
+                        }
+                      },
+                      "Property": "months_to_action"
+                    }
+                  },
+                  "Function": 3
+                }
+              },
+              "queryRef": "Min(signal_detection.months_to_action)",
+              "nativeQueryRef": "Months to action",
+              "displayName": "Months to action"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "signal_detection"
+                    }
+                  },
+                  "Property": "latest_status"
+                }
+              },
+              "queryRef": "signal_detection.latest_status",
+              "nativeQueryRef": "latest_status"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "signal_detection"
+                  }
+                },
+                "Property": "signal_id"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'When the QTL / KRI method caught it'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

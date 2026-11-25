@@ -1,0 +1,6 @@
+study_id,metric_id,points,baseline_pct,phi,phi_ci_low,phi_ci_high,p_overdispersion,rho,se_baseline_pct,drift_p,baseline_months_note
+RENAL-PD-301,QTL-SFR,54,32.576,0.682,0.482,1.04,0.96264,0,1.065,0.2248,54 study-months from 3 completed prior studies with n >= 20; frozen before the live study.
+RENAL-PD-301,QTL-IPD,70,2.479,1.231,0.905,1.772,0.09343,0.001511,0.166,0.6045,70 study-months from 3 completed prior studies with n >= 50; frozen before the live study.
+RENAL-PD-301,QTL-DISC,66,1.259,0.799,0.582,1.165,0.87959,0,0.094,0.1709,66 study-months from 3 completed prior studies with n >= 100; frozen before the live study.
+RENAL-PD-301,QTL-PEM,58,13.166,1.237,0.884,1.855,0.10758,0.010632,1.023,0.426,58 study-months from 3 completed prior studies with n >= 10; frozen before the live study.
+RENAL-PD-301,QTL-SAE,38,12.409,1.293,0.859,2.164,0.10942,0.047135,2.265,0.6861,38 study-months from 3 completed prior studies with n >= 5; frozen before the live study.

@@ -1,0 +1,1213 @@
+subject_id,site_id,consent_date,icf_version,screening_date,screening_month,screening_outcome_date,screening_outcome,screen_fail_reason,screen_fail_criterion,randomized,randomization_date,arm,dialysis_modality,subject_status,discontinuation_date,discontinuation_reason,completion_date,funnel_stage
+101-001,101,2024-12-26,v1.0,2024-12-26,2024-12-01,2025-01-22,Randomized,,,Y,2025-01-22,Arm B (blinded),APD,Completed,,,2026-01-16,Completed
+101-002,101,2025-01-20,v1.0,2025-01-21,2025-01-01,2025-02-01,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+101-003,101,2025-02-21,v1.0,2025-02-27,2025-02-01,2025-03-05,Randomized,,,Y,2025-03-05,Arm A (blinded),CAPD,Completed,,,2026-03-11,Completed
+101-004,101,2025-03-09,v1.0,2025-03-11,2025-03-01,2025-03-31,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+101-005,101,2025-03-09,v1.0,2025-03-12,2025-03-01,2025-03-30,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+101-006,101,2025-04-06,v1.0,2025-04-12,2025-04-01,2025-04-26,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+101-007,101,2025-06-07,v1.0,2025-06-14,2025-06-01,2025-07-10,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+101-008,101,2025-06-23,v1.0,2025-06-25,2025-06-01,2025-07-23,Randomized,,,Y,2025-07-23,Arm B (blinded),CAPD,Completed,,,2026-07-29,Completed
+101-009,101,2025-08-29,v1.0,2025-09-04,2025-09-01,2025-09-14,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+101-010,101,2025-09-05,v1.0,2025-09-06,2025-09-01,2025-10-02,Randomized,,,Y,2025-10-02,Arm A (blinded),APD,Completed,,,2026-09-28,Completed
+101-011,101,2025-09-26,v1.0,2025-09-26,2025-09-01,2025-10-20,Randomized,,,Y,2025-10-20,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+101-012,101,2025-09-26,v1.0,2025-10-02,2025-10-01,2025-10-07,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+101-013,101,2025-10-02,v1.0,2025-10-06,2025-10-01,2025-10-25,Randomized,,,Y,2025-10-25,Arm B (blinded),CAPD,Completed,,,2026-10-26,Completed
+101-014,101,2025-10-24,v1.0,2025-10-28,2025-10-01,2025-11-03,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+101-015,101,2026-01-07,v2.0,2026-01-11,2026-01-01,2026-02-03,Randomized,,,Y,2026-02-03,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+101-016,101,2026-01-13,v2.0,2026-01-19,2026-01-01,2026-02-05,Randomized,,,Y,2026-02-05,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+101-017,101,2026-06-02,v2.0,2026-06-07,2026-06-01,2026-06-28,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+101-018,101,2026-07-18,v2.0,2026-07-23,2026-07-01,2026-08-17,Randomized,,,Y,2026-08-17,Arm B (blinded),APD,Ongoing,,,,Randomized
+102-001,102,2025-01-14,v1.0,2025-01-20,2025-01-01,2025-01-26,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+102-002,102,2025-03-26,v1.0,2025-03-26,2025-03-01,2025-04-19,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+102-003,102,2025-04-07,v1.0,2025-04-11,2025-04-01,2025-05-07,Randomized,,,Y,2025-05-07,Arm A (blinded),CAPD,Completed,,,2026-05-09,Completed
+102-004,102,2025-04-22,v1.0,2025-04-29,2025-04-01,2025-05-04,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+102-005,102,2025-06-05,v1.0,2025-06-12,2025-06-01,2025-06-19,Randomized,,,Y,2025-06-19,Arm A (blinded),APD,Discontinued,2026-01-31,Kidney transplant,,Week 24 reached
+102-006,102,2025-07-27,v1.0,2025-08-01,2025-08-01,2025-08-15,Randomized,,,Y,2025-08-15,Arm A (blinded),CAPD,Completed,,,2026-08-20,Completed
+102-007,102,2025-08-01,v1.0,2025-08-04,2025-08-01,2025-08-19,Randomized,,,Y,2025-08-19,Arm B (blinded),CAPD,Completed,,,2026-08-19,Completed
+102-008,102,2025-07-31,v1.0,2025-08-07,2025-08-01,2025-09-03,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+102-009,102,2025-09-02,v1.0,2025-09-04,2025-09-01,2025-09-11,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+102-010,102,2025-10-01,v1.0,2025-10-01,2025-10-01,2025-10-12,Randomized,,,Y,2025-10-12,Arm A (blinded),CAPD,Completed,,,2026-10-10,Completed
+102-011,102,2025-12-01,v2.0,2025-12-08,2025-12-01,2026-01-04,Randomized,,,Y,2026-01-04,Arm B (blinded),APD,Discontinued,2026-06-12,Transfer to haemodialysis,,Randomized
+102-012,102,2025-12-12,v2.0,2025-12-19,2025-12-01,2026-01-05,Randomized,,,Y,2026-01-05,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+102-013,102,2026-01-08,v2.0,2026-01-10,2026-01-01,2026-01-25,Randomized,,,Y,2026-01-25,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+102-014,102,2026-01-16,v2.0,2026-01-22,2026-01-01,2026-02-04,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+102-015,102,2026-01-24,v2.0,2026-01-31,2026-01-01,2026-02-07,Randomized,,,Y,2026-02-07,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+102-016,102,2026-03-09,v2.0,2026-03-13,2026-03-01,2026-04-03,Randomized,,,Y,2026-04-03,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+102-017,102,2026-03-17,v2.0,2026-03-19,2026-03-01,2026-04-02,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+102-018,102,2026-04-07,v2.0,2026-04-07,2026-04-01,2026-05-02,Randomized,,,Y,2026-05-02,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+102-019,102,2026-08-26,v2.0,2026-08-28,2026-08-01,2026-09-05,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+103-001,103,2025-04-08,v1.0,2025-04-10,2025-04-01,2025-04-21,Randomized,,,Y,2025-04-21,Arm A (blinded),APD,Completed,,,2026-04-20,Completed
+103-002,103,2025-04-26,v1.0,2025-04-28,2025-04-01,2025-05-21,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+103-003,103,2025-04-24,v1.0,2025-05-01,2025-05-01,2025-05-22,Randomized,,,Y,2025-05-22,Arm A (blinded),CAPD,Completed,,,2026-05-15,Completed
+103-004,103,2025-05-08,v1.0,2025-05-13,2025-05-01,2025-05-30,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+103-005,103,2025-05-18,v1.0,2025-05-22,2025-05-01,2025-06-13,Randomized,,,Y,2025-06-13,Arm A (blinded),CAPD,Discontinued,2025-06-19,Transfer to haemodialysis,,Randomized
+103-006,103,2025-05-17,v1.0,2025-05-24,2025-05-01,2025-06-02,Randomized,,,Y,2025-06-02,Arm B (blinded),CAPD,Completed,,,2026-05-29,Completed
+103-007,103,2025-06-24,v1.0,2025-06-24,2025-06-01,2025-07-22,Randomized,,,Y,2025-07-22,Arm A (blinded),APD,Completed,,,2026-07-23,Completed
+103-008,103,2025-08-02,v1.0,2025-08-03,2025-08-01,2025-08-18,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+103-009,103,2025-08-29,v1.0,2025-08-29,2025-08-01,2025-09-03,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+103-010,103,2025-09-06,v1.0,2025-09-07,2025-09-01,2025-09-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+103-011,103,2025-09-10,v1.0,2025-09-14,2025-09-01,2025-09-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+103-012,103,2025-09-21,v1.0,2025-09-22,2025-09-01,2025-10-17,Randomized,,,Y,2025-10-17,Arm B (blinded),APD,Completed,,,2026-10-10,Completed
+103-013,103,2025-10-18,v1.0,2025-10-20,2025-10-01,2025-10-31,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+103-014,103,2025-11-21,v2.0,2025-11-22,2025-11-01,2025-12-09,Randomized,,,Y,2025-12-09,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+103-015,103,2025-12-26,v2.0,2026-01-01,2026-01-01,2026-01-06,Randomized,,,Y,2026-01-06,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+103-016,103,2026-01-04,v2.0,2026-01-09,2026-01-01,2026-02-06,Randomized,,,Y,2026-02-06,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+103-017,103,2026-01-16,v2.0,2026-01-21,2026-01-01,2026-02-09,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+103-018,103,2026-01-27,v2.0,2026-01-28,2026-01-01,2026-02-03,Randomized,,,Y,2026-02-03,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+103-019,103,2026-01-24,v2.0,2026-01-30,2026-01-01,2026-02-27,Randomized,,,Y,2026-02-27,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+103-020,103,2026-03-27,v2.0,2026-03-30,2026-03-01,2026-04-16,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+103-021,103,2026-04-18,v2.0,2026-04-20,2026-04-01,2026-05-18,Randomized,,,Y,2026-05-18,Arm A (blinded),APD,Ongoing,,,,Randomized
+103-022,103,2026-04-23,v2.0,2026-04-29,2026-04-01,2026-05-27,Randomized,,,Y,2026-05-27,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+103-023,103,2026-05-01,v2.0,2026-05-01,2026-05-01,2026-05-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+103-024,103,2026-05-29,v2.0,2026-06-04,2026-06-01,2026-06-10,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+103-025,103,2026-06-12,v2.0,2026-06-15,2026-06-01,2026-07-11,Randomized,,,Y,2026-07-11,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+103-026,103,2026-06-24,v2.0,2026-06-25,2026-06-01,2026-07-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+103-027,103,2026-08-11,v2.0,2026-08-18,2026-08-01,2026-09-03,Randomized,,,Y,2026-09-03,Arm A (blinded),APD,Ongoing,,,,Randomized
+103-028,103,2026-08-14,v2.0,2026-08-20,2026-08-01,2026-08-29,Randomized,,,Y,2026-08-29,Arm A (blinded),APD,Ongoing,,,,Randomized
+103-029,103,2026-08-24,v2.0,2026-08-25,2026-08-01,2026-09-10,Randomized,,,Y,2026-09-10,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+104-001,104,2024-12-15,v1.0,2024-12-22,2024-12-01,2024-12-28,Randomized,,,Y,2024-12-28,Arm B (blinded),CAPD,Completed,,,2025-12-31,Completed
+104-002,104,2024-12-19,v1.0,2024-12-24,2024-12-01,2025-01-11,Randomized,,,Y,2025-01-11,Arm B (blinded),CAPD,Completed,,,2026-01-13,Completed
+104-003,104,2025-01-14,v1.0,2025-01-15,2025-01-01,2025-02-11,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+104-004,104,2025-01-27,v1.0,2025-01-30,2025-01-01,2025-02-05,Randomized,,,Y,2025-02-05,Arm A (blinded),APD,Completed,,,2026-02-09,Completed
+104-005,104,2025-01-31,v1.0,2025-01-31,2025-01-01,2025-02-24,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+104-006,104,2025-01-31,v1.0,2025-02-01,2025-02-01,2025-02-14,Randomized,,,Y,2025-02-14,Arm A (blinded),APD,Completed,,,2026-02-10,Completed
+104-007,104,2025-02-02,v1.0,2025-02-04,2025-02-01,2025-02-14,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+104-008,104,2025-02-01,v1.0,2025-02-05,2025-02-01,2025-02-22,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+104-009,104,2025-02-08,v1.0,2025-02-11,2025-02-01,2025-03-04,Randomized,,,Y,2025-03-04,Arm B (blinded),APD,Completed,,,2026-03-08,Completed
+104-010,104,2025-04-27,v1.0,2025-04-30,2025-04-01,2025-05-12,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+104-011,104,2025-05-10,v1.0,2025-05-15,2025-05-01,2025-05-22,Randomized,,,Y,2025-05-22,Arm A (blinded),APD,Completed,,,2026-05-27,Completed
+104-012,104,2025-06-14,v1.0,2025-06-14,2025-06-01,2025-07-01,Randomized,,,Y,2025-07-01,Arm A (blinded),APD,Completed,,,2026-06-23,Completed
+104-013,104,2025-06-15,v1.0,2025-06-15,2025-06-01,2025-07-12,Randomized,,,Y,2025-07-12,Arm A (blinded),CAPD,Completed,,,2026-07-18,Completed
+104-014,104,2025-06-15,v1.0,2025-06-18,2025-06-01,2025-06-30,Randomized,,,Y,2025-06-30,Arm B (blinded),APD,Completed,,,2026-06-22,Completed
+104-015,104,2025-07-03,v1.0,2025-07-06,2025-07-01,2025-07-16,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+104-016,104,2025-07-11,v1.0,2025-07-12,2025-07-01,2025-07-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+104-017,104,2025-07-16,v1.0,2025-07-20,2025-07-01,2025-08-04,Randomized,,,Y,2025-08-04,Arm B (blinded),CAPD,Completed,,,2026-07-29,Completed
+104-018,104,2025-08-03,v1.0,2025-08-06,2025-08-01,2025-08-23,Randomized,,,Y,2025-08-23,Arm B (blinded),APD,Completed,,,2026-08-28,Completed
+104-019,104,2025-08-24,v1.0,2025-08-31,2025-08-01,2025-09-10,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+104-020,104,2025-08-26,v1.0,2025-09-02,2025-09-01,2025-09-13,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+104-021,104,2025-09-07,v1.0,2025-09-14,2025-09-01,2025-09-22,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+104-022,104,2025-09-12,v1.0,2025-09-16,2025-09-01,2025-10-10,Randomized,,,Y,2025-10-10,Arm B (blinded),CAPD,Completed,,,2026-10-14,Completed
+104-023,104,2025-09-26,v1.0,2025-09-27,2025-09-01,2025-10-16,Randomized,,,Y,2025-10-16,Arm B (blinded),CAPD,Completed,,,2026-10-18,Completed
+104-024,104,2025-10-01,v1.0,2025-10-03,2025-10-01,2025-10-14,Randomized,,,Y,2025-10-14,Arm A (blinded),APD,Discontinued,2026-08-08,Transfer to haemodialysis,,Week 24 reached
+104-025,104,2025-09-29,v1.0,2025-10-05,2025-10-01,2025-10-20,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+104-026,104,2025-11-08,v2.0,2025-11-15,2025-11-01,2025-12-02,Randomized,,,Y,2025-12-02,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+104-027,104,2025-12-14,v2.0,2025-12-14,2025-12-01,2025-12-30,Randomized,,,Y,2025-12-30,Arm A (blinded),APD,Ongoing,,,,Randomized
+104-028,104,2026-01-21,v2.0,2026-01-22,2026-01-01,2026-02-19,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+104-029,104,2026-01-18,v2.0,2026-01-25,2026-01-01,2026-02-01,Randomized,,,Y,2026-02-01,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+104-030,104,2026-01-25,v2.0,2026-01-30,2026-01-01,2026-02-18,Randomized,,,Y,2026-02-18,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+104-031,104,2026-01-31,v2.0,2026-02-03,2026-02-01,2026-02-27,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+104-032,104,2026-02-17,v2.0,2026-02-17,2026-02-01,2026-03-10,Randomized,,,Y,2026-03-10,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+104-033,104,2026-06-09,v2.0,2026-06-14,2026-06-01,2026-06-19,Randomized,,,Y,2026-06-19,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+104-034,104,2026-06-15,v2.0,2026-06-15,2026-06-01,2026-06-28,Randomized,,,Y,2026-06-28,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+104-035,104,2026-06-14,v2.0,2026-06-19,2026-06-01,2026-06-24,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+104-036,104,2026-06-21,v2.0,2026-06-25,2026-06-01,2026-07-20,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+104-037,104,2026-06-30,v2.0,2026-07-06,2026-07-01,2026-08-01,Randomized,,,Y,2026-08-01,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+104-038,104,2026-06-30,v2.0,2026-07-07,2026-07-01,2026-07-31,Randomized,,,Y,2026-07-31,Arm B (blinded),APD,Ongoing,,,,Randomized
+104-039,104,2026-07-15,v2.0,2026-07-15,2026-07-01,2026-07-29,Randomized,,,Y,2026-07-29,Arm A (blinded),APD,Ongoing,,,,Randomized
+104-040,104,2026-07-17,v2.0,2026-07-22,2026-07-01,2026-08-12,Randomized,,,Y,2026-08-12,Arm A (blinded),APD,Ongoing,,,,Randomized
+104-041,104,2026-08-04,v2.0,2026-08-04,2026-08-01,2026-08-29,Randomized,,,Y,2026-08-29,Arm B (blinded),APD,Ongoing,,,,Randomized
+104-042,104,2026-07-31,v2.0,2026-08-05,2026-08-01,2026-08-31,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+104-043,104,2026-08-13,v2.0,2026-08-13,2026-08-01,2026-08-22,Randomized,,,Y,2026-08-22,Arm A (blinded),APD,Ongoing,,,,Randomized
+104-044,104,2026-08-19,v2.0,2026-08-21,2026-08-01,2026-09-11,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+105-001,105,2025-03-23,v1.0,2025-03-23,2025-03-01,2025-04-07,Randomized,,,Y,2025-04-07,Arm A (blinded),CAPD,Completed,,,2026-04-11,Completed
+105-002,105,2025-03-23,v1.0,2025-03-26,2025-03-01,2025-04-06,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+105-003,105,2025-03-30,v1.0,2025-04-03,2025-04-01,2025-04-12,Randomized,,,Y,2025-04-12,Arm A (blinded),CAPD,Completed,,,2026-04-13,Completed
+105-004,105,2025-04-06,v1.0,2025-04-11,2025-04-01,2025-04-30,Randomized,,,Y,2025-04-30,Arm A (blinded),CAPD,Completed,,,2026-05-06,Completed
+105-005,105,2025-04-25,v1.0,2025-04-30,2025-04-01,2025-05-12,Randomized,,,Y,2025-05-12,Arm B (blinded),APD,Discontinued,2026-03-15,Lost to follow-up,,Week 24 reached
+105-006,105,2025-05-24,v1.0,2025-05-24,2025-05-01,2025-05-30,Randomized,,,Y,2025-05-30,Arm B (blinded),CAPD,Discontinued,2025-05-31,Adverse event,,Randomized
+105-007,105,2025-06-09,v1.0,2025-06-12,2025-06-01,2025-06-27,Randomized,,,Y,2025-06-27,Arm A (blinded),CAPD,Completed,,,2026-07-08,Completed
+105-008,105,2025-06-26,v1.0,2025-06-28,2025-06-01,2025-07-19,Randomized,,,Y,2025-07-19,Arm B (blinded),APD,Discontinued,2026-07-07,Adverse event,,Week 24 reached
+105-009,105,2025-06-29,v1.0,2025-07-05,2025-07-01,2025-07-27,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+105-010,105,2025-07-07,v1.0,2025-07-08,2025-07-01,2025-08-02,Randomized,,,Y,2025-08-02,Arm A (blinded),APD,Completed,,,2026-08-04,Completed
+105-011,105,2025-07-11,v1.0,2025-07-13,2025-07-01,2025-07-22,Randomized,,,Y,2025-07-22,Arm B (blinded),CAPD,Completed,,,2026-07-18,Completed
+105-012,105,2025-07-24,v1.0,2025-07-28,2025-07-01,2025-08-22,Randomized,,,Y,2025-08-22,Arm A (blinded),APD,Completed,,,2026-08-16,Completed
+105-013,105,2025-08-02,v1.0,2025-08-09,2025-08-01,2025-08-14,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+105-014,105,2025-09-11,v1.0,2025-09-13,2025-09-01,2025-10-11,Randomized,,,Y,2025-10-11,Arm A (blinded),CAPD,Discontinued,2025-11-14,Death,,Randomized
+105-015,105,2025-09-09,v1.0,2025-09-14,2025-09-01,2025-09-20,Randomized,,,Y,2025-09-20,Arm B (blinded),APD,Completed,,,2026-09-24,Completed
+105-016,105,2025-09-11,v1.0,2025-09-15,2025-09-01,2025-10-09,Randomized,,,Y,2025-10-09,Arm B (blinded),APD,Completed,,,2026-10-04,Completed
+105-017,105,2025-10-12,v1.0,2025-10-15,2025-10-01,2025-10-22,Randomized,,,Y,2025-10-22,Arm A (blinded),CAPD,Completed,,,2026-10-19,Completed
+105-018,105,2025-11-04,v2.0,2025-11-10,2025-11-01,2025-12-04,Randomized,,,Y,2025-12-04,Arm A (blinded),APD,Ongoing,,,,Randomized
+105-019,105,2025-11-27,v2.0,2025-11-30,2025-11-01,2025-12-26,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+105-020,105,2025-12-24,v2.0,2025-12-31,2025-12-01,2026-01-05,Randomized,,,Y,2026-01-05,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+105-021,105,2026-01-10,v2.0,2026-01-13,2026-01-01,2026-02-10,Randomized,,,Y,2026-02-10,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+105-022,105,2026-01-20,v2.0,2026-01-20,2026-01-01,2026-02-15,Randomized,,,Y,2026-02-15,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+105-023,105,2026-02-07,v2.0,2026-02-12,2026-02-01,2026-03-07,Randomized,,,Y,2026-03-07,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+105-024,105,2026-02-11,v2.0,2026-02-16,2026-02-01,2026-03-12,Randomized,,,Y,2026-03-12,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+105-025,105,2026-02-25,v2.0,2026-03-01,2026-03-01,2026-03-06,Randomized,,,Y,2026-03-06,Arm B (blinded),CAPD,Discontinued,2026-06-30,Transfer to haemodialysis,,Randomized
+105-026,105,2026-02-28,v2.0,2026-03-05,2026-03-01,2026-04-02,Randomized,,,Y,2026-04-02,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+105-027,105,2026-03-06,v2.0,2026-03-12,2026-03-01,2026-03-30,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+105-028,105,2026-03-11,v2.0,2026-03-18,2026-03-01,2026-04-14,Randomized,,,Y,2026-04-14,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+105-029,105,2026-04-13,v2.0,2026-04-18,2026-04-01,2026-05-16,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+105-030,105,2026-04-24,v2.0,2026-04-26,2026-04-01,2026-05-18,Randomized,,,Y,2026-05-18,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+105-031,105,2026-05-09,v2.0,2026-05-09,2026-05-01,2026-05-19,Randomized,,,Y,2026-05-19,Arm A (blinded),APD,Ongoing,,,,Randomized
+105-032,105,2026-05-18,v2.0,2026-05-22,2026-05-01,2026-06-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+105-033,105,2026-05-27,v2.0,2026-05-30,2026-05-01,2026-06-10,Randomized,,,Y,2026-06-10,Arm B (blinded),APD,Ongoing,,,,Randomized
+105-034,105,2026-06-05,v2.0,2026-06-10,2026-06-01,2026-07-01,Randomized,,,Y,2026-07-01,Arm B (blinded),APD,Ongoing,,,,Randomized
+105-035,105,2026-06-08,v2.0,2026-06-13,2026-06-01,2026-07-06,Randomized,,,Y,2026-07-06,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+105-036,105,2026-06-25,v2.0,2026-06-27,2026-06-01,2026-07-18,Randomized,,,Y,2026-07-18,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+105-037,105,2026-07-07,v2.0,2026-07-12,2026-07-01,2026-08-05,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+105-038,105,2026-07-25,v2.0,2026-07-25,2026-07-01,2026-08-09,Randomized,,,Y,2026-08-09,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+105-039,105,2026-07-27,v2.0,2026-07-27,2026-07-01,2026-08-07,Randomized,,,Y,2026-08-07,Arm B (blinded),APD,Ongoing,,,,Randomized
+105-040,105,2026-08-22,v2.0,2026-08-24,2026-08-01,2026-09-21,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+105-041,105,2026-08-20,v2.0,2026-08-25,2026-08-01,2026-09-17,Randomized,,,Y,2026-09-17,Arm A (blinded),APD,Ongoing,,,,Randomized
+106-001,106,2025-03-26,v1.0,2025-03-28,2025-03-01,2025-04-07,Randomized,,,Y,2025-04-07,Arm A (blinded),APD,Completed,,,2026-04-06,Completed
+106-002,106,2025-06-05,v1.0,2025-06-12,2025-06-01,2025-06-20,Randomized,,,Y,2025-06-20,Arm B (blinded),APD,Completed,,,2026-06-13,Completed
+106-003,106,2025-07-16,v1.0,2025-07-18,2025-07-01,2025-08-12,Randomized,,,Y,2025-08-12,Arm B (blinded),APD,Completed,,,2026-08-15,Completed
+106-004,106,2025-08-01,v1.0,2025-08-01,2025-08-01,2025-08-08,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+106-005,106,2025-09-16,v1.0,2025-09-21,2025-09-01,2025-10-06,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+106-006,106,2025-09-22,v1.0,2025-09-25,2025-09-01,2025-10-23,Randomized,,,Y,2025-10-23,Arm A (blinded),CAPD,Completed,,,2026-10-16,Completed
+106-007,106,2025-09-29,v1.0,2025-10-03,2025-10-01,2025-10-20,Randomized,,,Y,2025-10-20,Arm B (blinded),CAPD,Completed,,,2026-10-16,Completed
+106-008,106,2025-09-29,v1.0,2025-10-04,2025-10-01,2025-10-10,Randomized,,,Y,2025-10-10,Arm B (blinded),APD,Discontinued,2026-07-03,Withdrawal by subject,,Week 24 reached
+106-009,106,2025-10-06,v1.0,2025-10-06,2025-10-01,2025-10-15,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+106-010,106,2025-10-10,v1.0,2025-10-15,2025-10-01,2025-11-11,Randomized,,,Y,2025-11-11,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+106-011,106,2025-10-12,v1.0,2025-10-19,2025-10-01,2025-11-07,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+106-012,106,2025-11-11,v2.0,2025-11-16,2025-11-01,2025-11-29,Randomized,,,Y,2025-11-29,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+106-013,106,2025-11-26,v2.0,2025-11-28,2025-11-01,2025-12-11,Randomized,,,Y,2025-12-11,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+106-014,106,2025-12-04,v2.0,2025-12-10,2025-12-01,2026-01-03,Randomized,,,Y,2026-01-03,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+106-015,106,2025-12-13,v2.0,2025-12-16,2025-12-01,2026-01-08,Randomized,,,Y,2026-01-08,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+106-016,106,2026-01-14,v2.0,2026-01-17,2026-01-01,2026-02-11,Randomized,,,Y,2026-02-11,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+106-017,106,2026-02-12,v2.0,2026-02-17,2026-02-01,2026-03-04,Randomized,,,Y,2026-03-04,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+106-018,106,2026-06-30,v2.0,2026-06-30,2026-06-01,2026-07-13,Randomized,,,Y,2026-07-13,Arm A (blinded),CAPD,Discontinued,2026-09-04,Withdrawal by subject,,Randomized
+106-019,106,2026-07-15,v2.0,2026-07-16,2026-07-01,2026-08-12,Randomized,,,Y,2026-08-12,Arm B (blinded),APD,Ongoing,,,,Randomized
+106-020,106,2026-07-24,v2.0,2026-07-29,2026-07-01,2026-08-21,Randomized,,,Y,2026-08-21,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+106-021,106,2026-08-02,v2.0,2026-08-08,2026-08-01,2026-08-22,Randomized,,,Y,2026-08-22,Arm A (blinded),APD,Ongoing,,,,Randomized
+106-022,106,2026-08-16,v2.0,2026-08-18,2026-08-01,2026-09-06,Randomized,,,Y,2026-09-06,Arm B (blinded),APD,Ongoing,,,,Randomized
+107-001,107,2024-12-29,v1.0,2025-01-04,2025-01-01,2025-01-16,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+107-002,107,2024-12-30,v1.0,2025-01-05,2025-01-01,2025-01-21,Randomized,,,Y,2025-01-21,Arm A (blinded),CAPD,Completed,,,2026-01-22,Completed
+107-003,107,2025-01-05,v1.0,2025-01-09,2025-01-01,2025-02-05,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+107-004,107,2025-01-10,v1.0,2025-01-16,2025-01-01,2025-01-31,Randomized,,,Y,2025-01-31,Arm A (blinded),APD,Discontinued,2025-11-08,Transfer to haemodialysis,,Week 24 reached
+107-005,107,2025-01-20,v1.0,2025-01-20,2025-01-01,2025-02-13,Randomized,,,Y,2025-02-13,Arm B (blinded),APD,Completed,,,2026-02-12,Completed
+107-006,107,2025-01-23,v1.0,2025-01-25,2025-01-01,2025-02-11,Randomized,,,Y,2025-02-11,Arm A (blinded),CAPD,Completed,,,2026-02-09,Completed
+107-007,107,2025-03-02,v1.0,2025-03-06,2025-03-01,2025-03-15,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+107-008,107,2025-03-21,v1.0,2025-03-25,2025-03-01,2025-04-18,Randomized,,,Y,2025-04-18,Arm A (blinded),APD,Completed,,,2026-04-11,Completed
+107-009,107,2025-03-22,v1.0,2025-03-26,2025-03-01,2025-04-20,Randomized,,,Y,2025-04-20,Arm A (blinded),CAPD,Completed,,,2026-04-19,Completed
+107-010,107,2025-03-27,v1.0,2025-04-02,2025-04-01,2025-04-18,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+107-011,107,2025-03-29,v1.0,2025-04-05,2025-04-01,2025-05-03,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+107-012,107,2025-04-04,v1.0,2025-04-10,2025-04-01,2025-04-22,Randomized,,,Y,2025-04-22,Arm A (blinded),APD,Completed,,,2026-05-04,Completed
+107-013,107,2025-04-18,v1.0,2025-04-23,2025-04-01,2025-05-01,Randomized,,,Y,2025-05-01,Arm A (blinded),CAPD,Completed,,,2026-05-16,Completed
+107-014,107,2025-04-23,v1.0,2025-04-25,2025-04-01,2025-05-01,Randomized,,,Y,2025-05-01,Arm A (blinded),APD,Discontinued,2025-12-13,Kidney transplant,,Randomized
+107-015,107,2025-04-30,v1.0,2025-05-07,2025-05-01,2025-06-03,Randomized,,,Y,2025-06-03,Arm A (blinded),CAPD,Completed,,,2026-05-30,Completed
+107-016,107,2025-05-08,v1.0,2025-05-09,2025-05-01,2025-05-26,Randomized,,,Y,2025-05-26,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+107-017,107,2025-05-25,v1.0,2025-06-01,2025-06-01,2025-06-15,Randomized,,,Y,2025-06-15,Arm B (blinded),CAPD,Completed,,,2026-06-17,Completed
+107-018,107,2025-06-10,v1.0,2025-06-13,2025-06-01,2025-07-09,Randomized,,,Y,2025-07-09,Arm A (blinded),CAPD,Completed,,,2026-07-15,Completed
+107-019,107,2025-06-10,v1.0,2025-06-15,2025-06-01,2025-07-01,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+107-020,107,2025-06-25,v1.0,2025-06-27,2025-06-01,2025-07-23,Randomized,,,Y,2025-07-23,Arm B (blinded),APD,Completed,,,2026-07-17,Completed
+107-021,107,2025-07-18,v1.0,2025-07-19,2025-07-01,2025-07-31,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+107-022,107,2025-07-26,v1.0,2025-07-28,2025-07-01,2025-08-25,Randomized,,,Y,2025-08-25,Arm B (blinded),APD,Completed,,,2026-08-22,Completed
+107-023,107,2025-07-24,v1.0,2025-07-29,2025-07-01,2025-08-19,Randomized,,,Y,2025-08-19,Arm A (blinded),CAPD,Discontinued,2026-07-17,Adverse event,,Week 24 reached
+107-024,107,2025-07-29,v1.0,2025-08-02,2025-08-01,2025-08-09,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+107-025,107,2025-07-30,v1.0,2025-08-03,2025-08-01,2025-08-31,Randomized,,,Y,2025-08-31,Arm B (blinded),CAPD,Completed,,,2026-09-06,Completed
+107-026,107,2025-08-06,v1.0,2025-08-11,2025-08-01,2025-08-30,Randomized,,,Y,2025-08-30,Arm A (blinded),APD,Completed,,,2026-09-05,Completed
+107-027,107,2025-08-15,v1.0,2025-08-22,2025-08-01,2025-09-12,Randomized,,,Y,2025-09-12,Arm B (blinded),CAPD,Completed,,,2026-09-12,Completed
+107-028,107,2025-08-29,v1.0,2025-09-01,2025-09-01,2025-09-14,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+107-029,107,2025-09-15,v1.0,2025-09-17,2025-09-01,2025-10-03,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+107-030,107,2025-09-23,v1.0,2025-09-29,2025-09-01,2025-10-27,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+107-031,107,2025-11-01,v2.0,2025-11-02,2025-11-01,2025-11-24,Randomized,,,Y,2025-11-24,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+107-032,107,2025-11-30,v2.0,2025-11-30,2025-11-01,2025-12-14,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+107-033,107,2025-12-02,v2.0,2025-12-09,2025-12-01,2025-12-16,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+107-034,107,2025-12-30,v2.0,2026-01-05,2026-01-01,2026-01-20,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+107-035,107,2026-01-09,v2.0,2026-01-10,2026-01-01,2026-01-15,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+107-036,107,2026-01-28,v2.0,2026-02-01,2026-02-01,2026-02-28,Randomized,,,Y,2026-02-28,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+107-037,107,2026-02-02,v2.0,2026-02-02,2026-02-01,2026-02-24,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+107-038,107,2026-02-03,v2.0,2026-02-06,2026-02-01,2026-02-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+107-039,107,2026-02-25,v2.0,2026-03-02,2026-03-01,2026-03-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+107-040,107,2026-03-04,v2.0,2026-03-10,2026-03-01,2026-03-29,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+107-041,107,2026-03-19,v2.0,2026-03-20,2026-03-01,2026-04-06,Randomized,,,Y,2026-04-06,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+107-042,107,2026-03-23,v2.0,2026-03-24,2026-03-01,2026-04-02,Randomized,,,Y,2026-04-02,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+107-043,107,2026-03-22,v2.0,2026-03-26,2026-03-01,2026-04-07,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+107-044,107,2026-03-26,v2.0,2026-03-31,2026-03-01,2026-04-22,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+107-045,107,2026-04-14,v2.0,2026-04-14,2026-04-01,2026-05-02,Randomized,,,Y,2026-05-02,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+107-046,107,2026-04-18,v2.0,2026-04-25,2026-04-01,2026-05-05,Randomized,,,Y,2026-05-05,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+107-047,107,2026-05-07,v2.0,2026-05-09,2026-05-01,2026-05-31,Randomized,,,Y,2026-05-31,Arm B (blinded),APD,Ongoing,,,,Randomized
+107-048,107,2026-05-14,v2.0,2026-05-17,2026-05-01,2026-06-04,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+107-049,107,2026-06-04,v2.0,2026-06-09,2026-06-01,2026-06-25,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+107-050,107,2026-06-11,v2.0,2026-06-13,2026-06-01,2026-06-25,Randomized,,,Y,2026-06-25,Arm B (blinded),APD,Ongoing,,,,Randomized
+107-051,107,2026-06-18,v2.0,2026-06-20,2026-06-01,2026-07-11,Randomized,,,Y,2026-07-11,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+107-052,107,2026-06-20,v2.0,2026-06-27,2026-06-01,2026-07-17,Randomized,,,Y,2026-07-17,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+107-053,107,2026-07-06,v2.0,2026-07-10,2026-07-01,2026-07-15,Randomized,,,Y,2026-07-15,Arm A (blinded),APD,Ongoing,,,,Randomized
+107-054,107,2026-07-09,v2.0,2026-07-14,2026-07-01,2026-07-31,Randomized,,,Y,2026-07-31,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+107-055,107,2026-07-30,v2.0,2026-08-04,2026-08-01,2026-08-21,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+107-056,107,2026-08-02,v2.0,2026-08-05,2026-08-01,2026-08-12,Randomized,,,Y,2026-08-12,Arm A (blinded),APD,Ongoing,,,,Randomized
+108-001,108,2025-04-04,v1.0,2025-04-11,2025-04-01,2025-05-06,Randomized,,,Y,2025-05-06,Arm B (blinded),APD,Completed,,,2026-04-29,Completed
+108-002,108,2025-04-15,v1.0,2025-04-16,2025-04-01,2025-05-12,Randomized,,,Y,2025-05-12,Arm B (blinded),APD,Discontinued,2026-03-06,Lost to follow-up,,Week 24 reached
+108-003,108,2025-04-24,v1.0,2025-04-25,2025-04-01,2025-05-14,Randomized,,,Y,2025-05-14,Arm A (blinded),CAPD,Completed,,,2026-05-16,Completed
+108-004,108,2025-06-12,v1.0,2025-06-16,2025-06-01,2025-06-25,Randomized,,,Y,2025-06-25,Arm A (blinded),CAPD,Completed,,,2026-06-24,Completed
+108-005,108,2025-06-18,v1.0,2025-06-25,2025-06-01,2025-07-22,Randomized,,,Y,2025-07-22,Arm A (blinded),CAPD,Discontinued,2026-04-26,Adverse event,,Week 24 reached
+108-006,108,2025-07-06,v1.0,2025-07-12,2025-07-01,2025-07-21,Randomized,,,Y,2025-07-21,Arm A (blinded),CAPD,Discontinued,2026-02-21,Withdrawal by subject,,Week 24 reached
+108-007,108,2025-07-13,v1.0,2025-07-15,2025-07-01,2025-07-29,Randomized,,,Y,2025-07-29,Arm A (blinded),CAPD,Discontinued,2025-11-04,Death,,Randomized
+108-008,108,2025-07-31,v1.0,2025-07-31,2025-07-01,2025-08-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+108-009,108,2025-08-31,v1.0,2025-09-03,2025-09-01,2025-09-11,Randomized,,,Y,2025-09-11,Arm A (blinded),APD,Completed,,,2026-08-28,Completed
+108-010,108,2025-11-29,v2.0,2025-11-30,2025-11-01,2025-12-15,Randomized,,,Y,2025-12-15,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+108-011,108,2026-01-19,v2.0,2026-01-24,2026-01-01,2026-02-02,Randomized,,,Y,2026-02-02,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+108-012,108,2026-04-14,v2.0,2026-04-15,2026-04-01,2026-05-11,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+108-013,108,2026-04-26,v2.0,2026-04-27,2026-04-01,2026-05-03,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+108-014,108,2026-04-28,v2.0,2026-04-28,2026-04-01,2026-05-15,Randomized,,,Y,2026-05-15,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+108-015,108,2026-04-29,v2.0,2026-05-01,2026-05-01,2026-05-12,Randomized,,,Y,2026-05-12,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+108-016,108,2026-04-26,v2.0,2026-05-02,2026-05-01,2026-05-08,Randomized,,,Y,2026-05-08,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+108-017,108,2026-05-29,v2.0,2026-05-30,2026-05-01,2026-06-04,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+108-018,108,2026-06-18,v2.0,2026-06-22,2026-06-01,2026-06-27,Randomized,,,Y,2026-06-27,Arm A (blinded),APD,Ongoing,,,,Randomized
+108-019,108,2026-06-27,v2.0,2026-07-03,2026-07-01,2026-07-31,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+108-020,108,2026-07-20,v2.0,2026-07-23,2026-07-01,2026-08-18,Randomized,,,Y,2026-08-18,Arm A (blinded),APD,Ongoing,,,,Randomized
+109-001,109,2024-10-31,v1.0,2024-11-06,2024-11-01,2024-12-03,Randomized,,,Y,2024-12-03,Arm A (blinded),APD,Completed,,,2025-12-02,Completed
+109-002,109,2024-11-16,v1.0,2024-11-23,2024-11-01,2024-12-18,Randomized,,,Y,2024-12-18,Arm A (blinded),CAPD,Completed,,,2025-12-15,Completed
+109-003,109,2025-01-08,v1.0,2025-01-09,2025-01-01,2025-01-18,Randomized,,,Y,2025-01-18,Arm A (blinded),CAPD,Completed,,,2026-01-13,Completed
+109-004,109,2025-02-07,v1.0,2025-02-09,2025-02-01,2025-02-27,Randomized,,,Y,2025-02-27,Arm B (blinded),CAPD,Completed,,,2026-02-23,Completed
+109-005,109,2025-04-26,v1.0,2025-05-01,2025-05-01,2025-05-27,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+109-006,109,2025-05-02,v1.0,2025-05-03,2025-05-01,2025-05-26,Randomized,,,Y,2025-05-26,Arm A (blinded),APD,Completed,,,2026-05-19,Completed
+109-007,109,2025-07-18,v1.0,2025-07-25,2025-07-01,2025-08-17,Randomized,,,Y,2025-08-17,Arm A (blinded),CAPD,Completed,,,2026-08-09,Completed
+109-008,109,2025-09-18,v1.0,2025-09-19,2025-09-01,2025-10-05,Randomized,,,Y,2025-10-05,Arm A (blinded),APD,Completed,,,2026-10-03,Completed
+109-009,109,2025-10-10,v1.0,2025-10-16,2025-10-01,2025-11-12,Randomized,,,Y,2025-11-12,Arm A (blinded),APD,Discontinued,2026-09-03,Adverse event,,Week 24 reached
+109-010,109,2025-11-06,v2.0,2025-11-13,2025-11-01,2025-11-29,Randomized,,,Y,2025-11-29,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+109-011,109,2025-12-11,v2.0,2025-12-18,2025-12-01,2026-01-03,Randomized,,,Y,2026-01-03,Arm B (blinded),APD,Discontinued,2026-09-12,Adverse event,,Week 24 reached
+109-012,109,2025-12-23,v2.0,2025-12-24,2025-12-01,2026-01-10,Randomized,,,Y,2026-01-10,Arm A (blinded),APD,Discontinued,2026-10-01,Adverse event,,Week 24 reached
+109-013,109,2026-01-19,v2.0,2026-01-23,2026-01-01,2026-02-19,Randomized,,,Y,2026-02-19,Arm B (blinded),APD,Discontinued,2026-10-04,Transfer to haemodialysis,,Week 24 reached
+109-014,109,2026-01-29,v2.0,2026-02-01,2026-02-01,2026-02-27,Randomized,,,Y,2026-02-27,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+109-015,109,2026-02-13,v2.0,2026-02-15,2026-02-01,2026-03-09,Randomized,,,Y,2026-03-09,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+109-016,109,2026-03-09,v2.0,2026-03-13,2026-03-01,2026-03-30,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+109-017,109,2026-03-27,v2.0,2026-03-31,2026-03-01,2026-04-12,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+109-018,109,2026-04-03,v2.0,2026-04-07,2026-04-01,2026-04-21,Randomized,,,Y,2026-04-21,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+109-019,109,2026-04-01,v2.0,2026-04-08,2026-04-01,2026-04-19,Randomized,,,Y,2026-04-19,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+109-020,109,2026-04-08,v2.0,2026-04-15,2026-04-01,2026-04-26,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+109-021,109,2026-05-31,v2.0,2026-06-05,2026-06-01,2026-06-10,Randomized,,,Y,2026-06-10,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+109-022,109,2026-07-04,v2.0,2026-07-10,2026-07-01,2026-07-15,Randomized,,,Y,2026-07-15,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+109-023,109,2026-07-08,v2.0,2026-07-11,2026-07-01,2026-07-21,Randomized,,,Y,2026-07-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+109-024,109,2026-07-24,v2.0,2026-07-28,2026-07-01,2026-08-09,Randomized,,,Y,2026-08-09,Arm A (blinded),APD,Ongoing,,,,Randomized
+109-025,109,2026-07-31,v2.0,2026-08-05,2026-08-01,2026-08-24,Randomized,,,Y,2026-08-24,Arm B (blinded),APD,Ongoing,,,,Randomized
+109-026,109,2026-08-07,v2.0,2026-08-08,2026-08-01,2026-08-19,Randomized,,,Y,2026-08-19,Arm A (blinded),APD,Ongoing,,,,Randomized
+110-001,110,2025-03-11,v1.0,2025-03-11,2025-03-01,2025-04-02,Randomized,,,Y,2025-04-02,Arm A (blinded),APD,Completed,,,2026-03-29,Completed
+110-002,110,2025-03-12,v1.0,2025-03-15,2025-03-01,2025-04-01,Randomized,,,Y,2025-04-01,Arm B (blinded),APD,Completed,,,2026-03-26,Completed
+110-003,110,2025-05-13,v1.0,2025-05-17,2025-05-01,2025-05-27,Randomized,,,Y,2025-05-27,Arm B (blinded),APD,Completed,,,2026-05-28,Completed
+110-004,110,2025-05-19,v1.0,2025-05-20,2025-05-01,2025-06-11,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+110-005,110,2025-05-21,v1.0,2025-05-22,2025-05-01,2025-05-31,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+110-006,110,2025-05-25,v1.0,2025-05-28,2025-05-01,2025-06-08,Randomized,,,Y,2025-06-08,Arm A (blinded),CAPD,Completed,,,2026-06-02,Completed
+110-007,110,2025-06-05,v1.0,2025-06-07,2025-06-01,2025-06-19,Randomized,,,Y,2025-06-19,Arm B (blinded),CAPD,Completed,,,2026-06-25,Completed
+110-008,110,2025-07-30,v1.0,2025-08-03,2025-08-01,2025-08-17,Randomized,,,Y,2025-08-17,Arm A (blinded),CAPD,Completed,,,2026-08-18,Completed
+110-009,110,2025-09-16,v1.0,2025-09-20,2025-09-01,2025-10-16,Randomized,,,Y,2025-10-16,Arm A (blinded),APD,Completed,,,2026-10-21,Completed
+110-010,110,2025-11-09,v2.0,2025-11-10,2025-11-01,2025-11-17,Randomized,,,Y,2025-11-17,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+110-011,110,2025-12-26,v2.0,2026-01-01,2026-01-01,2026-01-28,Randomized,,,Y,2026-01-28,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+110-012,110,2026-01-03,v2.0,2026-01-03,2026-01-01,2026-01-13,Randomized,,,Y,2026-01-13,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+110-013,110,2026-01-29,v2.0,2026-02-04,2026-02-01,2026-02-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+110-014,110,2026-04-03,v2.0,2026-04-05,2026-04-01,2026-04-16,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+110-015,110,2026-05-23,v2.0,2026-05-24,2026-05-01,2026-06-09,Randomized,,,Y,2026-06-09,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+110-016,110,2026-06-25,v2.0,2026-07-02,2026-07-01,2026-07-21,Randomized,,,Y,2026-07-21,Arm B (blinded),APD,Ongoing,,,,Randomized
+110-017,110,2026-07-06,v2.0,2026-07-06,2026-07-01,2026-07-28,Randomized,,,Y,2026-07-28,Arm A (blinded),APD,Ongoing,,,,Randomized
+110-018,110,2026-07-12,v2.0,2026-07-19,2026-07-01,2026-08-15,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+110-019,110,2026-08-19,v2.0,2026-08-26,2026-08-01,2026-09-13,Randomized,,,Y,2026-09-13,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+111-001,111,2025-02-02,v1.0,2025-02-08,2025-02-01,2025-02-18,Randomized,,,Y,2025-02-18,Arm A (blinded),CAPD,Completed,,,2026-02-23,Completed
+111-002,111,2025-03-03,v1.0,2025-03-08,2025-03-01,2025-03-31,Randomized,,,Y,2025-03-31,Arm A (blinded),APD,Completed,,,2026-04-06,Completed
+111-003,111,2025-03-09,v1.0,2025-03-15,2025-03-01,2025-04-06,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+111-004,111,2025-03-13,v1.0,2025-03-16,2025-03-01,2025-03-24,Randomized,,,Y,2025-03-24,Arm A (blinded),CAPD,Completed,,,2026-03-26,Completed
+111-005,111,2025-03-25,v1.0,2025-03-25,2025-03-01,2025-04-12,Randomized,,,Y,2025-04-12,Arm B (blinded),APD,Discontinued,2025-08-30,Adverse event,,Randomized
+111-006,111,2025-03-30,v1.0,2025-03-31,2025-03-01,2025-04-27,Randomized,,,Y,2025-04-27,Arm B (blinded),APD,Completed,,,2026-04-19,Completed
+111-007,111,2025-07-02,v1.0,2025-07-05,2025-07-01,2025-07-26,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+111-008,111,2025-07-12,v1.0,2025-07-12,2025-07-01,2025-07-27,Randomized,,,Y,2025-07-27,Arm A (blinded),CAPD,Completed,,,2026-07-21,Completed
+111-009,111,2025-07-10,v1.0,2025-07-15,2025-07-01,2025-07-25,Randomized,,,Y,2025-07-25,Arm B (blinded),CAPD,Completed,,,2026-07-07,Completed
+111-010,111,2025-07-17,v1.0,2025-07-17,2025-07-01,2025-08-13,Randomized,,,Y,2025-08-13,Arm B (blinded),APD,Completed,,,2026-08-06,Completed
+111-011,111,2025-08-08,v1.0,2025-08-14,2025-08-01,2025-08-29,Randomized,,,Y,2025-08-29,Arm A (blinded),APD,Completed,,,2026-08-23,Completed
+111-012,111,2025-09-03,v1.0,2025-09-10,2025-09-01,2025-09-24,Randomized,,,Y,2025-09-24,Arm B (blinded),APD,Completed,,,2026-09-28,Completed
+111-013,111,2025-09-19,v1.0,2025-09-22,2025-09-01,2025-10-05,Randomized,,,Y,2025-10-05,Arm B (blinded),APD,Completed,,,2026-10-11,Completed
+111-014,111,2025-09-21,v1.0,2025-09-28,2025-09-01,2025-10-20,Randomized,,,Y,2025-10-20,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+111-015,111,2025-10-05,v1.0,2025-10-10,2025-10-01,2025-10-15,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+111-016,111,2025-11-04,v2.0,2025-11-07,2025-11-01,2025-11-28,Randomized,,,Y,2025-11-28,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+111-017,111,2025-12-12,v2.0,2025-12-15,2025-12-01,2026-01-09,Randomized,,,Y,2026-01-09,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+111-018,111,2026-01-04,v2.0,2026-01-05,2026-01-01,2026-01-26,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+111-019,111,2026-03-16,v2.0,2026-03-22,2026-03-01,2026-03-28,Randomized,,,Y,2026-03-28,Arm B (blinded),CAPD,Discontinued,2026-04-20,Lost to follow-up,,Randomized
+111-020,111,2026-05-04,v2.0,2026-05-05,2026-05-01,2026-05-27,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+111-021,111,2026-05-15,v2.0,2026-05-22,2026-05-01,2026-06-19,Randomized,,,Y,2026-06-19,Arm A (blinded),APD,Ongoing,,,,Randomized
+111-022,111,2026-05-31,v2.0,2026-06-04,2026-06-01,2026-06-22,Randomized,,,Y,2026-06-22,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+111-023,111,2026-06-09,v2.0,2026-06-10,2026-06-01,2026-06-19,Randomized,,,Y,2026-06-19,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+111-024,111,2026-06-30,v2.0,2026-07-06,2026-07-01,2026-07-12,Randomized,,,Y,2026-07-12,Arm A (blinded),APD,Ongoing,,,,Randomized
+112-001,112,2025-04-17,v1.0,2025-04-23,2025-04-01,2025-05-15,Randomized,,,Y,2025-05-15,Arm A (blinded),APD,Completed,,,2026-05-10,Completed
+112-002,112,2025-04-23,v1.0,2025-04-27,2025-04-01,2025-05-18,Randomized,,,Y,2025-05-18,Arm B (blinded),CAPD,Completed,,,2026-05-22,Completed
+112-003,112,2025-05-19,v1.0,2025-05-25,2025-05-01,2025-06-16,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+112-004,112,2025-05-28,v1.0,2025-05-29,2025-05-01,2025-06-17,Randomized,,,Y,2025-06-17,Arm B (blinded),APD,Completed,,,2026-06-09,Completed
+112-005,112,2025-05-27,v1.0,2025-06-02,2025-06-01,2025-06-24,Randomized,,,Y,2025-06-24,Arm A (blinded),CAPD,Completed,,,2026-06-22,Completed
+112-006,112,2025-07-20,v1.0,2025-07-22,2025-07-01,2025-08-14,Randomized,,,Y,2025-08-14,Arm A (blinded),APD,Discontinued,2026-05-28,Transfer to haemodialysis,,Week 24 reached
+112-007,112,2025-07-22,v1.0,2025-07-25,2025-07-01,2025-08-19,Randomized,,,Y,2025-08-19,Arm A (blinded),CAPD,Discontinued,2026-04-11,Lost to follow-up,,Week 24 reached
+112-008,112,2025-11-29,v2.0,2025-12-02,2025-12-01,2025-12-25,Randomized,,,Y,2025-12-25,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+112-009,112,2025-12-21,v2.0,2025-12-22,2025-12-01,2026-01-13,Randomized,,,Y,2026-01-13,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+112-010,112,2025-12-30,v2.0,2026-01-03,2026-01-01,2026-01-20,Randomized,,,Y,2026-01-20,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+112-011,112,2026-02-12,v2.0,2026-02-12,2026-02-01,2026-03-11,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+112-012,112,2026-03-11,v2.0,2026-03-13,2026-03-01,2026-03-30,Randomized,,,Y,2026-03-30,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+112-013,112,2026-04-28,v2.0,2026-05-04,2026-05-01,2026-05-21,Randomized,,,Y,2026-05-21,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+112-014,112,2026-05-27,v2.0,2026-05-27,2026-05-01,2026-06-08,Randomized,,,Y,2026-06-08,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+112-015,112,2026-08-08,v2.0,2026-08-09,2026-08-01,2026-09-06,Randomized,,,Y,2026-09-06,Arm A (blinded),APD,Ongoing,,,,Randomized
+112-016,112,2026-08-04,v2.0,2026-08-11,2026-08-01,2026-08-21,Randomized,,,Y,2026-08-21,Arm B (blinded),APD,Ongoing,,,,Randomized
+112-017,112,2026-08-15,v2.0,2026-08-15,2026-08-01,2026-09-09,Randomized,,,Y,2026-09-09,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+112-018,112,2026-08-11,v2.0,2026-08-17,2026-08-01,2026-09-04,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+113-001,113,2025-04-21,v1.0,2025-04-26,2025-04-01,2025-05-07,Randomized,,,Y,2025-05-07,Arm B (blinded),APD,Completed,,,2026-05-04,Completed
+113-002,113,2025-08-09,v1.0,2025-08-14,2025-08-01,2025-08-26,Randomized,,,Y,2025-08-26,Arm B (blinded),CAPD,Completed,,,2026-08-18,Completed
+113-003,113,2025-08-21,v1.0,2025-08-23,2025-08-01,2025-09-09,Randomized,,,Y,2025-09-09,Arm B (blinded),APD,Completed,,,2026-09-11,Completed
+113-004,113,2025-08-31,v1.0,2025-09-06,2025-09-01,2025-09-21,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+113-005,113,2025-10-16,v1.0,2025-10-19,2025-10-01,2025-11-07,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+113-006,113,2025-10-18,v1.0,2025-10-23,2025-10-01,2025-10-31,Randomized,,,Y,2025-10-31,Arm B (blinded),APD,Completed,,,2026-10-25,Completed
+113-007,113,2025-12-04,v2.0,2025-12-07,2025-12-01,2025-12-29,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+113-008,113,2025-12-14,v2.0,2025-12-14,2025-12-01,2025-12-25,Randomized,,,Y,2025-12-25,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+113-009,113,2026-02-22,v2.0,2026-03-01,2026-03-01,2026-03-08,Randomized,,,Y,2026-03-08,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+113-010,113,2026-03-16,v2.0,2026-03-21,2026-03-01,2026-04-12,Randomized,,,Y,2026-04-12,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+113-011,113,2026-05-07,v2.0,2026-05-10,2026-05-01,2026-06-07,Randomized,,,Y,2026-06-07,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+113-012,113,2026-05-21,v2.0,2026-05-25,2026-05-01,2026-06-21,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+114-001,114,2025-02-23,v1.0,2025-02-26,2025-02-01,2025-03-07,Randomized,,,Y,2025-03-07,Arm A (blinded),CAPD,Completed,,,2026-02-27,Completed
+114-002,114,2025-03-10,v1.0,2025-03-10,2025-03-01,2025-04-06,Randomized,,,Y,2025-04-06,Arm A (blinded),CAPD,Completed,,,2026-04-07,Completed
+114-003,114,2025-03-20,v1.0,2025-03-20,2025-03-01,2025-03-26,Randomized,,,Y,2025-03-26,Arm B (blinded),APD,Completed,,,2026-03-26,Completed
+114-004,114,2025-03-22,v1.0,2025-03-23,2025-03-01,2025-04-07,Randomized,,,Y,2025-04-07,Arm B (blinded),APD,Completed,,,2026-04-06,Completed
+114-005,114,2025-03-20,v1.0,2025-03-24,2025-03-01,2025-03-31,Randomized,,,Y,2025-03-31,Arm B (blinded),APD,Discontinued,2025-06-04,Transfer to haemodialysis,,Randomized
+114-006,114,2025-04-04,v1.0,2025-04-05,2025-04-01,2025-04-18,Randomized,,,Y,2025-04-18,Arm B (blinded),APD,Completed,,,2026-04-13,Completed
+114-007,114,2025-03-31,v1.0,2025-04-06,2025-04-01,2025-04-23,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+114-008,114,2025-04-06,v1.0,2025-04-11,2025-04-01,2025-04-21,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+114-009,114,2025-04-20,v1.0,2025-04-22,2025-04-01,2025-05-20,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+114-010,114,2025-06-05,v1.0,2025-06-09,2025-06-01,2025-06-15,Randomized,,,Y,2025-06-15,Arm B (blinded),CAPD,Discontinued,2025-09-13,Adverse event,,Randomized
+114-011,114,2025-07-04,v1.0,2025-07-06,2025-07-01,2025-07-24,Randomized,,,Y,2025-07-24,Arm A (blinded),CAPD,Completed,,,2026-07-20,Completed
+114-012,114,2025-08-10,v1.0,2025-08-13,2025-08-01,2025-09-04,Randomized,,,Y,2025-09-04,Arm B (blinded),CAPD,Completed,,,2026-09-10,Completed
+114-013,114,2025-08-30,v1.0,2025-09-04,2025-09-01,2025-09-30,Randomized,,,Y,2025-09-30,Arm A (blinded),APD,Completed,,,2026-09-26,Completed
+114-014,114,2025-09-15,v1.0,2025-09-21,2025-09-01,2025-10-11,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+114-015,114,2025-10-25,v1.0,2025-10-25,2025-10-01,2025-11-01,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+114-016,114,2025-10-22,v1.0,2025-10-27,2025-10-01,2025-11-01,Randomized,,,Y,2025-11-01,Arm B (blinded),CAPD,Completed,,,2026-10-30,Completed
+114-017,114,2025-11-12,v2.0,2025-11-17,2025-11-01,2025-12-01,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+114-018,114,2025-12-13,v2.0,2025-12-19,2025-12-01,2026-01-06,Randomized,,,Y,2026-01-06,Arm B (blinded),APD,Ongoing,,,,Randomized
+114-019,114,2025-12-31,v2.0,2025-12-31,2025-12-01,2026-01-24,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+114-020,114,2026-01-02,v2.0,2026-01-07,2026-01-01,2026-01-26,Randomized,,,Y,2026-01-26,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+114-021,114,2026-01-07,v2.0,2026-01-09,2026-01-01,2026-01-24,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+114-022,114,2026-01-21,v2.0,2026-01-26,2026-01-01,2026-02-18,Randomized,,,Y,2026-02-18,Arm A (blinded),APD,Discontinued,2026-10-04,Adverse event,,Week 24 reached
+114-023,114,2026-01-27,v2.0,2026-01-30,2026-01-01,2026-02-19,Randomized,,,Y,2026-02-19,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+114-024,114,2026-02-01,v2.0,2026-02-03,2026-02-01,2026-02-25,Randomized,,,Y,2026-02-25,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+114-025,114,2026-02-08,v2.0,2026-02-11,2026-02-01,2026-03-11,Randomized,,,Y,2026-03-11,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+114-026,114,2026-02-11,v2.0,2026-02-12,2026-02-01,2026-03-09,Randomized,,,Y,2026-03-09,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+114-027,114,2026-02-20,v2.0,2026-02-22,2026-02-01,2026-03-21,Randomized,,,Y,2026-03-21,Arm B (blinded),APD,Ongoing,,,,Randomized
+114-028,114,2026-03-02,v2.0,2026-03-09,2026-03-01,2026-03-26,Randomized,,,Y,2026-03-26,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+114-029,114,2026-03-08,v2.0,2026-03-12,2026-03-01,2026-04-01,Randomized,,,Y,2026-04-01,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+114-030,114,2026-03-18,v2.0,2026-03-19,2026-03-01,2026-04-15,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+114-031,114,2026-03-24,v2.0,2026-03-28,2026-03-01,2026-04-07,Randomized,,,Y,2026-04-07,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+114-032,114,2026-04-14,v2.0,2026-04-17,2026-04-01,2026-05-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+114-033,114,2026-05-23,v2.0,2026-05-27,2026-05-01,2026-06-01,Randomized,,,Y,2026-06-01,Arm B (blinded),APD,Ongoing,,,,Randomized
+114-034,114,2026-06-30,v2.0,2026-07-04,2026-07-01,2026-07-24,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+114-035,114,2026-07-02,v2.0,2026-07-08,2026-07-01,2026-07-17,Randomized,,,Y,2026-07-17,Arm A (blinded),APD,Ongoing,,,,Randomized
+114-036,114,2026-07-17,v2.0,2026-07-17,2026-07-01,2026-08-11,Randomized,,,Y,2026-08-11,Arm A (blinded),APD,Ongoing,,,,Randomized
+114-037,114,2026-08-13,v2.0,2026-08-15,2026-08-01,2026-08-21,Randomized,,,Y,2026-08-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+201-001,201,2025-03-16,v1.0,2025-03-17,2025-03-01,2025-03-22,Randomized,,,Y,2025-03-22,Arm B (blinded),APD,Completed,,,2026-03-22,Completed
+201-002,201,2025-03-31,v1.0,2025-04-01,2025-04-01,2025-04-07,Randomized,,,Y,2025-04-07,Arm A (blinded),APD,Discontinued,2026-02-05,Transfer to haemodialysis,,Week 24 reached
+201-003,201,2025-03-30,v1.0,2025-04-03,2025-04-01,2025-04-18,Randomized,,,Y,2025-04-18,Arm A (blinded),CAPD,Discontinued,2025-12-14,Adverse event,,Randomized
+201-004,201,2025-04-02,v1.0,2025-04-05,2025-04-01,2025-05-02,Randomized,,,Y,2025-05-02,Arm B (blinded),CAPD,Completed,,,2026-05-14,Completed
+201-005,201,2025-05-08,v1.0,2025-05-14,2025-05-01,2025-06-09,Randomized,,,Y,2025-06-09,Arm A (blinded),APD,Completed,,,2026-06-08,Completed
+201-006,201,2025-09-15,v1.0,2025-09-17,2025-09-01,2025-10-02,Randomized,,,Y,2025-10-02,Arm A (blinded),CAPD,Completed,,,2026-09-25,Completed
+201-007,201,2025-10-12,v1.0,2025-10-15,2025-10-01,2025-11-09,Randomized,,,Y,2025-11-09,Arm A (blinded),CAPD,Discontinued,2026-02-19,Transfer to haemodialysis,,Randomized
+201-008,201,2026-02-18,v2.0,2026-02-18,2026-02-01,2026-03-02,Randomized,,,Y,2026-03-02,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+201-009,201,2026-02-25,v2.0,2026-02-25,2026-02-01,2026-03-18,Randomized,,,Y,2026-03-18,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+201-010,201,2026-03-01,v2.0,2026-03-04,2026-03-01,2026-03-30,Randomized,,,Y,2026-03-30,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+201-011,201,2026-03-01,v2.0,2026-03-07,2026-03-01,2026-03-26,Randomized,,,Y,2026-03-26,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+201-012,201,2026-03-19,v2.0,2026-03-19,2026-03-01,2026-03-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+201-013,201,2026-03-14,v2.0,2026-03-20,2026-03-01,2026-04-11,Randomized,,,Y,2026-04-11,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+201-014,201,2026-03-20,v2.0,2026-03-25,2026-03-01,2026-04-08,Randomized,,,Y,2026-04-08,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+201-015,201,2026-04-27,v2.0,2026-04-27,2026-04-01,2026-05-07,Randomized,,,Y,2026-05-07,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+201-016,201,2026-07-12,v2.0,2026-07-17,2026-07-01,2026-08-03,Randomized,,,Y,2026-08-03,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+202-001,202,2024-12-30,v1.0,2025-01-05,2025-01-01,2025-02-01,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+202-002,202,2025-02-05,v1.0,2025-02-10,2025-02-01,2025-03-07,Randomized,,,Y,2025-03-07,Arm B (blinded),CAPD,Completed,,,2026-03-08,Completed
+202-003,202,2025-02-05,v1.0,2025-02-11,2025-02-01,2025-03-01,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+202-004,202,2025-02-20,v1.0,2025-02-24,2025-02-01,2025-03-24,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+202-005,202,2025-02-19,v1.0,2025-02-25,2025-02-01,2025-03-05,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+202-006,202,2025-02-23,v1.0,2025-02-28,2025-02-01,2025-03-23,Randomized,,,Y,2025-03-23,Arm B (blinded),APD,Completed,,,2026-03-24,Completed
+202-007,202,2025-03-05,v1.0,2025-03-10,2025-03-01,2025-04-07,Randomized,,,Y,2025-04-07,Arm A (blinded),APD,Discontinued,2026-02-08,Lost to follow-up,,Week 24 reached
+202-008,202,2025-03-07,v1.0,2025-03-13,2025-03-01,2025-04-07,Randomized,,,Y,2025-04-07,Arm A (blinded),CAPD,Completed,,,2026-04-08,Completed
+202-009,202,2025-03-22,v1.0,2025-03-26,2025-03-01,2025-04-09,Randomized,,,Y,2025-04-09,Arm B (blinded),APD,Completed,,,2026-04-05,Completed
+202-010,202,2025-04-20,v1.0,2025-04-27,2025-04-01,2025-05-15,Randomized,,,Y,2025-05-15,Arm B (blinded),APD,Completed,,,2026-05-11,Completed
+202-011,202,2025-07-10,v1.0,2025-07-12,2025-07-01,2025-07-17,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+202-012,202,2025-07-11,v1.0,2025-07-13,2025-07-01,2025-08-02,Randomized,,,Y,2025-08-02,Arm B (blinded),CAPD,Completed,,,2026-07-25,Completed
+202-013,202,2025-07-29,v1.0,2025-08-04,2025-08-01,2025-08-30,Randomized,,,Y,2025-08-30,Arm B (blinded),CAPD,Completed,,,2026-09-05,Completed
+202-014,202,2025-08-14,v1.0,2025-08-17,2025-08-01,2025-09-12,Randomized,,,Y,2025-09-12,Arm A (blinded),CAPD,Completed,,,2026-09-08,Completed
+202-015,202,2025-10-13,v1.0,2025-10-19,2025-10-01,2025-11-01,Randomized,,,Y,2025-11-01,Arm A (blinded),CAPD,Completed,,,2026-10-25,Completed
+202-016,202,2025-10-18,v1.0,2025-10-24,2025-10-01,2025-11-10,Randomized,,,Y,2025-11-10,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+202-017,202,2025-11-10,v2.0,2025-11-11,2025-11-01,2025-12-05,Randomized,,,Y,2025-12-05,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+202-018,202,2025-12-15,v2.0,2025-12-17,2025-12-01,2026-01-09,Randomized,,,Y,2026-01-09,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+202-019,202,2026-01-25,v2.0,2026-01-25,2026-01-01,2026-01-30,Randomized,,,Y,2026-01-30,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+202-020,202,2026-02-16,v2.0,2026-02-16,2026-02-01,2026-03-02,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+202-021,202,2026-03-07,v2.0,2026-03-13,2026-03-01,2026-04-01,Randomized,,,Y,2026-04-01,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+202-022,202,2026-03-30,v2.0,2026-04-05,2026-04-01,2026-04-18,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+202-023,202,2026-04-23,v2.0,2026-04-26,2026-04-01,2026-05-12,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+202-024,202,2026-05-02,v2.0,2026-05-07,2026-05-01,2026-05-17,Randomized,,,Y,2026-05-17,Arm B (blinded),APD,Ongoing,,,,Randomized
+202-025,202,2026-06-13,v2.0,2026-06-18,2026-06-01,2026-07-01,Randomized,,,Y,2026-07-01,Arm A (blinded),APD,Ongoing,,,,Randomized
+202-026,202,2026-06-18,v2.0,2026-06-21,2026-06-01,2026-07-18,Randomized,,,Y,2026-07-18,Arm B (blinded),APD,Ongoing,,,,Randomized
+202-027,202,2026-06-24,v2.0,2026-06-26,2026-06-01,2026-07-14,Randomized,,,Y,2026-07-14,Arm B (blinded),APD,Ongoing,,,,Randomized
+202-028,202,2026-06-28,v2.0,2026-07-03,2026-07-01,2026-07-14,Randomized,,,Y,2026-07-14,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+202-029,202,2026-07-01,v2.0,2026-07-04,2026-07-01,2026-07-11,Randomized,,,Y,2026-07-11,Arm B (blinded),APD,Ongoing,,,,Randomized
+202-030,202,2026-07-14,v2.0,2026-07-21,2026-07-01,2026-08-01,Randomized,,,Y,2026-08-01,Arm A (blinded),APD,Ongoing,,,,Randomized
+202-031,202,2026-07-27,v2.0,2026-07-30,2026-07-01,2026-08-20,Randomized,,,Y,2026-08-20,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+202-032,202,2026-08-01,v2.0,2026-08-02,2026-08-01,2026-08-16,Randomized,,,Y,2026-08-16,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+202-033,202,2026-08-16,v2.0,2026-08-19,2026-08-01,2026-09-14,Randomized,,,Y,2026-09-14,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+203-001,203,2025-04-21,v1.0,2025-04-24,2025-04-01,2025-05-06,Randomized,,,Y,2025-05-06,Arm B (blinded),APD,Discontinued,2025-08-17,Transfer to haemodialysis,,Randomized
+203-002,203,2025-04-22,v1.0,2025-04-29,2025-04-01,2025-05-12,Randomized,,,Y,2025-05-12,Arm B (blinded),APD,Completed,,,2026-05-09,Completed
+203-003,203,2025-05-25,v1.0,2025-05-25,2025-05-01,2025-06-11,Randomized,,,Y,2025-06-11,Arm A (blinded),APD,Completed,,,2026-06-11,Completed
+203-004,203,2025-06-03,v1.0,2025-06-07,2025-06-01,2025-06-27,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+203-005,203,2025-06-13,v1.0,2025-06-16,2025-06-01,2025-07-03,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+203-006,203,2025-07-07,v1.0,2025-07-10,2025-07-01,2025-08-06,Randomized,,,Y,2025-08-06,Arm A (blinded),CAPD,Completed,,,2026-07-29,Completed
+203-007,203,2025-07-04,v1.0,2025-07-11,2025-07-01,2025-07-22,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+203-008,203,2025-07-10,v1.0,2025-07-12,2025-07-01,2025-08-01,Randomized,,,Y,2025-08-01,Arm B (blinded),CAPD,Completed,,,2026-07-31,Completed
+203-009,203,2025-08-08,v1.0,2025-08-13,2025-08-01,2025-09-02,Randomized,,,Y,2025-09-02,Arm A (blinded),CAPD,Completed,,,2026-08-25,Completed
+203-010,203,2025-09-06,v1.0,2025-09-10,2025-09-01,2025-09-28,Randomized,,,Y,2025-09-28,Arm A (blinded),CAPD,Completed,,,2026-10-02,Completed
+203-011,203,2025-09-16,v1.0,2025-09-19,2025-09-01,2025-10-13,Randomized,,,Y,2025-10-13,Arm A (blinded),CAPD,Completed,,,2026-10-06,Completed
+203-012,203,2025-10-13,v1.0,2025-10-17,2025-10-01,2025-10-29,Randomized,,,Y,2025-10-29,Arm B (blinded),CAPD,Completed,,,2026-10-27,Completed
+203-013,203,2025-10-18,v1.0,2025-10-20,2025-10-01,2025-11-09,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+203-014,203,2025-10-29,v1.0,2025-11-04,2025-11-01,2025-11-20,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+203-015,203,2025-12-03,v2.0,2025-12-03,2025-12-01,2025-12-23,Randomized,,,Y,2025-12-23,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+203-016,203,2025-11-30,v2.0,2025-12-05,2025-12-01,2026-01-01,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+203-017,203,2025-12-09,v2.0,2025-12-09,2025-12-01,2025-12-14,Randomized,,,Y,2025-12-14,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+203-018,203,2026-01-01,v2.0,2026-01-08,2026-01-01,2026-01-20,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+203-019,203,2026-01-20,v2.0,2026-01-24,2026-01-01,2026-01-29,Randomized,,,Y,2026-01-29,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+203-020,203,2026-01-20,v2.0,2026-01-26,2026-01-01,2026-02-07,Randomized,,,Y,2026-02-07,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+203-021,203,2026-02-21,v2.0,2026-02-23,2026-02-01,2026-03-05,Randomized,,,Y,2026-03-05,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+203-022,203,2026-02-17,v2.0,2026-02-24,2026-02-01,2026-03-02,Randomized,,,Y,2026-03-02,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+203-023,203,2026-03-30,v2.0,2026-03-30,2026-03-01,2026-04-15,Randomized,,,Y,2026-04-15,Arm B (blinded),APD,Discontinued,2026-10-25,Lost to follow-up,,Week 24 reached
+203-024,203,2026-04-02,v2.0,2026-04-03,2026-04-01,2026-04-14,Randomized,,,Y,2026-04-14,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+203-025,203,2026-04-05,v2.0,2026-04-06,2026-04-01,2026-04-17,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+203-026,203,2026-04-30,v2.0,2026-04-30,2026-04-01,2026-05-07,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+203-027,203,2026-05-09,v2.0,2026-05-13,2026-05-01,2026-05-25,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+203-028,203,2026-05-19,v2.0,2026-05-19,2026-05-01,2026-06-14,Randomized,,,Y,2026-06-14,Arm B (blinded),APD,Ongoing,,,,Randomized
+203-029,203,2026-06-16,v2.0,2026-06-17,2026-06-01,2026-06-24,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+203-030,203,2026-07-02,v2.0,2026-07-06,2026-07-01,2026-07-21,Randomized,,,Y,2026-07-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+203-031,203,2026-07-03,v2.0,2026-07-07,2026-07-01,2026-08-04,Randomized,,,Y,2026-08-04,Arm A (blinded),APD,Ongoing,,,,Randomized
+203-032,203,2026-07-13,v2.0,2026-07-17,2026-07-01,2026-08-06,Randomized,,,Y,2026-08-06,Arm B (blinded),APD,Ongoing,,,,Randomized
+204-001,204,2024-11-21,v1.0,2024-11-24,2024-11-01,2024-12-05,Randomized,,,Y,2024-12-05,Arm A (blinded),CAPD,Completed,,,2025-12-11,Completed
+204-002,204,2024-12-10,v1.0,2024-12-17,2024-12-01,2024-12-27,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+204-003,204,2024-12-31,v1.0,2024-12-31,2024-12-01,2025-01-11,Randomized,,,Y,2025-01-11,Arm A (blinded),CAPD,Discontinued,2025-05-17,Lost to follow-up,,Randomized
+204-004,204,2025-01-13,v1.0,2025-01-19,2025-01-01,2025-01-29,Randomized,,,Y,2025-01-29,Arm A (blinded),CAPD,Discontinued,2025-06-05,Adverse event,,Randomized
+204-005,204,2025-01-19,v1.0,2025-01-24,2025-01-01,2025-01-31,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+204-006,204,2025-02-04,v1.0,2025-02-10,2025-02-01,2025-02-24,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+204-007,204,2025-02-13,v1.0,2025-02-19,2025-02-01,2025-03-15,Randomized,,,Y,2025-03-15,Arm A (blinded),CAPD,Completed,,,2026-03-13,Completed
+204-008,204,2025-02-16,v1.0,2025-02-20,2025-02-01,2025-03-20,Randomized,,,Y,2025-03-20,Arm A (blinded),APD,Completed,,,2026-03-15,Completed
+204-009,204,2025-03-05,v1.0,2025-03-06,2025-03-01,2025-04-01,Randomized,,,Y,2025-04-01,Arm B (blinded),APD,Completed,,,2026-04-06,Completed
+204-010,204,2025-03-12,v1.0,2025-03-18,2025-03-01,2025-04-09,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+204-011,204,2025-03-22,v1.0,2025-03-27,2025-03-01,2025-04-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+204-012,204,2025-04-27,v1.0,2025-04-29,2025-04-01,2025-05-18,Randomized,,,Y,2025-05-18,Arm A (blinded),CAPD,Completed,,,2026-05-13,Completed
+204-013,204,2025-04-29,v1.0,2025-04-30,2025-04-01,2025-05-13,Randomized,,,Y,2025-05-13,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+204-014,204,2025-05-26,v1.0,2025-05-30,2025-05-01,2025-06-11,Randomized,,,Y,2025-06-11,Arm B (blinded),CAPD,Completed,,,2026-06-17,Completed
+204-015,204,2025-05-30,v1.0,2025-06-06,2025-06-01,2025-06-26,Randomized,,,Y,2025-06-26,Arm B (blinded),APD,Completed,,,2026-06-26,Completed
+204-016,204,2025-06-21,v1.0,2025-06-24,2025-06-01,2025-07-22,Randomized,,,Y,2025-07-22,Arm A (blinded),APD,Completed,,,2026-07-16,Completed
+204-017,204,2025-06-28,v1.0,2025-07-04,2025-07-01,2025-07-27,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+204-018,204,2025-07-03,v1.0,2025-07-06,2025-07-01,2025-07-18,Randomized,,,Y,2025-07-18,Arm B (blinded),APD,Discontinued,2026-02-20,Transfer to haemodialysis,,Week 24 reached
+204-019,204,2025-07-02,v1.0,2025-07-09,2025-07-01,2025-07-17,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+204-020,204,2025-07-11,v1.0,2025-07-12,2025-07-01,2025-07-28,Randomized,,,Y,2025-07-28,Arm B (blinded),APD,Completed,,,2026-07-22,Completed
+204-021,204,2025-07-28,v1.0,2025-08-01,2025-08-01,2025-08-07,Randomized,,,Y,2025-08-07,Arm B (blinded),APD,Completed,,,2026-08-01,Completed
+204-022,204,2025-08-09,v1.0,2025-08-11,2025-08-01,2025-09-07,Randomized,,,Y,2025-09-07,Arm A (blinded),CAPD,Discontinued,2026-03-23,Adverse event,,Week 24 reached
+204-023,204,2025-08-12,v1.0,2025-08-13,2025-08-01,2025-08-19,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+204-024,204,2025-08-27,v1.0,2025-08-30,2025-08-01,2025-09-14,Randomized,,,Y,2025-09-14,Arm A (blinded),CAPD,Completed,,,2026-09-17,Completed
+204-025,204,2025-10-04,v1.0,2025-10-07,2025-10-01,2025-10-20,Randomized,,,Y,2025-10-20,Arm A (blinded),APD,Completed,,,2026-10-26,Completed
+204-026,204,2025-10-05,v1.0,2025-10-08,2025-10-01,2025-10-24,Randomized,,,Y,2025-10-24,Arm A (blinded),CAPD,Completed,,,2026-10-28,Completed
+204-027,204,2025-10-19,v1.0,2025-10-23,2025-10-01,2025-11-05,Randomized,,,Y,2025-11-05,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+204-028,204,2025-11-03,v2.0,2025-11-04,2025-11-01,2025-11-11,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+204-029,204,2025-11-15,v2.0,2025-11-18,2025-11-01,2025-11-28,Randomized,,,Y,2025-11-28,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+204-030,204,2025-11-28,v2.0,2025-12-04,2025-12-01,2025-12-25,Randomized,,,Y,2025-12-25,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+204-031,204,2026-01-19,v2.0,2026-01-21,2026-01-01,2026-01-29,Randomized,,,Y,2026-01-29,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+204-032,204,2026-01-30,v2.0,2026-01-31,2026-01-01,2026-02-15,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+204-033,204,2026-02-11,v2.0,2026-02-14,2026-02-01,2026-03-09,Randomized,,,Y,2026-03-09,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+204-034,204,2026-03-02,v2.0,2026-03-03,2026-03-01,2026-03-18,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+204-035,204,2026-03-09,v2.0,2026-03-16,2026-03-01,2026-03-27,Randomized,,,Y,2026-03-27,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+204-036,204,2026-03-22,v2.0,2026-03-29,2026-03-01,2026-04-12,Randomized,,,Y,2026-04-12,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+204-037,204,2026-04-18,v2.0,2026-04-25,2026-04-01,2026-05-15,Randomized,,,Y,2026-05-15,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+204-038,204,2026-04-27,v2.0,2026-05-02,2026-05-01,2026-05-29,Randomized,,,Y,2026-05-29,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+204-039,204,2026-04-27,v2.0,2026-05-04,2026-05-01,2026-05-20,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+204-040,204,2026-05-15,v2.0,2026-05-15,2026-05-01,2026-06-06,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+204-041,204,2026-06-10,v2.0,2026-06-10,2026-06-01,2026-06-20,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+204-042,204,2026-06-06,v2.0,2026-06-11,2026-06-01,2026-06-21,Randomized,,,Y,2026-06-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+204-043,204,2026-06-17,v2.0,2026-06-22,2026-06-01,2026-07-02,Randomized,,,Y,2026-07-02,Arm A (blinded),APD,Ongoing,,,,Randomized
+204-044,204,2026-07-03,v2.0,2026-07-03,2026-07-01,2026-07-24,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+204-045,204,2026-07-27,v2.0,2026-07-31,2026-07-01,2026-08-18,Randomized,,,Y,2026-08-18,Arm B (blinded),APD,Ongoing,,,,Randomized
+205-001,205,2025-04-14,v1.0,2025-04-14,2025-04-01,2025-05-02,Randomized,,,Y,2025-05-02,Arm A (blinded),APD,Completed,,,2026-05-07,Completed
+205-002,205,2025-04-28,v1.0,2025-04-29,2025-04-01,2025-05-23,Randomized,,,Y,2025-05-23,Arm B (blinded),CAPD,Completed,,,2026-05-20,Completed
+205-003,205,2025-05-06,v1.0,2025-05-12,2025-05-01,2025-05-23,Randomized,,,Y,2025-05-23,Arm B (blinded),CAPD,Completed,,,2026-05-19,Completed
+205-004,205,2025-05-13,v1.0,2025-05-13,2025-05-01,2025-05-27,Randomized,,,Y,2025-05-27,Arm B (blinded),APD,Completed,,,2026-05-23,Completed
+205-005,205,2025-05-14,v1.0,2025-05-14,2025-05-01,2025-06-08,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+205-006,205,2025-05-15,v1.0,2025-05-15,2025-05-01,2025-05-27,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+205-007,205,2025-06-23,v1.0,2025-06-24,2025-06-01,2025-07-15,Randomized,,,Y,2025-07-15,Arm B (blinded),CAPD,Completed,,,2026-07-18,Completed
+205-008,205,2025-06-26,v1.0,2025-06-29,2025-06-01,2025-07-18,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+205-009,205,2025-06-26,v1.0,2025-06-30,2025-06-01,2025-07-18,Randomized,,,Y,2025-07-18,Arm B (blinded),APD,Completed,,,2026-07-21,Completed
+205-010,205,2025-08-19,v1.0,2025-08-21,2025-08-01,2025-09-08,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+205-011,205,2025-08-19,v1.0,2025-08-22,2025-08-01,2025-09-04,Randomized,,,Y,2025-09-04,Arm B (blinded),APD,Completed,,,2026-08-27,Completed
+205-012,205,2025-10-08,v1.0,2025-10-11,2025-10-01,2025-10-25,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+205-013,205,2025-10-08,v1.0,2025-10-12,2025-10-01,2025-10-20,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+205-014,205,2025-10-15,v1.0,2025-10-15,2025-10-01,2025-11-03,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+205-015,205,2025-10-20,v1.0,2025-10-20,2025-10-01,2025-11-01,Randomized,,,Y,2025-11-01,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+205-016,205,2025-11-02,v2.0,2025-11-05,2025-11-01,2025-12-02,Randomized,,,Y,2025-12-02,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+205-017,205,2025-11-15,v2.0,2025-11-21,2025-11-01,2025-12-12,Randomized,,,Y,2025-12-12,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+205-018,205,2025-12-13,v2.0,2025-12-13,2025-12-01,2025-12-23,Randomized,,,Y,2025-12-23,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+205-019,205,2025-12-22,v2.0,2025-12-24,2025-12-01,2026-01-08,Randomized,,,Y,2026-01-08,Arm B (blinded),APD,Ongoing,,,,Randomized
+205-020,205,2026-01-05,v2.0,2026-01-08,2026-01-01,2026-01-30,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+205-021,205,2026-01-09,v2.0,2026-01-09,2026-01-01,2026-02-04,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+205-022,205,2026-01-12,v2.0,2026-01-14,2026-01-01,2026-02-10,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+205-023,205,2026-01-16,v2.0,2026-01-21,2026-01-01,2026-02-13,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+205-024,205,2026-02-12,v2.0,2026-02-13,2026-02-01,2026-02-28,Randomized,,,Y,2026-02-28,Arm B (blinded),APD,Discontinued,2026-08-01,Withdrawal by subject,,Randomized
+205-025,205,2026-02-14,v2.0,2026-02-21,2026-02-01,2026-03-13,Randomized,,,Y,2026-03-13,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+205-026,205,2026-03-08,v2.0,2026-03-15,2026-03-01,2026-04-11,Randomized,,,Y,2026-04-11,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+205-027,205,2026-03-17,v2.0,2026-03-21,2026-03-01,2026-04-07,Randomized,,,Y,2026-04-07,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+205-028,205,2026-03-29,v2.0,2026-03-30,2026-03-01,2026-04-09,Randomized,,,Y,2026-04-09,Arm B (blinded),CAPD,Discontinued,2026-07-25,Adverse event,,Randomized
+205-029,205,2026-04-01,v2.0,2026-04-03,2026-04-01,2026-04-11,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+205-030,205,2026-04-10,v2.0,2026-04-10,2026-04-01,2026-05-01,Randomized,,,Y,2026-05-01,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+205-031,205,2026-04-10,v2.0,2026-04-11,2026-04-01,2026-04-16,Randomized,,,Y,2026-04-16,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+205-032,205,2026-04-07,v2.0,2026-04-13,2026-04-01,2026-05-11,Randomized,,,Y,2026-05-11,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+205-033,205,2026-04-15,v2.0,2026-04-17,2026-04-01,2026-05-03,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+205-034,205,2026-06-01,v2.0,2026-06-03,2026-06-01,2026-06-11,Randomized,,,Y,2026-06-11,Arm A (blinded),APD,Ongoing,,,,Randomized
+205-035,205,2026-06-14,v2.0,2026-06-18,2026-06-01,2026-07-13,Randomized,,,Y,2026-07-13,Arm B (blinded),APD,Ongoing,,,,Randomized
+205-036,205,2026-07-05,v2.0,2026-07-06,2026-07-01,2026-07-29,Randomized,,,Y,2026-07-29,Arm B (blinded),APD,Discontinued,2026-10-16,Lost to follow-up,,Randomized
+205-037,205,2026-07-04,v2.0,2026-07-07,2026-07-01,2026-07-26,Randomized,,,Y,2026-07-26,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+205-038,205,2026-07-13,v2.0,2026-07-15,2026-07-01,2026-08-12,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+205-039,205,2026-08-05,v2.0,2026-08-05,2026-08-01,2026-08-20,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+205-040,205,2026-08-23,v2.0,2026-08-23,2026-08-01,2026-09-02,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+205-041,205,2026-08-21,v2.0,2026-08-24,2026-08-01,2026-09-04,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+206-001,206,2025-01-16,v1.0,2025-01-22,2025-01-01,2025-02-04,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+206-002,206,2025-02-16,v1.0,2025-02-19,2025-02-01,2025-03-05,Randomized,,,Y,2025-03-05,Arm A (blinded),CAPD,Discontinued,2025-08-19,Adverse event,,Randomized
+206-003,206,2025-02-22,v1.0,2025-02-27,2025-02-01,2025-03-15,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+206-004,206,2025-03-15,v1.0,2025-03-20,2025-03-01,2025-03-26,Randomized,,,Y,2025-03-26,Arm A (blinded),CAPD,Completed,,,2026-03-27,Completed
+206-005,206,2025-03-19,v1.0,2025-03-21,2025-03-01,2025-03-27,Randomized,,,Y,2025-03-27,Arm B (blinded),CAPD,Completed,,,2026-03-30,Completed
+206-006,206,2025-03-21,v1.0,2025-03-22,2025-03-01,2025-04-03,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+206-007,206,2025-06-20,v1.0,2025-06-20,2025-06-01,2025-07-09,Randomized,,,Y,2025-07-09,Arm B (blinded),CAPD,Completed,,,2026-07-05,Completed
+206-008,206,2025-08-05,v1.0,2025-08-06,2025-08-01,2025-08-12,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+206-009,206,2025-08-14,v1.0,2025-08-14,2025-08-01,2025-08-24,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+206-010,206,2025-08-23,v1.0,2025-08-30,2025-08-01,2025-09-22,Randomized,,,Y,2025-09-22,Arm B (blinded),APD,Discontinued,2025-11-12,Transfer to haemodialysis,,Randomized
+206-011,206,2025-09-11,v1.0,2025-09-13,2025-09-01,2025-09-23,Randomized,,,Y,2025-09-23,Arm A (blinded),CAPD,Discontinued,2025-11-28,Adverse event,,Randomized
+206-012,206,2025-09-07,v1.0,2025-09-14,2025-09-01,2025-09-30,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+206-013,206,2025-09-14,v1.0,2025-09-17,2025-09-01,2025-09-28,Randomized,,,Y,2025-09-28,Arm B (blinded),APD,Completed,,,2026-09-23,Completed
+206-014,206,2025-11-21,v2.0,2025-11-23,2025-11-01,2025-11-28,Randomized,,,Y,2025-11-28,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+206-015,206,2025-12-10,v2.0,2025-12-10,2025-12-01,2025-12-24,Randomized,,,Y,2025-12-24,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+206-016,206,2025-12-19,v2.0,2025-12-26,2025-12-01,2026-01-14,Randomized,,,Y,2026-01-14,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+206-017,206,2026-02-20,v2.0,2026-02-25,2026-02-01,2026-03-22,Randomized,,,Y,2026-03-22,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+206-018,206,2026-03-26,v2.0,2026-03-26,2026-03-01,2026-04-17,Randomized,,,Y,2026-04-17,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+206-019,206,2026-04-09,v2.0,2026-04-15,2026-04-01,2026-04-22,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+206-020,206,2026-07-24,v2.0,2026-07-24,2026-07-01,2026-08-01,Randomized,,,Y,2026-08-01,Arm B (blinded),APD,Ongoing,,,,Randomized
+206-021,206,2026-08-04,v2.0,2026-08-08,2026-08-01,2026-08-13,Randomized,,,Y,2026-08-13,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+207-001,207,2024-12-10,v1.0,2024-12-15,2024-12-01,2025-01-04,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+207-002,207,2024-12-14,v1.0,2024-12-17,2024-12-01,2025-01-14,Randomized,,,Y,2025-01-14,Arm B (blinded),CAPD,Completed,,,2026-01-20,Completed
+207-003,207,2025-01-05,v1.0,2025-01-10,2025-01-01,2025-01-27,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+207-004,207,2025-01-21,v1.0,2025-01-23,2025-01-01,2025-01-29,Randomized,,,Y,2025-01-29,Arm B (blinded),APD,Completed,,,2026-01-22,Completed
+207-005,207,2025-01-27,v1.0,2025-01-29,2025-01-01,2025-02-11,Randomized,,,Y,2025-02-11,Arm A (blinded),APD,Completed,,,2026-02-22,Completed
+207-006,207,2025-02-05,v1.0,2025-02-10,2025-02-01,2025-02-15,Randomized,,,Y,2025-02-15,Arm A (blinded),CAPD,Completed,,,2026-02-13,Completed
+207-007,207,2025-05-23,v1.0,2025-05-28,2025-05-01,2025-06-05,Randomized,,,Y,2025-06-05,Arm A (blinded),CAPD,Completed,,,2026-06-06,Completed
+207-008,207,2025-05-27,v1.0,2025-05-29,2025-05-01,2025-06-19,Randomized,,,Y,2025-06-19,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+207-009,207,2025-06-05,v1.0,2025-06-08,2025-06-01,2025-07-06,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+207-010,207,2025-06-20,v1.0,2025-06-20,2025-06-01,2025-07-15,Randomized,,,Y,2025-07-15,Arm A (blinded),APD,Completed,,,2026-07-10,Completed
+207-011,207,2025-06-27,v1.0,2025-07-01,2025-07-01,2025-07-10,Randomized,,,Y,2025-07-10,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+207-012,207,2025-07-15,v1.0,2025-07-19,2025-07-01,2025-08-15,Randomized,,,Y,2025-08-15,Arm B (blinded),APD,Discontinued,2026-02-20,Withdrawal by subject,,Week 24 reached
+207-013,207,2025-07-13,v1.0,2025-07-20,2025-07-01,2025-08-02,Randomized,,,Y,2025-08-02,Arm A (blinded),APD,Completed,,,2026-07-22,Completed
+207-014,207,2025-08-07,v1.0,2025-08-08,2025-08-01,2025-08-26,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+207-015,207,2025-08-08,v1.0,2025-08-11,2025-08-01,2025-08-25,Randomized,,,Y,2025-08-25,Arm A (blinded),APD,Completed,,,2026-08-24,Completed
+207-016,207,2025-08-16,v1.0,2025-08-17,2025-08-01,2025-08-23,Randomized,,,Y,2025-08-23,Arm A (blinded),CAPD,Completed,,,2026-08-19,Completed
+207-017,207,2025-08-19,v1.0,2025-08-19,2025-08-01,2025-08-26,Randomized,,,Y,2025-08-26,Arm B (blinded),APD,Completed,,,2026-08-26,Completed
+207-018,207,2025-08-22,v1.0,2025-08-29,2025-08-01,2025-09-06,Randomized,,,Y,2025-09-06,Arm B (blinded),CAPD,Completed,,,2026-08-31,Completed
+207-019,207,2025-08-25,v1.0,2025-09-01,2025-09-01,2025-09-06,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+207-020,207,2025-09-02,v1.0,2025-09-06,2025-09-01,2025-09-28,Randomized,,,Y,2025-09-28,Arm A (blinded),APD,Completed,,,2026-09-27,Completed
+207-021,207,2025-08-31,v1.0,2025-09-07,2025-09-01,2025-09-27,Randomized,,,Y,2025-09-27,Arm B (blinded),APD,Discontinued,2026-08-15,Adverse event,,Week 24 reached
+207-022,207,2025-09-19,v1.0,2025-09-24,2025-09-01,2025-10-13,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+207-023,207,2025-09-26,v1.0,2025-10-02,2025-10-01,2025-10-11,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+207-024,207,2025-10-11,v1.0,2025-10-11,2025-10-01,2025-10-20,Randomized,,,Y,2025-10-20,Arm B (blinded),APD,Discontinued,2026-06-07,Adverse event,,Week 24 reached
+207-025,207,2025-11-04,v2.0,2025-11-04,2025-11-01,2025-11-25,Randomized,,,Y,2025-11-25,Arm A (blinded),APD,Discontinued,2025-12-04,Withdrawal by subject,,Randomized
+207-026,207,2025-11-05,v2.0,2025-11-08,2025-11-01,2025-11-27,Randomized,,,Y,2025-11-27,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+207-027,207,2025-11-30,v2.0,2025-11-30,2025-11-01,2025-12-08,Randomized,,,Y,2025-12-08,Arm A (blinded),CAPD,Discontinued,2026-07-25,Withdrawal by subject,,Week 24 reached
+207-028,207,2025-12-07,v2.0,2025-12-10,2025-12-01,2025-12-24,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+207-029,207,2025-12-12,v2.0,2025-12-16,2025-12-01,2026-01-11,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+207-030,207,2025-12-29,v2.0,2025-12-30,2025-12-01,2026-01-18,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+207-031,207,2025-12-27,v2.0,2026-01-02,2026-01-01,2026-01-18,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+207-032,207,2026-01-08,v2.0,2026-01-08,2026-01-01,2026-01-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+207-033,207,2026-02-03,v2.0,2026-02-09,2026-02-01,2026-02-20,Randomized,,,Y,2026-02-20,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+207-034,207,2026-02-27,v2.0,2026-02-28,2026-02-01,2026-03-27,Randomized,,,Y,2026-03-27,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+207-035,207,2026-03-11,v2.0,2026-03-15,2026-03-01,2026-03-22,Randomized,,,Y,2026-03-22,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+207-036,207,2026-03-21,v2.0,2026-03-28,2026-03-01,2026-04-09,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+207-037,207,2026-03-31,v2.0,2026-04-06,2026-04-01,2026-04-17,Randomized,,,Y,2026-04-17,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+207-038,207,2026-04-09,v2.0,2026-04-11,2026-04-01,2026-05-06,Randomized,,,Y,2026-05-06,Arm B (blinded),APD,Discontinued,2026-05-20,Transfer to haemodialysis,,Randomized
+207-039,207,2026-04-22,v2.0,2026-04-27,2026-04-01,2026-05-12,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+207-040,207,2026-05-03,v2.0,2026-05-03,2026-05-01,2026-05-23,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+207-041,207,2026-05-07,v2.0,2026-05-07,2026-05-01,2026-05-19,Randomized,,,Y,2026-05-19,Arm A (blinded),APD,Ongoing,,,,Randomized
+207-042,207,2026-05-16,v2.0,2026-05-19,2026-05-01,2026-06-10,Randomized,,,Y,2026-06-10,Arm B (blinded),APD,Ongoing,,,,Randomized
+207-043,207,2026-06-23,v2.0,2026-06-23,2026-06-01,2026-07-11,Randomized,,,Y,2026-07-11,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+207-044,207,2026-07-12,v2.0,2026-07-15,2026-07-01,2026-07-29,Randomized,,,Y,2026-07-29,Arm B (blinded),APD,Ongoing,,,,Randomized
+207-045,207,2026-07-14,v2.0,2026-07-16,2026-07-01,2026-07-24,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+207-046,207,2026-07-12,v2.0,2026-07-18,2026-07-01,2026-08-15,Randomized,,,Y,2026-08-15,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+207-047,207,2026-07-25,v2.0,2026-07-30,2026-07-01,2026-08-10,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+207-048,207,2026-08-03,v2.0,2026-08-09,2026-08-01,2026-08-20,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+207-049,207,2026-08-12,v2.0,2026-08-16,2026-08-01,2026-09-13,Randomized,,,Y,2026-09-13,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+207-050,207,2026-08-12,v2.0,2026-08-19,2026-08-01,2026-09-01,Randomized,,,Y,2026-09-01,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+208-001,208,2025-05-04,v1.0,2025-05-06,2025-05-01,2025-05-29,Randomized,,,Y,2025-05-29,Arm A (blinded),CAPD,Completed,,,2026-06-03,Completed
+208-002,208,2025-05-10,v1.0,2025-05-11,2025-05-01,2025-05-27,Randomized,,,Y,2025-05-27,Arm B (blinded),CAPD,Completed,,,2026-05-20,Completed
+208-003,208,2025-05-23,v1.0,2025-05-27,2025-05-01,2025-06-22,Randomized,,,Y,2025-06-22,Arm A (blinded),CAPD,Completed,,,2026-06-22,Completed
+208-004,208,2025-06-02,v1.0,2025-06-07,2025-06-01,2025-06-29,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+208-005,208,2025-06-02,v1.0,2025-06-08,2025-06-01,2025-07-01,Randomized,,,Y,2025-07-01,Arm A (blinded),APD,Completed,,,2026-07-01,Completed
+208-006,208,2025-06-12,v1.0,2025-06-14,2025-06-01,2025-07-07,Randomized,,,Y,2025-07-07,Arm B (blinded),APD,Completed,,,2026-07-08,Completed
+208-007,208,2025-07-10,v1.0,2025-07-16,2025-07-01,2025-08-06,Randomized,,,Y,2025-08-06,Arm A (blinded),APD,Discontinued,2025-11-20,Adverse event,,Randomized
+208-008,208,2025-07-30,v1.0,2025-08-05,2025-08-01,2025-08-25,Randomized,,,Y,2025-08-25,Arm B (blinded),CAPD,Completed,,,2026-08-29,Completed
+208-009,208,2025-08-13,v1.0,2025-08-20,2025-08-01,2025-08-29,Randomized,,,Y,2025-08-29,Arm B (blinded),APD,Completed,,,2026-09-04,Completed
+208-010,208,2025-08-26,v1.0,2025-09-02,2025-09-01,2025-09-12,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+208-011,208,2025-09-03,v1.0,2025-09-03,2025-09-01,2025-09-19,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+208-012,208,2025-09-02,v1.0,2025-09-04,2025-09-01,2025-09-22,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+208-013,208,2025-09-25,v1.0,2025-09-27,2025-09-01,2025-10-06,Randomized,,,Y,2025-10-06,Arm B (blinded),APD,Completed,,,2026-10-06,Completed
+208-014,208,2025-10-10,v1.0,2025-10-12,2025-10-01,2025-10-29,Randomized,,,Y,2025-10-29,Arm B (blinded),APD,Completed,,,2026-10-24,Completed
+208-015,208,2025-10-28,v1.0,2025-10-31,2025-10-01,2025-11-19,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+208-016,208,2025-11-08,v2.0,2025-11-15,2025-11-01,2025-11-26,Randomized,,,Y,2025-11-26,Arm A (blinded),APD,Discontinued,2026-07-11,Withdrawal by subject,,Week 24 reached
+208-017,208,2025-11-25,v2.0,2025-11-28,2025-11-01,2025-12-10,Randomized,,,Y,2025-12-10,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+208-018,208,2025-12-04,v2.0,2025-12-08,2025-12-01,2025-12-20,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+208-019,208,2025-12-22,v2.0,2025-12-23,2025-12-01,2026-01-10,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+208-020,208,2025-12-17,v2.0,2025-12-24,2025-12-01,2026-01-19,Randomized,,,Y,2026-01-19,Arm B (blinded),CAPD,Discontinued,2026-08-01,Adverse event,,Week 24 reached
+208-021,208,2026-01-01,v2.0,2026-01-06,2026-01-01,2026-01-22,Randomized,,,Y,2026-01-22,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+208-022,208,2026-01-08,v2.0,2026-01-14,2026-01-01,2026-01-22,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+208-023,208,2026-02-15,v2.0,2026-02-16,2026-02-01,2026-03-14,Randomized,,,Y,2026-03-14,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+208-024,208,2026-02-14,v2.0,2026-02-17,2026-02-01,2026-03-04,Randomized,,,Y,2026-03-04,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+208-025,208,2026-03-23,v2.0,2026-03-26,2026-03-01,2026-04-14,Randomized,,,Y,2026-04-14,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+208-026,208,2026-04-29,v2.0,2026-04-29,2026-04-01,2026-05-07,Randomized,,,Y,2026-05-07,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+208-027,208,2026-04-30,v2.0,2026-05-03,2026-05-01,2026-05-19,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+208-028,208,2026-05-07,v2.0,2026-05-10,2026-05-01,2026-05-30,Randomized,,,Y,2026-05-30,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+208-029,208,2026-06-13,v2.0,2026-06-14,2026-06-01,2026-07-12,Randomized,,,Y,2026-07-12,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+208-030,208,2026-06-11,v2.0,2026-06-15,2026-06-01,2026-07-07,Randomized,,,Y,2026-07-07,Arm B (blinded),APD,Ongoing,,,,Randomized
+208-031,208,2026-06-19,v2.0,2026-06-19,2026-06-01,2026-07-07,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+208-032,208,2026-07-12,v2.0,2026-07-13,2026-07-01,2026-07-26,Randomized,,,Y,2026-07-26,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+208-033,208,2026-07-28,v2.0,2026-07-31,2026-07-01,2026-08-16,Randomized,,,Y,2026-08-16,Arm A (blinded),APD,Ongoing,,,,Randomized
+208-034,208,2026-08-15,v2.0,2026-08-17,2026-08-01,2026-09-04,Randomized,,,Y,2026-09-04,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+208-035,208,2026-08-29,v2.0,2026-08-31,2026-08-01,2026-09-14,Randomized,,,Y,2026-09-14,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+209-001,209,2025-01-26,v1.0,2025-01-30,2025-01-01,2025-02-25,Randomized,,,Y,2025-02-25,Arm B (blinded),CAPD,Completed,,,2026-02-21,Completed
+209-002,209,2025-06-25,v1.0,2025-06-28,2025-06-01,2025-07-05,Randomized,,,Y,2025-07-05,Arm A (blinded),CAPD,Completed,,,2026-07-07,Completed
+209-003,209,2025-06-26,v1.0,2025-06-29,2025-06-01,2025-07-22,Randomized,,,Y,2025-07-22,Arm A (blinded),CAPD,Discontinued,2026-04-12,Adverse event,,Randomized
+209-004,209,2025-09-24,v1.0,2025-09-25,2025-09-01,2025-10-14,Randomized,,,Y,2025-10-14,Arm B (blinded),APD,Discontinued,2025-12-14,Adverse event,,Randomized
+209-005,209,2025-10-04,v1.0,2025-10-04,2025-10-01,2025-10-10,Randomized,,,Y,2025-10-10,Arm B (blinded),APD,Completed,,,2026-10-13,Completed
+209-006,209,2025-11-13,v2.0,2025-11-20,2025-11-01,2025-12-06,Randomized,,,Y,2025-12-06,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+209-007,209,2025-12-16,v2.0,2025-12-17,2025-12-01,2026-01-14,Randomized,,,Y,2026-01-14,Arm A (blinded),APD,Discontinued,2026-05-27,Death,,Randomized
+209-008,209,2025-12-24,v2.0,2025-12-24,2025-12-01,2026-01-05,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+209-009,209,2026-01-21,v2.0,2026-01-27,2026-01-01,2026-02-10,Randomized,,,Y,2026-02-10,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+209-010,209,2026-01-28,v2.0,2026-01-30,2026-01-01,2026-02-16,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+209-011,209,2026-01-27,v2.0,2026-01-31,2026-01-01,2026-02-13,Randomized,,,Y,2026-02-13,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+209-012,209,2026-03-24,v2.0,2026-03-30,2026-03-01,2026-04-27,Randomized,,,Y,2026-04-27,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+209-013,209,2026-03-30,v2.0,2026-04-01,2026-04-01,2026-04-11,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+209-014,209,2026-04-12,v2.0,2026-04-14,2026-04-01,2026-05-05,Randomized,,,Y,2026-05-05,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+209-015,209,2026-05-04,v2.0,2026-05-09,2026-05-01,2026-05-31,Randomized,,,Y,2026-05-31,Arm A (blinded),APD,Ongoing,,,,Randomized
+209-016,209,2026-05-05,v2.0,2026-05-11,2026-05-01,2026-05-27,Randomized,,,Y,2026-05-27,Arm A (blinded),APD,Ongoing,,,,Randomized
+209-017,209,2026-05-19,v2.0,2026-05-21,2026-05-01,2026-06-08,Randomized,,,Y,2026-06-08,Arm A (blinded),APD,Ongoing,,,,Randomized
+209-018,209,2026-06-11,v2.0,2026-06-17,2026-06-01,2026-06-26,Randomized,,,Y,2026-06-26,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+209-019,209,2026-07-14,v2.0,2026-07-15,2026-07-01,2026-07-30,Randomized,,,Y,2026-07-30,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+210-001,210,2025-04-04,v1.0,2025-04-05,2025-04-01,2025-05-02,Randomized,,,Y,2025-05-02,Arm B (blinded),APD,Completed,,,2026-05-08,Completed
+210-002,210,2025-04-16,v1.0,2025-04-16,2025-04-01,2025-05-11,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+210-003,210,2025-04-23,v1.0,2025-04-25,2025-04-01,2025-05-16,Randomized,,,Y,2025-05-16,Arm A (blinded),APD,Completed,,,2026-05-16,Completed
+210-004,210,2025-04-21,v1.0,2025-04-27,2025-04-01,2025-05-11,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+210-005,210,2025-04-29,v1.0,2025-04-29,2025-04-01,2025-05-27,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+210-006,210,2025-04-25,v1.0,2025-04-30,2025-04-01,2025-05-17,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+210-007,210,2025-05-03,v1.0,2025-05-05,2025-05-01,2025-05-26,Randomized,,,Y,2025-05-26,Arm B (blinded),APD,Discontinued,2025-09-21,Transfer to haemodialysis,,Randomized
+210-008,210,2025-05-16,v1.0,2025-05-18,2025-05-01,2025-06-06,Randomized,,,Y,2025-06-06,Arm B (blinded),APD,Completed,,,2026-05-21,Completed
+210-009,210,2025-05-24,v1.0,2025-05-28,2025-05-01,2025-06-22,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+210-010,210,2025-05-29,v1.0,2025-05-30,2025-05-01,2025-06-10,Randomized,,,Y,2025-06-10,Arm A (blinded),APD,Completed,,,2026-06-02,Completed
+210-011,210,2025-05-27,v1.0,2025-06-02,2025-06-01,2025-06-20,Randomized,,,Y,2025-06-20,Arm B (blinded),APD,Completed,,,2026-06-19,Completed
+210-012,210,2025-06-02,v1.0,2025-06-05,2025-06-01,2025-06-16,Randomized,,,Y,2025-06-16,Arm A (blinded),APD,Completed,,,2026-06-22,Completed
+210-013,210,2025-06-07,v1.0,2025-06-12,2025-06-01,2025-06-19,Randomized,,,Y,2025-06-19,Arm A (blinded),CAPD,Completed,,,2026-06-21,Completed
+210-014,210,2025-06-14,v1.0,2025-06-19,2025-06-01,2025-06-26,Randomized,,,Y,2025-06-26,Arm B (blinded),APD,Completed,,,2026-06-22,Completed
+210-015,210,2025-06-18,v1.0,2025-06-23,2025-06-01,2025-06-28,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+210-016,210,2025-06-30,v1.0,2025-07-01,2025-07-01,2025-07-22,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+210-017,210,2025-07-06,v1.0,2025-07-10,2025-07-01,2025-08-07,Randomized,,,Y,2025-08-07,Arm B (blinded),CAPD,Completed,,,2026-08-06,Completed
+210-018,210,2025-07-15,v1.0,2025-07-17,2025-07-01,2025-07-24,Randomized,,,Y,2025-07-24,Arm B (blinded),CAPD,Discontinued,2026-05-25,Kidney transplant,,Week 24 reached
+210-019,210,2025-07-20,v1.0,2025-07-26,2025-07-01,2025-08-14,Randomized,,,Y,2025-08-14,Arm B (blinded),APD,Completed,,,2026-08-06,Completed
+210-020,210,2025-08-02,v1.0,2025-08-03,2025-08-01,2025-08-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+210-021,210,2025-08-02,v1.0,2025-08-09,2025-08-01,2025-08-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+210-022,210,2025-08-10,v1.0,2025-08-11,2025-08-01,2025-08-28,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+210-023,210,2025-08-18,v1.0,2025-08-19,2025-08-01,2025-08-31,Randomized,,,Y,2025-08-31,Arm B (blinded),CAPD,Completed,,,2026-08-28,Completed
+210-024,210,2025-08-27,v1.0,2025-08-28,2025-08-01,2025-09-24,Randomized,,,Y,2025-09-24,Arm B (blinded),APD,Completed,,,2026-09-28,Completed
+210-025,210,2025-08-24,v1.0,2025-08-31,2025-08-01,2025-09-26,Randomized,,,Y,2025-09-26,Arm A (blinded),CAPD,Completed,,,2026-09-29,Completed
+210-026,210,2025-09-08,v1.0,2025-09-13,2025-09-01,2025-09-29,Randomized,,,Y,2025-09-29,Arm A (blinded),APD,Completed,,,2026-09-25,Completed
+210-027,210,2025-09-11,v1.0,2025-09-17,2025-09-01,2025-09-29,Randomized,,,Y,2025-09-29,Arm A (blinded),CAPD,Completed,,,2026-09-22,Completed
+210-028,210,2025-09-20,v1.0,2025-09-22,2025-09-01,2025-10-18,Randomized,,,Y,2025-10-18,Arm A (blinded),APD,Discontinued,2026-10-10,Withdrawal by subject,,Week 24 reached
+210-029,210,2025-10-02,v1.0,2025-10-02,2025-10-01,2025-10-08,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+210-030,210,2025-10-13,v1.0,2025-10-18,2025-10-01,2025-10-25,Randomized,,,Y,2025-10-25,Arm A (blinded),CAPD,Completed,,,2026-10-23,Completed
+210-031,210,2025-11-10,v2.0,2025-11-10,2025-11-01,2025-12-01,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+210-032,210,2025-11-06,v2.0,2025-11-11,2025-11-01,2025-11-18,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+210-033,210,2025-11-10,v2.0,2025-11-14,2025-11-01,2025-11-28,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+210-034,210,2025-11-12,v2.0,2025-11-16,2025-11-01,2025-12-14,Randomized,,,Y,2025-12-14,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+210-035,210,2025-11-16,v2.0,2025-11-17,2025-11-01,2025-12-04,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+210-036,210,2025-12-03,v2.0,2025-12-09,2025-12-01,2025-12-29,Randomized,,,Y,2025-12-29,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+210-037,210,2025-12-18,v2.0,2025-12-23,2025-12-01,2026-01-09,Randomized,,,Y,2026-01-09,Arm B (blinded),APD,Discontinued,2026-06-20,Withdrawal by subject,,Randomized
+210-038,210,2025-12-29,v2.0,2026-01-05,2026-01-01,2026-01-18,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+210-039,210,2026-01-15,v2.0,2026-01-19,2026-01-01,2026-01-25,Randomized,,,Y,2026-01-25,Arm A (blinded),APD,Ongoing,,,,Randomized
+210-040,210,2026-02-03,v2.0,2026-02-09,2026-02-01,2026-02-16,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+210-041,210,2026-02-16,v2.0,2026-02-16,2026-02-01,2026-02-26,Randomized,,,Y,2026-02-26,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+210-042,210,2026-02-22,v2.0,2026-02-23,2026-02-01,2026-03-10,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+210-043,210,2026-02-25,v2.0,2026-02-25,2026-02-01,2026-03-06,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+210-044,210,2026-03-12,v2.0,2026-03-12,2026-03-01,2026-03-27,Randomized,,,Y,2026-03-27,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+210-045,210,2026-04-12,v2.0,2026-04-13,2026-04-01,2026-05-01,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+210-046,210,2026-04-21,v2.0,2026-04-24,2026-04-01,2026-05-10,Randomized,,,Y,2026-05-10,Arm B (blinded),CAPD,Discontinued,2026-09-05,Kidney transplant,,Randomized
+210-047,210,2026-04-21,v2.0,2026-04-25,2026-04-01,2026-04-30,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+210-048,210,2026-04-30,v2.0,2026-04-30,2026-04-01,2026-05-21,Randomized,,,Y,2026-05-21,Arm B (blinded),APD,Ongoing,,,,Randomized
+210-049,210,2026-05-02,v2.0,2026-05-05,2026-05-01,2026-05-25,Randomized,,,Y,2026-05-25,Arm B (blinded),APD,Ongoing,,,,Randomized
+210-050,210,2026-05-12,v2.0,2026-05-18,2026-05-01,2026-05-29,Randomized,,,Y,2026-05-29,Arm B (blinded),APD,Ongoing,,,,Randomized
+210-051,210,2026-05-23,v2.0,2026-05-24,2026-05-01,2026-06-18,Randomized,,,Y,2026-06-18,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+210-052,210,2026-05-28,v2.0,2026-06-03,2026-06-01,2026-06-15,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+210-053,210,2026-05-29,v2.0,2026-06-04,2026-06-01,2026-06-14,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+210-054,210,2026-06-09,v2.0,2026-06-09,2026-06-01,2026-06-30,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+210-055,210,2026-06-12,v2.0,2026-06-16,2026-06-01,2026-07-03,Randomized,,,Y,2026-07-03,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+210-056,210,2026-06-22,v2.0,2026-06-22,2026-06-01,2026-07-13,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+210-057,210,2026-07-02,v2.0,2026-07-04,2026-07-01,2026-07-11,Randomized,,,Y,2026-07-11,Arm A (blinded),APD,Ongoing,,,,Randomized
+210-058,210,2026-07-02,v2.0,2026-07-06,2026-07-01,2026-07-17,Randomized,,,Y,2026-07-17,Arm A (blinded),CAPD,Discontinued,2026-10-02,Withdrawal by subject,,Randomized
+210-059,210,2026-07-04,v2.0,2026-07-10,2026-07-01,2026-07-28,Randomized,,,Y,2026-07-28,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+210-060,210,2026-07-09,v2.0,2026-07-13,2026-07-01,2026-07-28,Randomized,,,Y,2026-07-28,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+210-061,210,2026-07-26,v2.0,2026-07-29,2026-07-01,2026-08-26,Randomized,,,Y,2026-08-26,Arm A (blinded),APD,Ongoing,,,,Randomized
+210-062,210,2026-08-12,v2.0,2026-08-13,2026-08-01,2026-08-27,Randomized,,,Y,2026-08-27,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+301-001,301,2025-02-03,v1.0,2025-02-05,2025-02-01,2025-02-13,Randomized,,,Y,2025-02-13,Arm A (blinded),CAPD,Completed,,,2026-01-28,Completed
+301-002,301,2025-02-20,v1.0,2025-02-27,2025-02-01,2025-03-07,Randomized,,,Y,2025-03-07,Arm A (blinded),CAPD,Completed,,,2026-03-02,Completed
+301-003,301,2025-02-25,v1.0,2025-03-04,2025-03-01,2025-03-23,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+301-004,301,2025-05-25,v1.0,2025-05-27,2025-05-01,2025-06-15,Randomized,,,Y,2025-06-15,Arm A (blinded),APD,Completed,,,2026-06-15,Completed
+301-005,301,2025-06-17,v1.0,2025-06-17,2025-06-01,2025-07-04,Randomized,,,Y,2025-07-04,Arm A (blinded),APD,Completed,,,2026-06-26,Completed
+301-006,301,2025-08-14,v1.0,2025-08-20,2025-08-01,2025-09-16,Randomized,,,Y,2025-09-16,Arm A (blinded),APD,Completed,,,2026-09-11,Completed
+301-007,301,2025-09-11,v1.0,2025-09-13,2025-09-01,2025-10-04,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+301-008,301,2025-10-02,v1.0,2025-10-02,2025-10-01,2025-10-22,Randomized,,,Y,2025-10-22,Arm A (blinded),APD,Completed,,,2026-10-14,Completed
+301-009,301,2025-10-04,v1.0,2025-10-11,2025-10-01,2025-10-26,Randomized,,,Y,2025-10-26,Arm A (blinded),APD,Completed,,,2026-10-25,Completed
+301-010,301,2025-10-19,v1.0,2025-10-21,2025-10-01,2025-11-10,Randomized,,,Y,2025-11-10,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+301-011,301,2025-12-19,v2.0,2025-12-20,2025-12-01,2025-12-30,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+301-012,301,2026-01-31,v2.0,2026-02-07,2026-02-01,2026-02-14,Randomized,,,Y,2026-02-14,Arm A (blinded),CAPD,Discontinued,2026-03-21,Adverse event,,Randomized
+301-013,301,2026-03-28,v2.0,2026-03-31,2026-03-01,2026-04-26,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+301-014,301,2026-06-05,v2.0,2026-06-10,2026-06-01,2026-07-05,Randomized,,,Y,2026-07-05,Arm B (blinded),APD,Ongoing,,,,Randomized
+301-015,301,2026-06-12,v2.0,2026-06-17,2026-06-01,2026-06-29,Randomized,,,Y,2026-06-29,Arm B (blinded),APD,Discontinued,2026-10-02,Withdrawal by subject,,Randomized
+301-016,301,2026-08-25,v2.0,2026-08-30,2026-08-01,2026-09-25,Randomized,,,Y,2026-09-25,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+302-001,302,2025-04-26,v1.0,2025-04-27,2025-04-01,2025-05-11,Randomized,,,Y,2025-05-11,Arm A (blinded),CAPD,Completed,,,2026-05-07,Completed
+302-002,302,2025-05-03,v1.0,2025-05-06,2025-05-01,2025-05-14,Randomized,,,Y,2025-05-14,Arm B (blinded),APD,Completed,,,2026-05-08,Completed
+302-003,302,2025-05-09,v1.0,2025-05-11,2025-05-01,2025-05-17,Randomized,,,Y,2025-05-17,Arm B (blinded),CAPD,Discontinued,2025-06-05,Transfer to haemodialysis,,Randomized
+302-004,302,2025-05-29,v1.0,2025-06-03,2025-06-01,2025-06-21,Randomized,,,Y,2025-06-21,Arm A (blinded),CAPD,Discontinued,2026-06-16,Transfer to haemodialysis,,Week 24 reached
+302-005,302,2025-06-22,v1.0,2025-06-23,2025-06-01,2025-07-11,Randomized,,,Y,2025-07-11,Arm A (blinded),CAPD,Completed,,,2026-07-16,Completed
+302-006,302,2025-06-23,v1.0,2025-06-30,2025-06-01,2025-07-10,Randomized,,,Y,2025-07-10,Arm A (blinded),APD,Completed,,,2026-07-08,Completed
+302-007,302,2025-06-30,v1.0,2025-07-01,2025-07-01,2025-07-26,Randomized,,,Y,2025-07-26,Arm A (blinded),APD,Completed,,,2026-07-23,Completed
+302-008,302,2025-07-17,v1.0,2025-07-20,2025-07-01,2025-08-07,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+302-009,302,2025-07-17,v1.0,2025-07-21,2025-07-01,2025-08-17,Randomized,,,Y,2025-08-17,Arm A (blinded),APD,Completed,,,2026-08-20,Completed
+302-010,302,2025-07-24,v1.0,2025-07-28,2025-07-01,2025-08-06,Randomized,,,Y,2025-08-06,Arm B (blinded),APD,Completed,,,2026-08-08,Completed
+302-011,302,2025-08-05,v1.0,2025-08-10,2025-08-01,2025-08-25,Randomized,,,Y,2025-08-25,Arm A (blinded),CAPD,Completed,,,2026-08-17,Completed
+302-012,302,2025-09-20,v1.0,2025-09-25,2025-09-01,2025-10-14,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+302-013,302,2025-10-07,v1.0,2025-10-08,2025-10-01,2025-11-04,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+302-014,302,2025-10-20,v1.0,2025-10-21,2025-10-01,2025-11-02,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+302-015,302,2025-12-13,v2.0,2025-12-15,2025-12-01,2025-12-29,Randomized,,,Y,2025-12-29,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+302-016,302,2026-01-15,v2.0,2026-01-16,2026-01-01,2026-02-13,Randomized,,,Y,2026-02-13,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+302-017,302,2026-02-05,v2.0,2026-02-08,2026-02-01,2026-02-26,Randomized,,,Y,2026-02-26,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+302-018,302,2026-03-10,v2.0,2026-03-10,2026-03-01,2026-03-15,Randomized,,,Y,2026-03-15,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+302-019,302,2026-03-13,v2.0,2026-03-16,2026-03-01,2026-04-01,Randomized,,,Y,2026-04-01,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+302-020,302,2026-07-18,v2.0,2026-07-21,2026-07-01,2026-08-05,Randomized,,,Y,2026-08-05,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+302-021,302,2026-07-26,v2.0,2026-07-31,2026-07-01,2026-08-12,Randomized,,,Y,2026-08-12,Arm A (blinded),APD,Ongoing,,,,Randomized
+303-001,303,2024-11-19,v1.0,2024-11-26,2024-11-01,2024-12-13,Randomized,,,Y,2024-12-13,Arm A (blinded),CAPD,Completed,,,2025-12-23,Completed
+303-002,303,2024-12-03,v1.0,2024-12-09,2024-12-01,2024-12-27,Randomized,,,Y,2024-12-27,Arm B (blinded),APD,Completed,,,2025-12-22,Completed
+303-003,303,2024-12-16,v1.0,2024-12-17,2024-12-01,2024-12-24,Randomized,,,Y,2024-12-24,Arm B (blinded),APD,Completed,,,2025-12-24,Completed
+303-004,303,2025-01-02,v1.0,2025-01-05,2025-01-01,2025-01-17,Randomized,,,Y,2025-01-17,Arm B (blinded),CAPD,Discontinued,2025-09-08,Kidney transplant,,Week 24 reached
+303-005,303,2025-01-17,v1.0,2025-01-24,2025-01-01,2025-02-16,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+303-006,303,2025-01-25,v1.0,2025-02-01,2025-02-01,2025-02-19,Randomized,,,Y,2025-02-19,Arm B (blinded),APD,Discontinued,2025-07-28,Transfer to haemodialysis,,Randomized
+303-007,303,2025-02-03,v1.0,2025-02-03,2025-02-01,2025-02-10,Randomized,,,Y,2025-02-10,Arm B (blinded),APD,Completed,,,2026-02-20,Completed
+303-008,303,2025-02-06,v1.0,2025-02-07,2025-02-01,2025-02-26,Randomized,,,Y,2025-02-26,Arm A (blinded),APD,Completed,,,2026-02-25,Completed
+303-009,303,2025-03-31,v1.0,2025-04-05,2025-04-01,2025-04-23,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+303-010,303,2025-04-06,v1.0,2025-04-12,2025-04-01,2025-05-06,Randomized,,,Y,2025-05-06,Arm A (blinded),CAPD,Completed,,,2026-05-11,Completed
+303-011,303,2025-04-23,v1.0,2025-04-25,2025-04-01,2025-05-08,Randomized,,,Y,2025-05-08,Arm B (blinded),APD,Completed,,,2026-05-04,Completed
+303-012,303,2025-04-26,v1.0,2025-04-30,2025-04-01,2025-05-13,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+303-013,303,2025-05-09,v1.0,2025-05-15,2025-05-01,2025-05-26,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+303-014,303,2025-06-07,v1.0,2025-06-13,2025-06-01,2025-06-27,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+303-015,303,2025-06-28,v1.0,2025-07-05,2025-07-01,2025-07-13,Randomized,,,Y,2025-07-13,Arm A (blinded),CAPD,Completed,,,2026-07-16,Completed
+303-016,303,2025-07-02,v1.0,2025-07-07,2025-07-01,2025-07-27,Randomized,,,Y,2025-07-27,Arm A (blinded),APD,Completed,,,2026-07-27,Completed
+303-017,303,2025-07-26,v1.0,2025-07-26,2025-07-01,2025-08-09,Randomized,,,Y,2025-08-09,Arm A (blinded),APD,Completed,,,2026-08-10,Completed
+303-018,303,2025-08-02,v1.0,2025-08-06,2025-08-01,2025-08-20,Randomized,,,Y,2025-08-20,Arm B (blinded),APD,Completed,,,2026-08-23,Completed
+303-019,303,2025-08-12,v1.0,2025-08-15,2025-08-01,2025-08-21,Randomized,,,Y,2025-08-21,Arm B (blinded),CAPD,Discontinued,2026-04-19,Adverse event,,Week 24 reached
+303-020,303,2025-08-21,v1.0,2025-08-26,2025-08-01,2025-09-02,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+303-021,303,2025-10-16,v1.0,2025-10-20,2025-10-01,2025-11-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+303-022,303,2025-10-20,v1.0,2025-10-21,2025-10-01,2025-11-13,Randomized,,,Y,2025-11-13,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-023,303,2025-10-26,v1.0,2025-10-29,2025-10-01,2025-11-18,Randomized,,,Y,2025-11-18,Arm B (blinded),APD,Discontinued,2026-01-07,Adverse event,,Randomized
+303-024,303,2025-10-30,v1.0,2025-10-30,2025-10-01,2025-11-21,Randomized,,,Y,2025-11-21,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-025,303,2025-11-03,v2.0,2025-11-06,2025-11-01,2025-11-18,Randomized,,,Y,2025-11-18,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-026,303,2025-11-14,v2.0,2025-11-16,2025-11-01,2025-12-02,Randomized,,,Y,2025-12-02,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-027,303,2025-12-18,v2.0,2025-12-21,2025-12-01,2026-01-10,Randomized,,,Y,2026-01-10,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-028,303,2025-12-30,v2.0,2026-01-02,2026-01-01,2026-01-13,Randomized,,,Y,2026-01-13,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-029,303,2026-02-21,v2.0,2026-02-28,2026-02-01,2026-03-15,Randomized,,,Y,2026-03-15,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-030,303,2026-02-27,v2.0,2026-03-01,2026-03-01,2026-03-22,Randomized,,,Y,2026-03-22,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-031,303,2026-02-26,v2.0,2026-03-02,2026-03-01,2026-03-18,Randomized,,,Y,2026-03-18,Arm B (blinded),APD,Discontinued,2026-03-22,Transfer to haemodialysis,,Randomized
+303-032,303,2026-03-02,v2.0,2026-03-03,2026-03-01,2026-03-12,Randomized,,,Y,2026-03-12,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-033,303,2026-03-06,v2.0,2026-03-09,2026-03-01,2026-03-31,Randomized,,,Y,2026-03-31,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+303-034,303,2026-03-18,v2.0,2026-03-23,2026-03-01,2026-04-14,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+303-035,303,2026-04-13,v2.0,2026-04-15,2026-04-01,2026-04-25,Randomized,,,Y,2026-04-25,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+303-036,303,2026-04-30,v2.0,2026-05-05,2026-05-01,2026-05-16,Randomized,,,Y,2026-05-16,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+303-037,303,2026-06-02,v2.0,2026-06-04,2026-06-01,2026-06-29,Randomized,,,Y,2026-06-29,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+303-038,303,2026-07-06,v2.0,2026-07-13,2026-07-01,2026-08-01,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+303-039,303,2026-08-11,v2.0,2026-08-14,2026-08-01,2026-08-28,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+303-040,303,2026-08-17,v2.0,2026-08-21,2026-08-01,2026-09-18,Randomized,,,Y,2026-09-18,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+304-001,304,2025-05-18,v1.0,2025-05-19,2025-05-01,2025-05-29,Randomized,,,Y,2025-05-29,Arm B (blinded),CAPD,Completed,,,2026-05-17,Completed
+304-002,304,2025-05-19,v1.0,2025-05-20,2025-05-01,2025-06-11,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+304-003,304,2025-06-13,v1.0,2025-06-20,2025-06-01,2025-07-11,Randomized,,,Y,2025-07-11,Arm A (blinded),CAPD,Discontinued,2026-06-24,Withdrawal by subject,,Week 24 reached
+304-004,304,2025-06-15,v1.0,2025-06-21,2025-06-01,2025-07-18,Randomized,,,Y,2025-07-18,Arm A (blinded),APD,Completed,,,2026-07-10,Completed
+304-005,304,2025-07-11,v1.0,2025-07-14,2025-07-01,2025-08-07,Randomized,,,Y,2025-08-07,Arm A (blinded),APD,Completed,,,2026-08-12,Completed
+304-006,304,2025-07-09,v1.0,2025-07-15,2025-07-01,2025-08-01,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+304-007,304,2025-07-16,v1.0,2025-07-23,2025-07-01,2025-08-09,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+304-008,304,2025-08-08,v1.0,2025-08-14,2025-08-01,2025-08-24,Randomized,,,Y,2025-08-24,Arm A (blinded),CAPD,Completed,,,2026-08-19,Completed
+304-009,304,2025-08-26,v1.0,2025-08-30,2025-08-01,2025-09-23,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+304-010,304,2025-08-30,v1.0,2025-09-02,2025-09-01,2025-09-07,Randomized,,,Y,2025-09-07,Arm B (blinded),APD,Completed,,,2026-09-06,Completed
+304-011,304,2025-09-14,v1.0,2025-09-18,2025-09-01,2025-09-25,Randomized,,,Y,2025-09-25,Arm B (blinded),APD,Completed,,,2026-09-21,Completed
+304-012,304,2025-09-15,v1.0,2025-09-19,2025-09-01,2025-10-12,Randomized,,,Y,2025-10-12,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+304-013,304,2025-10-04,v1.0,2025-10-11,2025-10-01,2025-10-27,Randomized,,,Y,2025-10-27,Arm B (blinded),CAPD,Discontinued,2026-03-12,Kidney transplant,,Randomized
+304-014,304,2025-11-02,v2.0,2025-11-05,2025-11-01,2025-11-24,Randomized,,,Y,2025-11-24,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+304-015,304,2025-11-05,v2.0,2025-11-06,2025-11-01,2025-12-01,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+304-016,304,2025-11-30,v2.0,2025-11-30,2025-11-01,2025-12-06,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+304-017,304,2025-12-01,v2.0,2025-12-01,2025-12-01,2025-12-13,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+304-018,304,2025-11-29,v2.0,2025-12-02,2025-12-01,2025-12-27,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+304-019,304,2025-12-10,v2.0,2025-12-13,2025-12-01,2026-01-06,Randomized,,,Y,2026-01-06,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+304-020,304,2026-01-07,v2.0,2026-01-12,2026-01-01,2026-01-28,Randomized,,,Y,2026-01-28,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+304-021,304,2026-02-20,v2.0,2026-02-21,2026-02-01,2026-03-12,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+304-022,304,2026-02-18,v2.0,2026-02-22,2026-02-01,2026-02-27,Randomized,,,Y,2026-02-27,Arm B (blinded),APD,Discontinued,2026-07-17,Withdrawal by subject,,Randomized
+304-023,304,2026-03-04,v2.0,2026-03-07,2026-03-01,2026-03-15,Randomized,,,Y,2026-03-15,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+304-024,304,2026-03-27,v2.0,2026-03-30,2026-03-01,2026-04-13,Randomized,,,Y,2026-04-13,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+304-025,304,2026-04-06,v2.0,2026-04-06,2026-04-01,2026-04-25,Randomized,,,Y,2026-04-25,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+304-026,304,2026-04-04,v2.0,2026-04-11,2026-04-01,2026-04-26,Randomized,,,Y,2026-04-26,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+304-027,304,2026-04-10,v2.0,2026-04-13,2026-04-01,2026-04-21,Randomized,,,Y,2026-04-21,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+304-028,304,2026-06-01,v2.0,2026-06-04,2026-06-01,2026-06-09,Randomized,,,Y,2026-06-09,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+304-029,304,2026-06-13,v2.0,2026-06-20,2026-06-01,2026-07-01,Randomized,,,Y,2026-07-01,Arm B (blinded),APD,Ongoing,,,,Randomized
+304-030,304,2026-06-26,v2.0,2026-07-01,2026-07-01,2026-07-13,Randomized,,,Y,2026-07-13,Arm B (blinded),APD,Discontinued,2026-08-14,Withdrawal by subject,,Randomized
+304-031,304,2026-07-04,v2.0,2026-07-05,2026-07-01,2026-07-21,Randomized,,,Y,2026-07-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+304-032,304,2026-06-30,v2.0,2026-07-06,2026-07-01,2026-07-14,Randomized,,,Y,2026-07-14,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+304-033,304,2026-07-14,v2.0,2026-07-18,2026-07-01,2026-08-10,Randomized,,,Y,2026-08-10,Arm A (blinded),APD,Ongoing,,,,Randomized
+304-034,304,2026-07-24,v2.0,2026-07-31,2026-07-01,2026-08-25,Randomized,,,Y,2026-08-25,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+305-001,305,2025-06-09,v1.0,2025-06-09,2025-06-01,2025-06-20,Randomized,,,Y,2025-06-20,Arm B (blinded),CAPD,Completed,,,2026-06-12,Completed
+305-002,305,2025-07-13,v1.0,2025-07-16,2025-07-01,2025-08-08,Randomized,,,Y,2025-08-08,Arm B (blinded),CAPD,Completed,,,2026-08-13,Completed
+305-003,305,2025-08-10,v1.0,2025-08-11,2025-08-01,2025-08-29,Randomized,,,Y,2025-08-29,Arm A (blinded),APD,Completed,,,2026-08-21,Completed
+305-004,305,2025-09-07,v1.0,2025-09-10,2025-09-01,2025-09-22,Randomized,,,Y,2025-09-22,Arm A (blinded),APD,Completed,,,2026-09-22,Completed
+305-005,305,2026-01-28,v2.0,2026-02-03,2026-02-01,2026-03-01,Randomized,,,Y,2026-03-01,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+305-006,305,2026-05-16,v2.0,2026-05-21,2026-05-01,2026-05-29,Randomized,,,Y,2026-05-29,Arm B (blinded),APD,Ongoing,,,,Randomized
+305-007,305,2026-07-21,v2.0,2026-07-21,2026-07-01,2026-08-01,Randomized,,,Y,2026-08-01,Arm A (blinded),APD,Ongoing,,,,Randomized
+305-008,305,2026-08-18,v2.0,2026-08-24,2026-08-01,2026-09-16,Randomized,,,Y,2026-09-16,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+306-001,306,2025-04-19,v1.0,2025-04-25,2025-04-01,2025-05-11,Randomized,,,Y,2025-05-11,Arm B (blinded),CAPD,Completed,,,2026-05-03,Completed
+306-002,306,2025-04-28,v1.0,2025-05-03,2025-05-01,2025-05-30,Randomized,,,Y,2025-05-30,Arm B (blinded),APD,Discontinued,2025-12-16,Adverse event,,Week 24 reached
+306-003,306,2025-05-27,v1.0,2025-05-29,2025-05-01,2025-06-13,Randomized,,,Y,2025-06-13,Arm A (blinded),APD,Completed,,,2026-06-07,Completed
+306-004,306,2025-06-20,v1.0,2025-06-22,2025-06-01,2025-07-17,Randomized,,,Y,2025-07-17,Arm B (blinded),APD,Completed,,,2026-07-23,Completed
+306-005,306,2025-07-05,v1.0,2025-07-11,2025-07-01,2025-07-30,Randomized,,,Y,2025-07-30,Arm A (blinded),APD,Completed,,,2026-07-23,Completed
+306-006,306,2025-07-23,v1.0,2025-07-25,2025-07-01,2025-07-31,Randomized,,,Y,2025-07-31,Arm B (blinded),CAPD,Completed,,,2026-07-29,Completed
+306-007,306,2025-08-08,v1.0,2025-08-11,2025-08-01,2025-09-05,Randomized,,,Y,2025-09-05,Arm B (blinded),CAPD,Completed,,,2026-09-09,Completed
+306-008,306,2025-08-23,v1.0,2025-08-28,2025-08-01,2025-09-09,Randomized,,,Y,2025-09-09,Arm B (blinded),APD,Completed,,,2026-09-05,Completed
+306-009,306,2025-09-02,v1.0,2025-09-02,2025-09-01,2025-09-16,Randomized,,,Y,2025-09-16,Arm B (blinded),APD,Completed,,,2026-09-17,Completed
+306-010,306,2025-09-05,v1.0,2025-09-09,2025-09-01,2025-10-06,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+306-011,306,2025-09-15,v1.0,2025-09-18,2025-09-01,2025-10-02,Randomized,,,Y,2025-10-02,Arm A (blinded),CAPD,Completed,,,2026-10-08,Completed
+306-012,306,2025-09-19,v1.0,2025-09-25,2025-09-01,2025-10-16,Randomized,,,Y,2025-10-16,Arm A (blinded),APD,Completed,,,2026-10-10,Completed
+306-013,306,2025-09-21,v1.0,2025-09-26,2025-09-01,2025-10-15,Randomized,,,Y,2025-10-15,Arm A (blinded),CAPD,Completed,,,2026-10-17,Completed
+306-014,306,2025-10-09,v1.0,2025-10-09,2025-10-01,2025-10-31,Randomized,,,Y,2025-10-31,Arm B (blinded),CAPD,Completed,,,2026-10-30,Completed
+306-015,306,2025-11-05,v2.0,2025-11-06,2025-11-01,2025-11-28,Randomized,,,Y,2025-11-28,Arm A (blinded),CAPD,Discontinued,2026-01-14,Transfer to haemodialysis,,Randomized
+306-016,306,2025-11-23,v2.0,2025-11-23,2025-11-01,2025-11-30,Randomized,,,Y,2025-11-30,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+306-017,306,2025-11-26,v2.0,2025-11-30,2025-11-01,2025-12-16,Randomized,,,Y,2025-12-16,Arm A (blinded),CAPD,Discontinued,2026-06-07,Withdrawal by subject,,Week 24 reached
+306-018,306,2025-12-01,v2.0,2025-12-02,2025-12-01,2025-12-11,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+306-019,306,2025-12-07,v2.0,2025-12-07,2025-12-01,2025-12-13,Randomized,,,Y,2025-12-13,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+306-020,306,2025-12-20,v2.0,2025-12-22,2025-12-01,2026-01-08,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+306-021,306,2025-12-30,v2.0,2026-01-04,2026-01-01,2026-01-20,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+306-022,306,2026-01-15,v2.0,2026-01-22,2026-01-01,2026-01-31,Randomized,,,Y,2026-01-31,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+306-023,306,2026-01-21,v2.0,2026-01-24,2026-01-01,2026-02-14,Randomized,,,Y,2026-02-14,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+306-024,306,2026-01-23,v2.0,2026-01-25,2026-01-01,2026-02-16,Randomized,,,Y,2026-02-16,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+306-025,306,2026-01-22,v2.0,2026-01-26,2026-01-01,2026-02-07,Randomized,,,Y,2026-02-07,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+306-026,306,2026-01-31,v2.0,2026-02-04,2026-02-01,2026-02-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+306-027,306,2026-02-01,v2.0,2026-02-08,2026-02-01,2026-02-18,Randomized,,,Y,2026-02-18,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+306-028,306,2026-02-13,v2.0,2026-02-16,2026-02-01,2026-03-06,Randomized,,,Y,2026-03-06,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+306-029,306,2026-03-02,v2.0,2026-03-04,2026-03-01,2026-03-17,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+306-030,306,2026-04-19,v2.0,2026-04-24,2026-04-01,2026-05-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+306-031,306,2026-05-16,v2.0,2026-05-17,2026-05-01,2026-06-01,Randomized,,,Y,2026-06-01,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+306-032,306,2026-06-04,v2.0,2026-06-05,2026-06-01,2026-06-14,Randomized,,,Y,2026-06-14,Arm B (blinded),APD,Ongoing,,,,Randomized
+306-033,306,2026-06-14,v2.0,2026-06-16,2026-06-01,2026-06-24,Randomized,,,Y,2026-06-24,Arm A (blinded),CAPD,Discontinued,2026-08-11,Kidney transplant,,Randomized
+306-034,306,2026-06-12,v2.0,2026-06-18,2026-06-01,2026-06-23,Randomized,,,Y,2026-06-23,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+306-035,306,2026-06-22,v2.0,2026-06-29,2026-06-01,2026-07-12,Randomized,,,Y,2026-07-12,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+306-036,306,2026-07-12,v2.0,2026-07-14,2026-07-01,2026-08-05,Randomized,,,Y,2026-08-05,Arm A (blinded),APD,Ongoing,,,,Randomized
+306-037,306,2026-08-26,v2.0,2026-08-29,2026-08-01,2026-09-11,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+307-001,307,2025-01-30,v1.0,2025-02-03,2025-02-01,2025-02-18,Randomized,,,Y,2025-02-18,Arm B (blinded),CAPD,Completed,,,2026-02-17,Completed
+307-002,307,2025-02-09,v1.0,2025-02-09,2025-02-01,2025-03-06,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+307-003,307,2025-02-15,v1.0,2025-02-16,2025-02-01,2025-02-21,Randomized,,,Y,2025-02-21,Arm B (blinded),CAPD,Completed,,,2026-02-25,Completed
+307-004,307,2025-03-05,v1.0,2025-03-09,2025-03-01,2025-04-06,Randomized,,,Y,2025-04-06,Arm B (blinded),APD,Completed,,,2026-04-22,Completed
+307-005,307,2025-03-22,v1.0,2025-03-24,2025-03-01,2025-04-11,Randomized,,,Y,2025-04-11,Arm A (blinded),APD,Completed,,,2026-04-10,Completed
+307-006,307,2025-03-23,v1.0,2025-03-25,2025-03-01,2025-04-16,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+307-007,307,2025-04-14,v1.0,2025-04-17,2025-04-01,2025-05-12,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+307-008,307,2025-04-19,v1.0,2025-04-26,2025-04-01,2025-05-23,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+307-009,307,2025-05-11,v1.0,2025-05-15,2025-05-01,2025-05-27,Randomized,,,Y,2025-05-27,Arm B (blinded),CAPD,Completed,,,2026-05-28,Completed
+307-010,307,2025-05-27,v1.0,2025-06-01,2025-06-01,2025-06-07,Randomized,,,Y,2025-06-07,Arm B (blinded),CAPD,Completed,,,2026-06-11,Completed
+307-011,307,2025-06-01,v1.0,2025-06-02,2025-06-01,2025-06-16,Randomized,,,Y,2025-06-16,Arm A (blinded),CAPD,Discontinued,2026-06-04,Transfer to haemodialysis,,Week 24 reached
+307-012,307,2025-06-06,v1.0,2025-06-13,2025-06-01,2025-06-27,Randomized,,,Y,2025-06-27,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-013,307,2025-07-04,v1.0,2025-07-05,2025-07-01,2025-07-19,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+307-014,307,2025-07-12,v1.0,2025-07-19,2025-07-01,2025-07-24,Randomized,,,Y,2025-07-24,Arm A (blinded),APD,Completed,,,2026-07-25,Completed
+307-015,307,2025-07-21,v1.0,2025-07-23,2025-07-01,2025-08-13,Randomized,,,Y,2025-08-13,Arm B (blinded),APD,Completed,,,2026-08-06,Completed
+307-016,307,2025-07-19,v1.0,2025-07-24,2025-07-01,2025-08-12,Randomized,,,Y,2025-08-12,Arm B (blinded),APD,Ongoing,,,,Randomized
+307-017,307,2025-08-14,v1.0,2025-08-14,2025-08-01,2025-09-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+307-018,307,2025-08-23,v1.0,2025-08-29,2025-08-01,2025-09-15,Randomized,,,Y,2025-09-15,Arm B (blinded),APD,Completed,,,2026-09-14,Completed
+307-019,307,2025-09-01,v1.0,2025-09-01,2025-09-01,2025-09-16,Randomized,,,Y,2025-09-16,Arm B (blinded),CAPD,Completed,,,2026-09-30,Completed
+307-020,307,2025-09-13,v1.0,2025-09-18,2025-09-01,2025-10-09,Randomized,,,Y,2025-10-09,Arm A (blinded),APD,Completed,,,2026-10-15,Completed
+307-021,307,2025-10-17,v1.0,2025-10-18,2025-10-01,2025-10-28,Randomized,,,Y,2025-10-28,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+307-022,307,2025-11-12,v2.0,2025-11-14,2025-11-01,2025-11-29,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+307-023,307,2025-11-24,v2.0,2025-11-27,2025-11-01,2025-12-10,Randomized,,,Y,2025-12-10,Arm B (blinded),APD,Discontinued,2026-03-14,Withdrawal by subject,,Randomized
+307-024,307,2025-11-30,v2.0,2025-12-05,2025-12-01,2025-12-18,Randomized,,,Y,2025-12-18,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-025,307,2025-12-04,v2.0,2025-12-08,2025-12-01,2025-12-31,Randomized,,,Y,2025-12-31,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+307-026,307,2025-12-06,v2.0,2025-12-11,2025-12-01,2026-01-06,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+307-027,307,2025-12-11,v2.0,2025-12-12,2025-12-01,2026-01-01,Randomized,,,Y,2026-01-01,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+307-028,307,2025-12-12,v2.0,2025-12-13,2025-12-01,2026-01-01,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+307-029,307,2025-12-09,v2.0,2025-12-14,2025-12-01,2025-12-23,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+307-030,307,2025-12-10,v2.0,2025-12-16,2025-12-01,2025-12-26,Randomized,,,Y,2025-12-26,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-031,307,2025-12-29,v2.0,2025-12-30,2025-12-01,2026-01-05,Randomized,,,Y,2026-01-05,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-032,307,2026-01-01,v2.0,2026-01-03,2026-01-01,2026-01-19,Randomized,,,Y,2026-01-19,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+307-033,307,2026-01-31,v2.0,2026-01-31,2026-01-01,2026-02-18,Randomized,,,Y,2026-02-18,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-034,307,2026-02-11,v2.0,2026-02-13,2026-02-01,2026-03-01,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+307-035,307,2026-02-15,v2.0,2026-02-22,2026-02-01,2026-03-17,Randomized,,,Y,2026-03-17,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-036,307,2026-04-21,v2.0,2026-04-24,2026-04-01,2026-05-04,Randomized,,,Y,2026-05-04,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+307-037,307,2026-04-29,v2.0,2026-05-05,2026-05-01,2026-05-12,Randomized,,,Y,2026-05-12,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+307-038,307,2026-05-13,v2.0,2026-05-15,2026-05-01,2026-05-24,Randomized,,,Y,2026-05-24,Arm A (blinded),APD,Discontinued,2026-08-14,Death,,Randomized
+307-039,307,2026-05-27,v2.0,2026-06-02,2026-06-01,2026-06-12,Randomized,,,Y,2026-06-12,Arm A (blinded),APD,Ongoing,,,,Randomized
+307-040,307,2026-06-02,v2.0,2026-06-07,2026-06-01,2026-06-12,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+307-041,307,2026-06-02,v2.0,2026-06-08,2026-06-01,2026-06-16,Randomized,,,Y,2026-06-16,Arm A (blinded),CAPD,Discontinued,2026-08-15,Adverse event,,Randomized
+307-042,307,2026-07-23,v2.0,2026-07-23,2026-07-01,2026-08-01,Randomized,,,Y,2026-08-01,Arm B (blinded),APD,Ongoing,,,,Randomized
+307-043,307,2026-07-19,v2.0,2026-07-24,2026-07-01,2026-07-30,Randomized,,,Y,2026-07-30,Arm A (blinded),APD,Ongoing,,,,Randomized
+307-044,307,2026-07-26,v2.0,2026-07-26,2026-07-01,2026-08-13,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+307-045,307,2026-08-05,v2.0,2026-08-06,2026-08-01,2026-08-20,Randomized,,,Y,2026-08-20,Arm B (blinded),CAPD,Discontinued,2026-10-06,Transfer to haemodialysis,,Randomized
+307-046,307,2026-08-06,v2.0,2026-08-07,2026-08-01,2026-09-02,Randomized,,,Y,2026-09-02,Arm B (blinded),APD,Ongoing,,,,Randomized
+307-047,307,2026-08-29,v2.0,2026-08-29,2026-08-01,2026-09-08,Randomized,,,Y,2026-09-08,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+308-001,308,2024-11-10,v1.0,2024-11-17,2024-11-01,2024-12-07,Randomized,,,Y,2024-12-07,Arm A (blinded),APD,Discontinued,2025-07-18,Adverse event,,Week 24 reached
+308-002,308,2024-12-21,v1.0,2024-12-23,2024-12-01,2025-01-12,Randomized,,,Y,2025-01-12,Arm A (blinded),APD,Completed,,,2026-01-08,Completed
+308-003,308,2024-12-19,v1.0,2024-12-26,2024-12-01,2025-01-20,Randomized,,,Y,2025-01-20,Arm B (blinded),APD,Completed,,,2026-01-16,Completed
+308-004,308,2025-01-19,v1.0,2025-01-26,2025-01-01,2025-02-11,Randomized,,,Y,2025-02-11,Arm A (blinded),APD,Discontinued,2025-04-07,Withdrawal by subject,,Randomized
+308-005,308,2025-01-26,v1.0,2025-02-01,2025-02-01,2025-02-19,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+308-006,308,2025-02-03,v1.0,2025-02-10,2025-02-01,2025-03-09,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+308-007,308,2025-03-22,v1.0,2025-03-22,2025-03-01,2025-03-28,Randomized,,,Y,2025-03-28,Arm B (blinded),CAPD,Completed,,,2026-03-25,Completed
+308-008,308,2025-04-02,v1.0,2025-04-05,2025-04-01,2025-04-15,Randomized,,,Y,2025-04-15,Arm A (blinded),APD,Completed,,,2026-04-10,Completed
+308-009,308,2025-05-17,v1.0,2025-05-18,2025-05-01,2025-05-28,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+308-010,308,2025-06-13,v1.0,2025-06-20,2025-06-01,2025-06-27,Randomized,,,Y,2025-06-27,Arm A (blinded),APD,Completed,,,2026-06-21,Completed
+308-011,308,2025-07-14,v1.0,2025-07-16,2025-07-01,2025-07-29,Randomized,,,Y,2025-07-29,Arm A (blinded),CAPD,Completed,,,2026-08-04,Completed
+308-012,308,2025-08-06,v1.0,2025-08-09,2025-08-01,2025-08-23,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+308-013,308,2025-08-20,v1.0,2025-08-24,2025-08-01,2025-09-14,Randomized,,,Y,2025-09-14,Arm A (blinded),CAPD,Discontinued,2026-08-15,Withdrawal by subject,,Week 24 reached
+308-014,308,2025-08-29,v1.0,2025-08-29,2025-08-01,2025-09-13,Randomized,,,Y,2025-09-13,Arm A (blinded),CAPD,Discontinued,2025-10-17,Adverse event,,Randomized
+308-015,308,2025-09-26,v1.0,2025-09-28,2025-09-01,2025-10-19,Randomized,,,Y,2025-10-19,Arm A (blinded),CAPD,Completed,,,2026-10-17,Completed
+308-016,308,2025-12-17,v2.0,2025-12-23,2025-12-01,2025-12-30,Randomized,,,Y,2025-12-30,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+308-017,308,2026-01-26,v2.0,2026-02-01,2026-02-01,2026-02-13,Randomized,,,Y,2026-02-13,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+308-018,308,2026-04-03,v2.0,2026-04-07,2026-04-01,2026-04-19,Randomized,,,Y,2026-04-19,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+308-019,308,2026-04-16,v2.0,2026-04-19,2026-04-01,2026-05-01,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+308-020,308,2026-04-27,v2.0,2026-04-30,2026-04-01,2026-05-26,Randomized,,,Y,2026-05-26,Arm A (blinded),APD,Ongoing,,,,Randomized
+308-021,308,2026-05-04,v2.0,2026-05-09,2026-05-01,2026-06-04,Randomized,,,Y,2026-06-04,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+308-022,308,2026-06-23,v2.0,2026-06-26,2026-06-01,2026-07-20,Randomized,,,Y,2026-07-20,Arm B (blinded),APD,Ongoing,,,,Randomized
+308-023,308,2026-07-01,v2.0,2026-07-05,2026-07-01,2026-07-27,Randomized,,,Y,2026-07-27,Arm A (blinded),APD,Ongoing,,,,Randomized
+308-024,308,2026-07-01,v2.0,2026-07-07,2026-07-01,2026-07-23,Randomized,,,Y,2026-07-23,Arm B (blinded),CAPD,Discontinued,2026-09-12,Adverse event,,Randomized
+308-025,308,2026-07-14,v2.0,2026-07-18,2026-07-01,2026-08-08,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+401-001,401,2025-02-10,v1.0,2025-02-14,2025-02-01,2025-02-25,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+401-002,401,2025-03-23,v1.0,2025-03-26,2025-03-01,2025-04-12,Randomized,,,Y,2025-04-12,Arm A (blinded),APD,Completed,,,2026-04-05,Completed
+401-003,401,2025-03-22,v1.0,2025-03-28,2025-03-01,2025-04-17,Randomized,,,Y,2025-04-17,Arm B (blinded),APD,Completed,,,2026-04-20,Completed
+401-004,401,2025-08-06,v1.0,2025-08-09,2025-08-01,2025-08-27,Randomized,,,Y,2025-08-27,Arm A (blinded),APD,Completed,,,2026-08-20,Completed
+401-005,401,2025-09-06,v1.0,2025-09-06,2025-09-01,2025-09-12,Randomized,,,Y,2025-09-12,Arm A (blinded),CAPD,Completed,,,2026-09-11,Completed
+401-006,401,2025-09-14,v1.0,2025-09-18,2025-09-01,2025-10-08,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+401-007,401,2025-11-06,v2.0,2025-11-13,2025-11-01,2025-11-24,Randomized,,,Y,2025-11-24,Arm B (blinded),APD,Discontinued,2026-09-18,Adverse event,,Week 24 reached
+401-008,401,2025-11-18,v2.0,2025-11-19,2025-11-01,2025-12-14,Randomized,,,Y,2025-12-14,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+401-009,401,2025-11-27,v2.0,2025-11-30,2025-11-01,2025-12-20,Randomized,,,Y,2025-12-20,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+401-010,401,2025-12-03,v2.0,2025-12-04,2025-12-01,2025-12-28,Randomized,,,Y,2025-12-28,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+401-011,401,2025-12-04,v2.0,2025-12-11,2025-12-01,2025-12-28,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+401-012,401,2025-12-12,v2.0,2025-12-18,2025-12-01,2025-12-28,Randomized,,,Y,2025-12-28,Arm A (blinded),APD,Ongoing,,,,Randomized
+401-013,401,2025-12-15,v2.0,2025-12-19,2025-12-01,2025-12-28,Randomized,,,Y,2025-12-28,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+401-014,401,2025-12-20,v2.0,2025-12-23,2025-12-01,2026-01-07,Randomized,,,Y,2026-01-07,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+401-015,401,2026-01-24,v2.0,2026-01-31,2026-01-01,2026-02-12,Randomized,,,Y,2026-02-12,Arm A (blinded),APD,Discontinued,2026-07-11,Withdrawal by subject,,Randomized
+401-016,401,2026-02-16,v2.0,2026-02-18,2026-02-01,2026-03-05,Randomized,,,Y,2026-03-05,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+401-017,401,2026-02-17,v2.0,2026-02-24,2026-02-01,2026-03-18,Randomized,,,Y,2026-03-18,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+401-018,401,2026-03-09,v2.0,2026-03-13,2026-03-01,2026-03-28,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+401-019,401,2026-03-16,v2.0,2026-03-19,2026-03-01,2026-03-31,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+401-020,401,2026-03-14,v2.0,2026-03-20,2026-03-01,2026-03-27,Randomized,,,Y,2026-03-27,Arm A (blinded),APD,Discontinued,2026-04-08,Transfer to haemodialysis,,Randomized
+401-021,401,2026-03-15,v2.0,2026-03-22,2026-03-01,2026-03-28,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+401-022,401,2026-03-21,v2.0,2026-03-23,2026-03-01,2026-04-04,Randomized,,,Y,2026-04-04,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+401-023,401,2026-03-25,v2.0,2026-03-30,2026-03-01,2026-04-04,Randomized,,,Y,2026-04-04,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+401-024,401,2026-04-03,v2.0,2026-04-03,2026-04-01,2026-04-20,Randomized,,,Y,2026-04-20,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+401-025,401,2026-05-02,v2.0,2026-05-05,2026-05-01,2026-05-18,Randomized,,,Y,2026-05-18,Arm A (blinded),APD,Ongoing,,,,Randomized
+401-026,401,2026-05-13,v2.0,2026-05-15,2026-05-01,2026-05-29,Randomized,,,Y,2026-05-29,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+401-027,401,2026-05-23,v2.0,2026-05-27,2026-05-01,2026-06-09,Randomized,,,Y,2026-06-09,Arm A (blinded),APD,Ongoing,,,,Randomized
+401-028,401,2026-06-10,v2.0,2026-06-14,2026-06-01,2026-07-05,Randomized,,,Y,2026-07-05,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+401-029,401,2026-06-24,v2.0,2026-06-24,2026-06-01,2026-07-17,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+401-030,401,2026-06-18,v2.0,2026-06-25,2026-06-01,2026-07-21,Randomized,,,Y,2026-07-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+401-031,401,2026-07-06,v2.0,2026-07-09,2026-07-01,2026-07-14,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+401-032,401,2026-07-19,v2.0,2026-07-22,2026-07-01,2026-07-30,Randomized,,,Y,2026-07-30,Arm B (blinded),APD,Ongoing,,,,Randomized
+401-033,401,2026-07-24,v2.0,2026-07-29,2026-07-01,2026-08-08,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+401-034,401,2026-08-03,v2.0,2026-08-07,2026-08-01,2026-08-12,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+401-035,401,2026-08-08,v2.0,2026-08-12,2026-08-01,2026-09-06,Randomized,,,Y,2026-09-06,Arm A (blinded),APD,Ongoing,,,,Randomized
+402-001,402,2025-05-12,v1.0,2025-05-12,2025-05-01,2025-05-26,Randomized,,,Y,2025-05-26,Arm B (blinded),APD,Completed,,,2026-05-21,Completed
+402-002,402,2025-05-17,v1.0,2025-05-20,2025-05-01,2025-06-09,Randomized,,,Y,2025-06-09,Arm A (blinded),APD,Completed,,,2026-05-22,Completed
+402-003,402,2025-06-02,v1.0,2025-06-05,2025-06-01,2025-06-18,Randomized,,,Y,2025-06-18,Arm A (blinded),APD,Completed,,,2026-06-23,Completed
+402-004,402,2025-06-09,v1.0,2025-06-10,2025-06-01,2025-07-05,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+402-005,402,2025-06-10,v1.0,2025-06-16,2025-06-01,2025-06-26,Randomized,,,Y,2025-06-26,Arm A (blinded),APD,Completed,,,2026-06-29,Completed
+402-006,402,2025-06-21,v1.0,2025-06-24,2025-06-01,2025-07-13,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+402-007,402,2025-06-21,v1.0,2025-06-27,2025-06-01,2025-07-03,Randomized,,,Y,2025-07-03,Arm B (blinded),APD,Completed,,,2026-07-12,Completed
+402-008,402,2025-06-30,v1.0,2025-07-01,2025-07-01,2025-07-23,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+402-009,402,2025-07-02,v1.0,2025-07-08,2025-07-01,2025-07-16,Randomized,,,Y,2025-07-16,Arm A (blinded),CAPD,Discontinued,2025-07-20,Adverse event,,Randomized
+402-010,402,2025-07-06,v1.0,2025-07-10,2025-07-01,2025-07-20,Randomized,,,Y,2025-07-20,Arm A (blinded),APD,Completed,,,2026-07-18,Completed
+402-011,402,2025-07-04,v1.0,2025-07-11,2025-07-01,2025-07-31,Randomized,,,Y,2025-07-31,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+402-012,402,2025-08-18,v1.0,2025-08-18,2025-08-01,2025-09-10,Randomized,,,Y,2025-09-10,Arm B (blinded),APD,Completed,,,2026-09-13,Completed
+402-013,402,2025-10-13,v1.0,2025-10-18,2025-10-01,2025-11-14,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+402-014,402,2025-10-24,v1.0,2025-10-24,2025-10-01,2025-10-29,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+402-015,402,2025-10-25,v1.0,2025-10-25,2025-10-01,2025-11-22,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+402-016,402,2025-11-13,v2.0,2025-11-13,2025-11-01,2025-11-25,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+402-017,402,2025-11-09,v2.0,2025-11-15,2025-11-01,2025-12-01,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+402-018,402,2025-11-25,v2.0,2025-11-25,2025-11-01,2025-12-03,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+402-019,402,2025-12-06,v2.0,2025-12-06,2025-12-01,2025-12-23,Randomized,,,Y,2025-12-23,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+402-020,402,2025-12-09,v2.0,2025-12-10,2025-12-01,2025-12-22,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+402-021,402,2026-01-05,v2.0,2026-01-08,2026-01-01,2026-01-31,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+402-022,402,2026-03-06,v2.0,2026-03-10,2026-03-01,2026-04-05,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+402-023,402,2026-04-10,v2.0,2026-04-10,2026-04-01,2026-04-17,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+402-024,402,2026-04-15,v2.0,2026-04-15,2026-04-01,2026-04-21,Randomized,,,Y,2026-04-21,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+402-025,402,2026-05-16,v2.0,2026-05-22,2026-05-01,2026-05-27,Randomized,,,Y,2026-05-27,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+402-026,402,2026-05-18,v2.0,2026-05-24,2026-05-01,2026-06-17,Randomized,,,Y,2026-06-17,Arm B (blinded),APD,Ongoing,,,,Randomized
+402-027,402,2026-05-27,v2.0,2026-05-30,2026-05-01,2026-06-22,Randomized,,,Y,2026-06-22,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+402-028,402,2026-06-11,v2.0,2026-06-14,2026-06-01,2026-06-30,Randomized,,,Y,2026-06-30,Arm A (blinded),APD,Ongoing,,,,Randomized
+402-029,402,2026-07-17,v2.0,2026-07-21,2026-07-01,2026-08-10,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+402-030,402,2026-07-22,v2.0,2026-07-27,2026-07-01,2026-08-04,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+402-031,402,2026-08-02,v2.0,2026-08-06,2026-08-01,2026-08-28,Randomized,,,Y,2026-08-28,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+402-032,402,2026-08-09,v2.0,2026-08-10,2026-08-01,2026-08-23,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+402-033,402,2026-08-20,v2.0,2026-08-26,2026-08-01,2026-09-08,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+403-001,403,2025-04-14,v1.0,2025-04-16,2025-04-01,2025-04-29,Randomized,,,Y,2025-04-29,Arm A (blinded),CAPD,Completed,,,2026-04-22,Completed
+403-002,403,2025-06-01,v1.0,2025-06-02,2025-06-01,2025-06-17,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+403-003,403,2025-06-18,v1.0,2025-06-18,2025-06-01,2025-07-15,Randomized,,,Y,2025-07-15,Arm B (blinded),APD,Completed,,,2026-07-25,Completed
+403-004,403,2025-07-19,v1.0,2025-07-19,2025-07-01,2025-08-16,Randomized,,,Y,2025-08-16,Arm A (blinded),APD,Discontinued,2025-11-07,Adverse event,,Randomized
+403-005,403,2025-07-24,v1.0,2025-07-30,2025-07-01,2025-08-09,Randomized,,,Y,2025-08-09,Arm A (blinded),CAPD,Completed,,,2026-08-15,Completed
+403-006,403,2025-09-07,v1.0,2025-09-10,2025-09-01,2025-09-23,Randomized,,,Y,2025-09-23,Arm B (blinded),CAPD,Completed,,,2026-09-23,Completed
+403-007,403,2025-09-13,v1.0,2025-09-20,2025-09-01,2025-10-08,Randomized,,,Y,2025-10-08,Arm B (blinded),APD,Discontinued,2026-09-03,Adverse event,,Week 24 reached
+403-008,403,2025-10-04,v1.0,2025-10-04,2025-10-01,2025-10-24,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+403-009,403,2025-11-02,v2.0,2025-11-06,2025-11-01,2025-11-30,Randomized,,,Y,2025-11-30,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+403-010,403,2025-11-01,v2.0,2025-11-07,2025-11-01,2025-11-21,Randomized,,,Y,2025-11-21,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+403-011,403,2025-11-09,v2.0,2025-11-12,2025-11-01,2025-11-26,Randomized,,,Y,2025-11-26,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+403-012,403,2025-11-18,v2.0,2025-11-21,2025-11-01,2025-12-09,Randomized,,,Y,2025-12-09,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+403-013,403,2025-12-14,v2.0,2025-12-15,2025-12-01,2025-12-26,Randomized,,,Y,2025-12-26,Arm B (blinded),APD,Discontinued,2026-09-18,Lost to follow-up,,Week 24 reached
+403-014,403,2026-01-17,v2.0,2026-01-19,2026-01-01,2026-02-12,Randomized,,,Y,2026-02-12,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+403-015,403,2026-04-13,v2.0,2026-04-18,2026-04-01,2026-05-15,Randomized,,,Y,2026-05-15,Arm A (blinded),APD,Ongoing,,,,Randomized
+403-016,403,2026-05-05,v2.0,2026-05-07,2026-05-01,2026-06-02,Randomized,,,Y,2026-06-02,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+403-017,403,2026-05-12,v2.0,2026-05-13,2026-05-01,2026-05-25,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+403-018,403,2026-05-24,v2.0,2026-05-31,2026-05-01,2026-06-07,Randomized,,,Y,2026-06-07,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+403-019,403,2026-06-02,v2.0,2026-06-07,2026-06-01,2026-06-22,Randomized,,,Y,2026-06-22,Arm B (blinded),APD,Ongoing,,,,Randomized
+403-020,403,2026-06-06,v2.0,2026-06-10,2026-06-01,2026-07-04,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+403-021,403,2026-06-21,v2.0,2026-06-22,2026-06-01,2026-07-19,Randomized,,,Y,2026-07-19,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+403-022,403,2026-08-01,v2.0,2026-08-05,2026-08-01,2026-08-27,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+403-023,403,2026-08-07,v2.0,2026-08-08,2026-08-01,2026-08-13,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+404-001,404,2025-02-28,v1.0,2025-03-04,2025-03-01,2025-03-29,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+404-002,404,2025-03-02,v1.0,2025-03-07,2025-03-01,2025-03-21,Randomized,,,Y,2025-03-21,Arm B (blinded),APD,Completed,,,2026-03-19,Completed
+404-003,404,2025-03-08,v1.0,2025-03-13,2025-03-01,2025-03-25,Randomized,,,Y,2025-03-25,Arm B (blinded),APD,Completed,,,2026-03-31,Completed
+404-004,404,2025-03-27,v1.0,2025-03-30,2025-03-01,2025-04-11,Randomized,,,Y,2025-04-11,Arm B (blinded),CAPD,Completed,,,2026-04-16,Completed
+404-005,404,2025-04-09,v1.0,2025-04-12,2025-04-01,2025-04-23,Randomized,,,Y,2025-04-23,Arm A (blinded),APD,Completed,,,2026-04-19,Completed
+404-006,404,2025-05-01,v1.0,2025-05-03,2025-05-01,2025-05-21,Randomized,,,Y,2025-05-21,Arm B (blinded),APD,Completed,,,2026-05-21,Completed
+404-007,404,2025-05-07,v1.0,2025-05-07,2025-05-01,2025-06-04,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+404-008,404,2025-05-17,v1.0,2025-05-18,2025-05-01,2025-06-03,Randomized,,,Y,2025-06-03,Arm B (blinded),CAPD,Completed,,,2026-06-08,Completed
+404-009,404,2025-05-26,v1.0,2025-05-29,2025-05-01,2025-06-08,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+404-010,404,2025-06-22,v1.0,2025-06-28,2025-06-01,2025-07-10,Randomized,,,Y,2025-07-10,Arm B (blinded),CAPD,Completed,,,2026-07-08,Completed
+404-011,404,2025-06-23,v1.0,2025-06-30,2025-06-01,2025-07-07,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+404-012,404,2025-07-18,v1.0,2025-07-19,2025-07-01,2025-07-29,Randomized,,,Y,2025-07-29,Arm B (blinded),CAPD,Completed,,,2026-08-06,Completed
+404-013,404,2025-07-17,v1.0,2025-07-21,2025-07-01,2025-07-26,Randomized,,,Y,2025-07-26,Arm A (blinded),APD,Discontinued,2026-03-23,Adverse event,,Week 24 reached
+404-014,404,2025-07-20,v1.0,2025-07-22,2025-07-01,2025-08-16,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+404-015,404,2025-07-17,v1.0,2025-07-23,2025-07-01,2025-08-18,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+404-016,404,2025-07-31,v1.0,2025-08-02,2025-08-01,2025-08-09,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+404-017,404,2025-08-02,v1.0,2025-08-06,2025-08-01,2025-08-22,Randomized,,,Y,2025-08-22,Arm A (blinded),CAPD,Discontinued,2026-07-18,Kidney transplant,,Week 24 reached
+404-018,404,2025-08-19,v1.0,2025-08-25,2025-08-01,2025-09-11,Randomized,,,Y,2025-09-11,Arm B (blinded),CAPD,Completed,,,2026-09-12,Completed
+404-019,404,2025-09-14,v1.0,2025-09-14,2025-09-01,2025-09-26,Randomized,,,Y,2025-09-26,Arm B (blinded),CAPD,Completed,,,2026-09-19,Completed
+404-020,404,2025-10-10,v1.0,2025-10-15,2025-10-01,2025-11-04,Randomized,,,Y,2025-11-04,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+404-021,404,2025-12-31,v2.0,2026-01-07,2026-01-01,2026-01-15,Randomized,,,Y,2026-01-15,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+404-022,404,2026-01-04,v2.0,2026-01-08,2026-01-01,2026-02-05,Randomized,,,Y,2026-02-05,Arm A (blinded),CAPD,Discontinued,2026-06-09,Transfer to haemodialysis,,Randomized
+404-023,404,2026-01-18,v2.0,2026-01-25,2026-01-01,2026-02-19,Randomized,,,Y,2026-02-19,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+404-024,404,2026-03-01,v2.0,2026-03-01,2026-03-01,2026-03-23,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+404-025,404,2026-03-02,v2.0,2026-03-02,2026-03-01,2026-03-17,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+404-026,404,2026-03-07,v2.0,2026-03-13,2026-03-01,2026-03-18,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+404-027,404,2026-05-07,v2.0,2026-05-09,2026-05-01,2026-05-30,Randomized,,,Y,2026-05-30,Arm B (blinded),APD,Ongoing,,,,Randomized
+404-028,404,2026-05-13,v2.0,2026-05-15,2026-05-01,2026-05-29,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+404-029,404,2026-05-19,v2.0,2026-05-20,2026-05-01,2026-05-26,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+404-030,404,2026-06-27,v2.0,2026-07-03,2026-07-01,2026-07-27,Randomized,,,Y,2026-07-27,Arm B (blinded),APD,Ongoing,,,,Randomized
+404-031,404,2026-07-07,v2.0,2026-07-08,2026-07-01,2026-07-13,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+404-032,404,2026-07-03,v2.0,2026-07-10,2026-07-01,2026-07-19,Randomized,,,Y,2026-07-19,Arm A (blinded),APD,Ongoing,,,,Randomized
+404-033,404,2026-07-10,v2.0,2026-07-15,2026-07-01,2026-08-03,Screen failure,Consent withdrawn before randomization,-,N,,,APD,Screen failure,,,,Screened
+404-034,404,2026-07-11,v2.0,2026-07-17,2026-07-01,2026-08-03,Randomized,,,Y,2026-08-03,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+404-035,404,2026-08-06,v2.0,2026-08-10,2026-08-01,2026-09-07,Randomized,,,Y,2026-09-07,Arm B (blinded),APD,Ongoing,,,,Randomized
+404-036,404,2026-08-10,v2.0,2026-08-16,2026-08-01,2026-09-03,Randomized,,,Y,2026-09-03,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+405-001,405,2025-05-05,v1.0,2025-05-10,2025-05-01,2025-06-03,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+405-002,405,2025-05-09,v1.0,2025-05-15,2025-05-01,2025-05-21,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+405-003,405,2025-06-20,v1.0,2025-06-23,2025-06-01,2025-07-20,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+405-004,405,2025-07-29,v1.0,2025-08-01,2025-08-01,2025-08-07,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+405-005,405,2025-07-28,v1.0,2025-08-03,2025-08-01,2025-08-12,Randomized,,,Y,2025-08-12,Arm B (blinded),APD,Completed,,,2026-08-08,Completed
+405-006,405,2025-08-14,v1.0,2025-08-18,2025-08-01,2025-09-09,Randomized,,,Y,2025-09-09,Arm B (blinded),APD,Completed,,,2026-09-15,Completed
+405-007,405,2025-08-13,v1.0,2025-08-19,2025-08-01,2025-08-30,Screen failure,Peritonitis within 3 months,E2,N,,,CAPD,Screen failure,,,,Screened
+405-008,405,2025-08-30,v1.0,2025-09-05,2025-09-01,2025-09-20,Randomized,,,Y,2025-09-20,Arm B (blinded),CAPD,Completed,,,2026-09-15,Completed
+405-009,405,2025-09-23,v1.0,2025-09-26,2025-09-01,2025-10-22,Randomized,,,Y,2025-10-22,Arm B (blinded),APD,Completed,,,2026-10-19,Completed
+405-010,405,2025-10-01,v1.0,2025-10-06,2025-10-01,2025-10-25,Randomized,,,Y,2025-10-25,Arm B (blinded),APD,Completed,,,2026-10-29,Completed
+405-011,405,2025-10-19,v1.0,2025-10-22,2025-10-01,2025-11-05,Randomized,,,Y,2025-11-05,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+405-012,405,2025-10-28,v1.0,2025-11-02,2025-11-01,2025-11-17,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+405-013,405,2025-11-21,v2.0,2025-11-24,2025-11-01,2025-12-21,Randomized,,,Y,2025-12-21,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+405-014,405,2025-12-21,v2.0,2025-12-24,2025-12-01,2026-01-08,Randomized,,,Y,2026-01-08,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+405-015,405,2025-12-25,v2.0,2025-12-25,2025-12-01,2026-01-14,Randomized,,,Y,2026-01-14,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+405-016,405,2026-01-14,v2.0,2026-01-19,2026-01-01,2026-02-10,Randomized,,,Y,2026-02-10,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+405-017,405,2026-01-21,v2.0,2026-01-21,2026-01-01,2026-02-10,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+405-018,405,2026-02-09,v2.0,2026-02-15,2026-02-01,2026-03-11,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+405-019,405,2026-02-10,v2.0,2026-02-16,2026-02-01,2026-03-09,Randomized,,,Y,2026-03-09,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+405-020,405,2026-02-14,v2.0,2026-02-19,2026-02-01,2026-03-17,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+405-021,405,2026-03-15,v2.0,2026-03-21,2026-03-01,2026-04-03,Randomized,,,Y,2026-04-03,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+405-022,405,2026-04-16,v2.0,2026-04-17,2026-04-01,2026-05-09,Randomized,,,Y,2026-05-09,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+405-023,405,2026-04-14,v2.0,2026-04-18,2026-04-01,2026-05-15,Randomized,,,Y,2026-05-15,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+405-024,405,2026-05-03,v2.0,2026-05-10,2026-05-01,2026-06-02,Randomized,,,Y,2026-06-02,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+405-025,405,2026-06-13,v2.0,2026-06-20,2026-06-01,2026-06-27,Randomized,,,Y,2026-06-27,Arm B (blinded),APD,Ongoing,,,,Randomized
+405-026,405,2026-07-20,v2.0,2026-07-21,2026-07-01,2026-07-26,Randomized,,,Y,2026-07-26,Arm B (blinded),APD,Ongoing,,,,Randomized
+406-001,406,2025-04-08,v1.0,2025-04-11,2025-04-01,2025-04-26,Randomized,,,Y,2025-04-26,Arm A (blinded),APD,Completed,,,2026-04-24,Completed
+406-002,406,2025-04-08,v1.0,2025-04-13,2025-04-01,2025-04-21,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+406-003,406,2025-04-17,v1.0,2025-04-21,2025-04-01,2025-05-13,Randomized,,,Y,2025-05-13,Arm A (blinded),APD,Completed,,,2026-05-05,Completed
+406-004,406,2025-04-29,v1.0,2025-05-04,2025-05-01,2025-05-24,Randomized,,,Y,2025-05-24,Arm B (blinded),APD,Completed,,,2026-05-27,Completed
+406-005,406,2025-06-18,v1.0,2025-06-18,2025-06-01,2025-07-15,Randomized,,,Y,2025-07-15,Arm B (blinded),APD,Completed,,,2026-07-16,Completed
+406-006,406,2025-06-21,v1.0,2025-06-23,2025-06-01,2025-07-21,Randomized,,,Y,2025-07-21,Arm B (blinded),CAPD,Completed,,,2026-07-26,Completed
+406-007,406,2025-06-19,v1.0,2025-06-24,2025-06-01,2025-07-11,Randomized,,,Y,2025-07-11,Arm B (blinded),APD,Completed,,,2026-07-10,Completed
+406-008,406,2025-06-21,v1.0,2025-06-28,2025-06-01,2025-07-24,Randomized,,,Y,2025-07-24,Arm B (blinded),APD,Completed,,,2026-07-30,Completed
+406-009,406,2025-07-18,v1.0,2025-07-23,2025-07-01,2025-08-16,Randomized,,,Y,2025-08-16,Arm B (blinded),CAPD,Completed,,,2026-08-19,Completed
+406-010,406,2025-07-26,v1.0,2025-07-31,2025-07-01,2025-08-06,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+406-011,406,2025-07-30,v1.0,2025-08-04,2025-08-01,2025-08-15,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+406-012,406,2025-08-01,v1.0,2025-08-07,2025-08-01,2025-08-20,Randomized,,,Y,2025-08-20,Arm B (blinded),CAPD,Completed,,,2026-08-16,Completed
+406-013,406,2025-08-09,v1.0,2025-08-10,2025-08-01,2025-08-26,Randomized,,,Y,2025-08-26,Arm B (blinded),CAPD,Completed,,,2026-08-25,Completed
+406-014,406,2025-08-17,v1.0,2025-08-17,2025-08-01,2025-08-22,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+406-015,406,2025-08-19,v1.0,2025-08-19,2025-08-01,2025-09-16,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+406-016,406,2025-08-23,v1.0,2025-08-24,2025-08-01,2025-09-02,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+406-017,406,2025-09-10,v1.0,2025-09-13,2025-09-01,2025-10-10,Randomized,,,Y,2025-10-10,Arm A (blinded),APD,Completed,,,2026-10-25,Completed
+406-018,406,2025-09-12,v1.0,2025-09-15,2025-09-01,2025-09-26,Randomized,,,Y,2025-09-26,Arm B (blinded),CAPD,Completed,,,2026-09-25,Completed
+406-019,406,2025-09-28,v1.0,2025-09-29,2025-09-01,2025-10-10,Randomized,,,Y,2025-10-10,Arm B (blinded),CAPD,Completed,,,2026-10-08,Completed
+406-020,406,2025-09-28,v1.0,2025-10-04,2025-10-01,2025-10-23,Screen failure,Consent withdrawn before randomization,-,N,,,CAPD,Screen failure,,,,Screened
+406-021,406,2025-09-30,v1.0,2025-10-05,2025-10-01,2025-10-23,Randomized,,,Y,2025-10-23,Arm B (blinded),APD,Completed,,,2026-10-20,Completed
+406-022,406,2025-10-13,v1.0,2025-10-15,2025-10-01,2025-11-01,Randomized,,,Y,2025-11-01,Arm A (blinded),CAPD,Completed,,,2026-10-29,Completed
+406-023,406,2025-10-20,v1.0,2025-10-22,2025-10-01,2025-11-13,Randomized,,,Y,2025-11-13,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-024,406,2025-10-26,v1.0,2025-10-29,2025-10-01,2025-11-19,Randomized,,,Y,2025-11-19,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+406-025,406,2025-11-06,v2.0,2025-11-08,2025-11-01,2025-12-03,Randomized,,,Y,2025-12-03,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+406-026,406,2025-11-13,v2.0,2025-11-20,2025-11-01,2025-12-14,Randomized,,,Y,2025-12-14,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+406-027,406,2025-11-30,v2.0,2025-12-01,2025-12-01,2025-12-13,Randomized,,,Y,2025-12-13,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-028,406,2026-01-14,v2.0,2026-01-21,2026-01-01,2026-02-13,Randomized,,,Y,2026-02-13,Arm A (blinded),APD,Ongoing,,,,Randomized
+406-029,406,2026-01-19,v2.0,2026-01-26,2026-01-01,2026-02-14,Randomized,,,Y,2026-02-14,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+406-030,406,2026-01-26,v2.0,2026-01-30,2026-01-01,2026-02-10,Randomized,,,Y,2026-02-10,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+406-031,406,2026-02-01,v2.0,2026-02-06,2026-02-01,2026-02-11,Randomized,,,Y,2026-02-11,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+406-032,406,2026-02-28,v2.0,2026-03-04,2026-03-01,2026-03-27,Randomized,,,Y,2026-03-27,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-033,406,2026-03-04,v2.0,2026-03-06,2026-03-01,2026-04-02,Randomized,,,Y,2026-04-02,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-034,406,2026-03-22,v2.0,2026-03-22,2026-03-01,2026-04-13,Randomized,,,Y,2026-04-13,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-035,406,2026-04-04,v2.0,2026-04-05,2026-04-01,2026-04-16,Randomized,,,Y,2026-04-16,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+406-036,406,2026-04-12,v2.0,2026-04-18,2026-04-01,2026-05-01,Randomized,,,Y,2026-05-01,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-037,406,2026-04-15,v2.0,2026-04-19,2026-04-01,2026-04-27,Randomized,,,Y,2026-04-27,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+406-038,406,2026-04-23,v2.0,2026-04-26,2026-04-01,2026-05-13,Screen failure,Haemoglobin outside range,I6,N,,,CAPD,Screen failure,,,,Screened
+406-039,406,2026-04-30,v2.0,2026-05-04,2026-05-01,2026-05-14,Randomized,,,Y,2026-05-14,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+406-040,406,2026-05-11,v2.0,2026-05-15,2026-05-01,2026-05-26,Randomized,,,Y,2026-05-26,Arm B (blinded),APD,Ongoing,,,,Randomized
+406-041,406,2026-05-25,v2.0,2026-05-26,2026-05-01,2026-06-07,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+406-042,406,2026-06-17,v2.0,2026-06-17,2026-06-01,2026-07-02,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+406-043,406,2026-06-19,v2.0,2026-06-21,2026-06-01,2026-07-19,Randomized,,,Y,2026-07-19,Arm A (blinded),APD,Discontinued,2026-09-07,Adverse event,,Randomized
+406-044,406,2026-07-25,v2.0,2026-07-25,2026-07-01,2026-08-07,Randomized,,,Y,2026-08-07,Arm B (blinded),CAPD,Ongoing,,,,Randomized
+406-045,406,2026-07-25,v2.0,2026-07-31,2026-07-01,2026-08-27,Randomized,,,Y,2026-08-27,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+406-046,406,2026-08-02,v2.0,2026-08-04,2026-08-01,2026-08-12,Randomized,,,Y,2026-08-12,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+406-047,406,2026-08-02,v2.0,2026-08-05,2026-08-01,2026-08-24,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+406-048,406,2026-08-09,v2.0,2026-08-09,2026-08-01,2026-08-29,Randomized,,,Y,2026-08-29,Arm A (blinded),APD,Ongoing,,,,Randomized
+407-001,407,2025-05-01,v1.0,2025-05-05,2025-05-01,2025-05-21,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+407-002,407,2025-05-26,v1.0,2025-05-29,2025-05-01,2025-06-10,Randomized,,,Y,2025-06-10,Arm B (blinded),CAPD,Completed,,,2026-06-13,Completed
+407-003,407,2025-08-02,v1.0,2025-08-07,2025-08-01,2025-08-19,Randomized,,,Y,2025-08-19,Arm A (blinded),CAPD,Completed,,,2026-08-12,Completed
+407-004,407,2025-10-12,v1.0,2025-10-16,2025-10-01,2025-10-26,Screen failure,Haemoglobin outside range,I6,N,,,APD,Screen failure,,,,Screened
+407-005,407,2025-10-17,v1.0,2025-10-21,2025-10-01,2025-11-01,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+407-006,407,2025-10-19,v1.0,2025-10-22,2025-10-01,2025-11-10,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+407-007,407,2025-10-27,v1.0,2025-10-30,2025-10-01,2025-11-18,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,CAPD,Screen failure,,,,Screened
+407-008,407,2025-11-21,v2.0,2025-11-24,2025-11-01,2025-12-09,Randomized,,,Y,2025-12-09,Arm B (blinded),CAPD,Ongoing,,,,Week 24 reached
+407-009,407,2025-11-26,v2.0,2025-11-27,2025-11-01,2025-12-07,Randomized,,,Y,2025-12-07,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+407-010,407,2026-01-31,v2.0,2026-02-05,2026-02-01,2026-02-12,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+407-011,407,2026-02-09,v2.0,2026-02-09,2026-02-01,2026-02-28,Randomized,,,Y,2026-02-28,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+407-012,407,2026-02-10,v2.0,2026-02-10,2026-02-01,2026-03-01,Randomized,,,Y,2026-03-01,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+407-013,407,2026-04-18,v2.0,2026-04-25,2026-04-01,2026-04-30,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+407-014,407,2026-04-24,v2.0,2026-04-29,2026-04-01,2026-05-17,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+407-015,407,2026-06-10,v2.0,2026-06-11,2026-06-01,2026-06-21,Randomized,,,Y,2026-06-21,Arm A (blinded),CAPD,Ongoing,,,,Randomized
+407-016,407,2026-08-16,v2.0,2026-08-21,2026-08-01,2026-09-01,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+407-017,407,2026-08-23,v2.0,2026-08-25,2026-08-01,2026-09-15,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+408-001,408,2025-03-22,v1.0,2025-03-25,2025-03-01,2025-04-04,Randomized,,,Y,2025-04-04,Arm B (blinded),APD,Completed,,,2026-03-29,Completed
+408-002,408,2025-03-28,v1.0,2025-03-29,2025-03-01,2025-04-04,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+408-003,408,2025-03-27,v1.0,2025-04-03,2025-04-01,2025-04-26,Screen failure,Uncontrolled hypertension,E5,N,,,APD,Screen failure,,,,Screened
+408-004,408,2025-03-29,v1.0,2025-04-04,2025-04-01,2025-04-18,Randomized,,,Y,2025-04-18,Arm B (blinded),CAPD,Discontinued,2026-03-14,Withdrawal by subject,,Week 24 reached
+408-005,408,2025-04-07,v1.0,2025-04-07,2025-04-01,2025-04-23,Randomized,,,Y,2025-04-23,Arm A (blinded),CAPD,Completed,,,2026-04-15,Completed
+408-006,408,2025-06-27,v1.0,2025-07-04,2025-07-01,2025-07-29,Randomized,,,Y,2025-07-29,Arm B (blinded),APD,Completed,,,2026-07-26,Completed
+408-007,408,2025-07-04,v1.0,2025-07-07,2025-07-01,2025-07-29,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+408-008,408,2025-07-20,v1.0,2025-07-26,2025-07-01,2025-08-21,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+408-009,408,2025-08-11,v1.0,2025-08-18,2025-08-01,2025-09-12,Randomized,,,Y,2025-09-12,Arm B (blinded),APD,Completed,,,2026-09-09,Completed
+408-010,408,2025-08-29,v1.0,2025-09-03,2025-09-01,2025-09-11,Screen failure,Uncontrolled hypertension,E5,N,,,CAPD,Screen failure,,,,Screened
+408-011,408,2025-09-14,v1.0,2025-09-19,2025-09-01,2025-09-30,Screen failure,Peritonitis within 3 months,E2,N,,,APD,Screen failure,,,,Screened
+408-012,408,2025-09-17,v1.0,2025-09-23,2025-09-01,2025-10-14,Randomized,,,Y,2025-10-14,Arm A (blinded),APD,Completed,,,2026-10-18,Completed
+408-013,408,2025-10-27,v1.0,2025-10-30,2025-10-01,2025-11-26,Screen failure,Other eligibility criterion,other,N,,,APD,Screen failure,,,,Screened
+408-014,408,2025-11-16,v2.0,2025-11-16,2025-11-01,2025-12-03,Randomized,,,Y,2025-12-03,Arm A (blinded),CAPD,Ongoing,,,,Week 24 reached
+408-015,408,2025-11-10,v2.0,2025-11-17,2025-11-01,2025-12-03,Randomized,,,Y,2025-12-03,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+408-016,408,2025-11-19,v2.0,2025-11-24,2025-11-01,2025-12-05,Randomized,,,Y,2025-12-05,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+408-017,408,2025-12-17,v2.0,2025-12-22,2025-12-01,2025-12-29,Randomized,,,Y,2025-12-29,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+408-018,408,2026-01-01,v2.0,2026-01-01,2026-01-01,2026-01-28,Randomized,,,Y,2026-01-28,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+408-019,408,2026-01-08,v2.0,2026-01-10,2026-01-01,2026-01-31,Randomized,,,Y,2026-01-31,Arm B (blinded),APD,Ongoing,,,,Week 24 reached
+408-020,408,2026-01-12,v2.0,2026-01-12,2026-01-01,2026-01-19,Screen failure,Other eligibility criterion,other,N,,,CAPD,Screen failure,,,,Screened
+408-021,408,2026-01-14,v2.0,2026-01-15,2026-01-01,2026-01-22,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+408-022,408,2026-01-16,v2.0,2026-01-19,2026-01-01,2026-02-04,Randomized,,,Y,2026-02-04,Arm A (blinded),APD,Ongoing,,,,Week 24 reached
+408-023,408,2026-04-05,v2.0,2026-04-09,2026-04-01,2026-05-05,Screen failure,Weekly Kt/V below inclusion threshold,I4,N,,,APD,Screen failure,,,,Screened
+408-024,408,2026-04-23,v2.0,2026-04-24,2026-04-01,2026-04-30,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+408-025,408,2026-08-07,v2.0,2026-08-13,2026-08-01,2026-08-22,Screen failure,eGFR / residual kidney function outside range,I3,N,,,APD,Screen failure,,,,Screened
+408-026,408,2026-08-14,v2.0,2026-08-15,2026-08-01,2026-09-09,Screen failure,eGFR / residual kidney function outside range,I3,N,,,CAPD,Screen failure,,,,Screened
+408-027,408,2026-08-24,v2.0,2026-08-25,2026-08-01,2026-09-13,Randomized,,,Y,2026-09-13,Arm A (blinded),CAPD,Ongoing,,,,Randomized

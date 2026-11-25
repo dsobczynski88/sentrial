@@ -1,0 +1,124 @@
+table qtl_baseline
+	lineageTag: 5ba2de01-1bd7-5e4d-8335-a731f1875706
+
+	/// Study.
+	column study_id
+		dataType: string
+		lineageTag: 4faa51f8-bb88-5fab-82b5-7846ec0ab6f9
+		summarizeBy: none
+		sourceColumn: study_id
+
+		annotation SummarizationSetBy = User
+
+	/// QTL (dim_metric).
+	column metric_id
+		dataType: string
+		lineageTag: 79a5209b-5d9f-545f-aa8d-456201ccb38d
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Historical study-months used.
+	column points
+		dataType: int64
+		formatString: 0
+		lineageTag: c2ba7ddb-48d7-5907-a1b5-3573130f7b44
+		summarizeBy: none
+		sourceColumn: points
+
+		annotation SummarizationSetBy = User
+
+	/// Pooled rate m (in %).
+	column baseline_pct
+		dataType: double
+		lineageTag: dc64742a-dac2-5481-ba66-c17eeadb73ee
+		summarizeBy: none
+		sourceColumn: baseline_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Over-dispersion: Pearson chi-square / df.
+	column phi
+		dataType: double
+		lineageTag: 05f38046-9de6-5f7b-80df-e4282d46cbc0
+		summarizeBy: none
+		sourceColumn: phi
+
+		annotation SummarizationSetBy = User
+
+	/// 95% CI of phi (low).
+	column phi_ci_low
+		dataType: double
+		lineageTag: fc3d138f-b6ab-5799-99f8-365a253ec1e8
+		summarizeBy: none
+		sourceColumn: phi_ci_low
+
+		annotation SummarizationSetBy = User
+
+	/// 95% CI of phi (high).
+	column phi_ci_high
+		dataType: double
+		lineageTag: b918d8f9-eca2-5e21-b534-fcc45c703890
+		summarizeBy: none
+		sourceColumn: phi_ci_high
+
+		annotation SummarizationSetBy = User
+
+	/// Chi-square test of binomial dispersion.
+	column p_overdispersion
+		dataType: double
+		lineageTag: 2fc9439a-270c-5ea2-bf5b-f6a5ce1763f8
+		summarizeBy: none
+		sourceColumn: p_overdispersion
+
+		annotation SummarizationSetBy = User
+
+	/// Intra-class correlation (beta-binomial).
+	column rho
+		dataType: double
+		lineageTag: f0cd2ab1-1bd4-57af-b64f-28333c9e1e5c
+		summarizeBy: none
+		sourceColumn: rho
+
+		annotation SummarizationSetBy = User
+
+	/// Standard error of m (in % points).
+	column se_baseline_pct
+		dataType: double
+		lineageTag: 0a7e2cd0-0d0e-5476-b174-bd6613dbc8ba
+		summarizeBy: none
+		sourceColumn: se_baseline_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Weighted drift test across the historical points.
+	column drift_p
+		dataType: double
+		lineageTag: 0cebdde6-10cc-5f42-ad60-5e3566cd2c78
+		summarizeBy: none
+		sourceColumn: drift_p
+
+		annotation SummarizationSetBy = User
+
+	/// How the baseline was formed.
+	column baseline_months_note
+		dataType: string
+		lineageTag: 09738b9c-6207-5222-bea1-13860ea74b27
+		summarizeBy: none
+		sourceColumn: baseline_months_note
+
+		annotation SummarizationSetBy = User
+
+	partition qtl_baseline = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\qtl_baseline.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"points", "baseline_pct", "phi", "phi_ci_low", "phi_ci_high", "p_overdispersion", "rho", "se_baseline_pct", "drift_p"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"study_id", type text}, {"metric_id", type text}, {"points", Int64.Type}, {"baseline_pct", type number}, {"phi", type number}, {"phi_ci_low", type number}, {"phi_ci_high", type number}, {"p_overdispersion", type number}, {"rho", type number}, {"se_baseline_pct", type number}, {"drift_p", type number}, {"baseline_months_note", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

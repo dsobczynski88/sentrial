@@ -1,0 +1,120 @@
+table protocol_deviations
+	lineageTag: cc7dc946-9580-59d0-ad0a-89c60b94f10a
+
+	/// Deviation identifier.
+	column pd_id
+		dataType: string
+		lineageTag: d191ceac-659c-5b4f-8944-c91ebf0854fa
+		summarizeBy: none
+		sourceColumn: pd_id
+
+		annotation SummarizationSetBy = User
+
+	/// Subject.
+	column subject_id
+		dataType: string
+		lineageTag: 8a88cff8-e405-5dc9-93f7-43eae03b1082
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = User
+
+	/// Site (dim_site).
+	column site_id
+		dataType: string
+		lineageTag: 0ef74c56-3bad-5bff-8174-706719a03852
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Visit the deviation relates to (blank for consent deviations).
+	column visit_id
+		dataType: string
+		lineageTag: a7ccfc42-5447-5b46-8f0c-226a02a17973
+		summarizeBy: none
+		sourceColumn: visit_id
+
+		annotation SummarizationSetBy = User
+
+	/// Date of the deviation.
+	column pd_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 0e0ded1c-214a-527b-84ce-47b00a2238e5
+		summarizeBy: none
+		sourceColumn: pd_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// First day of the deviation month (dim_month).
+	column pd_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f598d378-b22f-5758-acc0-6a94528bb664
+		summarizeBy: none
+		sourceColumn: pd_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Deviation category.
+	column category
+		dataType: string
+		lineageTag: 33a80e00-924f-5cb8-af96-a7934acd69eb
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	/// Standard description (template text, synthetic).
+	column description
+		dataType: string
+		lineageTag: 47ad0419-039f-5331-9a90-9a594f928371
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' for important deviations (ICH E3).
+	column important
+		dataType: string
+		lineageTag: de7b28a1-6055-5426-97ed-f4498138eb87
+		summarizeBy: none
+		sourceColumn: important
+
+		annotation SummarizationSetBy = User
+
+	/// 'Y' for informed-consent deviations.
+	column informed_consent
+		dataType: string
+		lineageTag: 0c264846-9172-5fd8-8e92-24e9a02fdc41
+		summarizeBy: none
+		sourceColumn: informed_consent
+
+		annotation SummarizationSetBy = User
+
+	/// 'Pre amendment 2' or 'Post amendment 2'.
+	column amendment_period
+		dataType: string
+		lineageTag: 7da2e3a8-c805-590e-a3d4-ec0b4ebd394e
+		summarizeBy: none
+		sourceColumn: amendment_period
+
+		annotation SummarizationSetBy = User
+
+	partition protocol_deviations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\protocol_deviations.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Blanks To Null" = Table.ReplaceValue(#"Promoted Headers", "", null, Replacer.ReplaceValue, {"pd_date", "pd_month"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Blanks To Null", {{"pd_id", type text}, {"subject_id", type text}, {"site_id", type text}, {"visit_id", type text}, {"pd_date", type date}, {"pd_month", type date}, {"category", type text}, {"description", type text}, {"important", type text}, {"informed_consent", type text}, {"amendment_period", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table

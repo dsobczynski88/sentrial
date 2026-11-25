@@ -1,0 +1,6 @@
+expression DataFolder = "C:\path\to\sentrial\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 28077882-c765-50a5-944e-c1753b5ec23f
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

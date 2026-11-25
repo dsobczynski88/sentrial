@@ -1,0 +1,41 @@
+site_id,site_label,country_code,investigator_id,site_type,activation_date,planned_randomized
+101,Site 101,USA,PI-101,Hospital nephrology unit,2024-12-13,10
+102,Site 102,USA,PI-102,Dialysis centre,2025-01-12,15
+103,Site 103,USA,PI-103,Hospital nephrology unit,2025-04-09,19
+104,Site 104,USA,PI-104,Hospital nephrology unit,2024-12-21,19
+105,Site 105,USA,PI-105,Hospital nephrology unit,2025-02-21,29
+106,Site 106,USA,PI-106,Dialysis centre,2025-03-27,17
+107,Site 107,USA,PI-107,Dialysis centre,2024-11-09,33
+108,Site 108,USA,PI-108,Hospital nephrology unit,2025-02-01,8
+109,Site 109,USA,PI-109,Dialysis centre,2024-11-03,18
+110,Site 110,USA,PI-110,Hospital nephrology unit,2025-02-12,23
+111,Site 111,USA,PI-111,Dialysis centre,2024-12-15,14
+112,Site 112,USA,PI-112,Dialysis centre,2025-01-29,13
+113,Site 113,USA,PI-113,Dialysis centre,2025-04-12,17
+114,Site 114,USA,PI-114,Dialysis centre,2025-02-24,21
+201,Site 201,DEU,PI-201,Hospital nephrology unit,2025-01-04,16
+202,Site 202,DEU,PI-202,Dialysis centre,2024-12-18,19
+203,Site 203,DEU,PI-203,Hospital nephrology unit,2025-04-05,17
+204,Site 204,DEU,PI-204,Dialysis centre,2024-11-11,19
+205,Site 205,DEU,PI-205,Dialysis centre,2025-04-12,17
+206,Site 206,DEU,PI-206,Hospital nephrology unit,2024-11-21,11
+207,Site 207,DEU,PI-207,Hospital nephrology unit,2024-11-22,24
+208,Site 208,DEU,PI-208,Hospital nephrology unit,2025-04-29,18
+209,Site 209,DEU,PI-209,Dialysis centre,2024-12-29,13
+210,Site 210,DEU,PI-210,Dialysis centre,2025-03-16,40
+301,Site 301,ESP,PI-301,Hospital nephrology unit,2024-12-13,10
+302,Site 302,ESP,PI-302,Dialysis centre,2025-04-01,13
+303,Site 303,ESP,PI-303,Hospital nephrology unit,2024-11-14,15
+304,Site 304,ESP,PI-304,Hospital nephrology unit,2025-04-27,20
+305,Site 305,ESP,PI-305,Hospital nephrology unit,2025-02-18,10
+306,Site 306,ESP,PI-306,Dialysis centre,2025-04-11,23
+307,Site 307,ESP,PI-307,Dialysis centre,2025-01-12,34
+308,Site 308,ESP,PI-308,Dialysis centre,2024-11-10,17
+401,Site 401,JPN,PI-401,Dialysis centre,2025-01-05,18
+402,Site 402,JPN,PI-402,Hospital nephrology unit,2025-04-19,16
+403,Site 403,JPN,PI-403,Hospital nephrology unit,2025-01-24,17
+404,Site 404,JPN,PI-404,Dialysis centre,2025-02-09,11
+405,Site 405,JPN,PI-405,Hospital nephrology unit,2025-04-13,22
+406,Site 406,JPN,PI-406,Dialysis centre,2025-04-08,20
+407,Site 407,JPN,PI-407,Dialysis centre,2025-04-05,12
+408,Site 408,JPN,PI-408,Hospital nephrology unit,2025-01-09,24

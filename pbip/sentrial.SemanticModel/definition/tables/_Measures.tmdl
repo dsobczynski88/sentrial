@@ -1,0 +1,93 @@
+table _Measures
+	lineageTag: c06f0db5-bb11-5d0f-93ab-f266bd706c53
+
+	measure 'Subjects Screened' = COUNTROWS(subjects)
+		formatString: #,0
+		displayFolder: Enrollment
+		lineageTag: 6462f256-31ce-5c99-b2fc-92271b113f70
+
+	measure 'Subjects Randomized' = CALCULATE(COUNTROWS(subjects), subjects[randomized] = "Y")
+		formatString: #,0
+		displayFolder: Enrollment
+		lineageTag: 316130bc-09a4-5482-ae60-152aa4609988
+
+	measure 'Screen Failure %' = DIVIDE(CALCULATE(COUNTROWS(subjects), subjects[screening_outcome] = "Screen failure"), CALCULATE(COUNTROWS(subjects), subjects[screening_outcome] <> "Pending"))
+		formatString: 0.0%
+		displayFolder: Enrollment
+		lineageTag: 0ba619f2-ebc2-598a-ba57-5d279f94ab88
+
+	measure 'Protocol Deviations' = COUNTROWS(protocol_deviations)
+		formatString: #,0
+		displayFolder: Conduct
+		lineageTag: de036f14-0080-5f91-8ed8-00c74c137d5d
+
+	measure 'Important PDs' = CALCULATE(COUNTROWS(protocol_deviations), protocol_deviations[important] = "Y")
+		formatString: #,0
+		displayFolder: Conduct
+		lineageTag: 274534f0-2e11-5c9e-ad2d-dce0a763432f
+
+	measure 'Open Queries' = CALCULATE(COUNTROWS(queries), queries[query_status] = "Open")
+		formatString: #,0
+		displayFolder: Data
+		lineageTag: d72572e7-ca86-5006-96bf-80e78d287d53
+
+	/// Study QTLs whose monthly or cumulative point is at Action in the latest month.
+	measure 'QTLs at Action (latest)' = CALCULATE(DISTINCTCOUNT(qtl_monthly[metric_id]), qtl_monthly[is_latest] = "Y", qtl_monthly[status] = "Action")
+		formatString: 0
+		displayFolder: QTL
+		lineageTag: a66c9491-1694-5af0-9b23-8f68b56452c8
+
+	measure 'Red Site KRIs (latest)' = CALCULATE(COUNTROWS(kri_site_monthly), kri_site_monthly[is_latest] = "Y", kri_site_monthly[rag] = "Red")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: c13029d3-e89d-51e6-b257-c07552ff0b51
+
+	measure 'Red KRI Flags' = CALCULATE(COUNTROWS(kri_site_monthly), kri_site_monthly[rag] = "Red")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: a971a474-bf29-56f9-b5de-6ebea5b48806
+
+	measure 'Amber KRI Flags' = CALCULATE(COUNTROWS(kri_site_monthly), kri_site_monthly[rag] = "Amber")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: 57079c11-6945-5bf3-8151-00b23340ca49
+
+	measure 'Sites at Red' = CALCULATE(COUNTROWS(site_risk_summary), site_risk_summary[overall_rag] = "Red")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: b3942675-02c0-5cbb-977a-58e247439cca
+
+	/// Site value of the KRI (% or per 100, see dim_metric[unit]).
+	measure 'KRI Value' = MIN(kri_site_monthly[site_value])
+		formatString: 0.0
+		displayFolder: KRI
+		lineageTag: 3ecb633e-69ac-5e50-a6f2-de5bacc6ca97
+
+	/// Background colour of the heatmap: Red / Amber / Green, grey when insufficient data.
+	measure 'KRI RAG Colour' = SWITCH(MAX(kri_site_monthly[rag_score]), 2, "#D64550", 1, "#F2B134", 0, "#7FBF7F", "#E6E6E6")
+		displayFolder: KRI
+		lineageTag: b7bdca5f-2763-5966-bbe9-d480e238c459
+
+	measure 'Signals Detected' = CALCULATE(DISTINCTCOUNT(signal_detection[signal_id]), signal_detection[detected] = "Y")
+		formatString: 0
+		displayFolder: Signals
+		lineageTag: 0cc07edb-f752-544c-b624-42c9c00fb5dc
+
+	column Column1
+		dataType: string
+		isHidden
+		lineageTag: 06486b1a-a4fb-55bd-9495-e3855a83e283
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Column1 = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
