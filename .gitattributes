@@ -1,2 +1,2 @@
 # Count the SQL guide scripts even though they live under docs/
-docs/sql_guide/sql/*.sql linguist-documentation=false linguist-language=SQL
+docs/sql_guide/sql/*.sql linguist-documentation=false linguist-generated=false linguist-language=SQL
