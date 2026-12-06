@@ -2,3 +2,8 @@
 # SQL is a "data" language in Linguist, so it needs linguist-detectable to be counted;
 # the other flags override the docs/ and "generated" exclusions.
 docs/sql_guide/sql/*.sql linguist-detectable=true linguist-documentation=false linguist-generated=false linguist-language=SQL
+
+# Count Power BI semantic model (.tmdl) files in language stats.
+# TMDL is a "data" language in Linguist, so it needs linguist-detectable to be counted;
+# the other flags override documentation or "generated" exclusions if Linguist applies them.
+*.tmdl linguist-detectable=true linguist-documentation=false linguist-generated=false linguist-language=TMDL
