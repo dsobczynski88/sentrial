@@ -1,5 +1,7 @@
 # Sentrial
 
+![Sentrial: see the signal before the site visit](docs/images/sentrial-banner.jpg)
+
 **Sentrial: see the signal before the site visit.**
 
 Risk-based quality management (RBQM) for clinical trial operations, shown end to end on one fictitious Phase 3 study.
@@ -63,6 +65,10 @@ The false alarms and the caveats are in [Results](docs/results.md).
 ## Get started
 
 - [Quick path](docs/getting-started/quick-path.md) (1–2 hours, Excel): understand the method from the CSVs.
+- [QTL case study](case_studies/qtl_follow_through.md): worked Step 3 walk-through with charts.
+- [KRI case study](case_studies/kri_follow_through.md): worked Steps 4 and 5 (site 107, KRI-01 by hand, the false
+  alarms) and the check-your-understanding questions with answers.
+- [Limits and power](case_studies/limits_and_power.md): detection limits and power curves for any n, m and ρ.
 - [Organization path](docs/getting-started/organization-path.md) (half a day, PostgreSQL): run RBQM as a sponsor or
   CRO would, with a data warehouse and monthly risk reviews.
 
