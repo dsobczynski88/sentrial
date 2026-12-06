@@ -47,6 +47,8 @@ Open these two files first, because they are the payoff of the project:
 
 ### Step 3. Follow one QTL through time (20 min)
 
+Worked write-up with charts: [QTL follow-through](../../case_studies/qtl_follow_through.md).
+
 Open `data/qtl_monthly.csv` and filter to `metric_id = QTL-IPD` and `series = Monthly`. Read down the months:
 
 - Before Nov 2025, `rate_pct` stays near `baseline_pct` (about 2.5 %), and `status` is OK.
@@ -63,13 +65,23 @@ the small-denominator problem every real RBQM team runs into.
 
 ### Step 4. Follow one site KRI through time (20 min)
 
-Open `data/kri_site_monthly.csv` and filter to `site_id = 107` and `metric_id = KRI-01`:
+Worked write-up with charts and a by-hand calculation of the Mar 2026 Red:
+[KRI follow-through](../../case_studies/kri_follow_through.md).
+
+Open `data/kri_site_monthly.csv` and filter to `site_id = 107` and `metric_id = KRI-01`.
+
+Early months show `rag = Insufficient` and **blank** `site_value`, `reference_value`, `tail_p` and `q_value`
+(not a data error): KRI-01 needs at least 10 screening outcomes in its trailing 6-month window before the
+method computes a rate. Site 107 has enough data from **Apr 2025** onward.
+
+Then read down the filtered rows:
 
 - Compare `site_value` with `reference_value`, which is the pooled rate of the *other* sites.
 - Watch `rag` move to Amber (Feb 2026) and Red (Mar 2026), then back to Green after the retraining (a CAPA, or
   corrective and preventive action, from Jun 2026).
-- `q_value` is the Benjamini-Hochberg-adjusted p-value across all 40 sites. It answers the question "would this
-  still look unusual after accounting for testing 40 sites?"
+- `q_value` is the Benjamini-Hochberg-adjusted p-value across the sites tested that month (up to 40; sites below
+  the minimum denominator are not tested). It answers the question "would this still look unusual after
+  accounting for testing so many sites?"
 
 Then filter to `site_id = 204` and `metric_id = KRI-06`. This KRI flags when the site reports *too few* adverse
 events. Low values are the risk here.
@@ -80,7 +92,9 @@ Filter `kri_site_monthly.csv` to `rag = Amber` or `rag = Red` for a single month
 *not* injected signals. With 13 KRIs and 40 sites, about 26 Amber flags a month are expected by chance alone.
 Note which KRI produces the most flags (KRI-11, enrollment against plan), and read
 [False alarms](../results.md#false-alarms). This is the most important practical lesson: KRIs are a screening tool,
-and people decide what is real.
+and people decide what is real. The
+[KRI follow-through](../../case_studies/kri_follow_through.md#step-5-look-at-the-false-alarms) counts the flags for
+one month and shows which survive `q_value`.
 
 ### Step 6. See it as a dashboard (optional, 20 min)
 
@@ -109,5 +123,9 @@ You have the method if you can answer these:
 2. Why does KRI-01 use a trailing 6-month window instead of a cumulative one?
 3. Why does the two-Warnings-in-a-row rule apply only to the Monthly QTL series?
 4. A site is Amber on one KRI this month. What should the study team do?
+
+Answers, three more questions, and a guide to detection limits and power for any n, m and ρ:
+[KRI follow-through](../../case_studies/kri_follow_through.md#check-your-understanding) and
+[Limits and power](../../case_studies/limits_and_power.md).
 
 Next: the [organization path](organization-path.md) runs the same method inside a simulated sponsor or CRO.

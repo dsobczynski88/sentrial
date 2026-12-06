@@ -16,6 +16,16 @@ There are two paths through the project:
 
 Do Path 1 first. Path 2 assumes you know what the tables mean.
 
+## Case studies
+
+- [QTL follow-through](../case_studies/qtl_follow_through.md) — Step 3 from the quick path with figures and tables
+  (regenerate with `case_studies/build_qtl_case_study.py`).
+- [KRI follow-through](../case_studies/kri_follow_through.md) — Steps 4 and 5 from the quick path: site 107 and KRI-01
+  by hand, the false alarms, and the check-your-understanding questions with answers
+  (regenerate with `case_studies/build_kri_case_study.py`).
+- [Limits and power](../case_studies/limits_and_power.md) — how to compute detection limits and power curves for any
+  n, m and ρ.
+
 ## Reference
 
 Suggested reading order:
