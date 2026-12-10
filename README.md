@@ -41,7 +41,7 @@ of care, in adults with end-stage kidney disease.
 | Records  | 6,110 visits, 818 protocol deviations, 1,534 adverse events, 6,805 data queries |
 | Baseline | 3 completed fictitious prior studies                                |
 
-More in [Study design](docs/study-design.md).
+More in [The study](docs/article.md#the-study).
 
 ## How it works
 
@@ -49,7 +49,7 @@ Five study QTLs are judged against a beta-binomial baseline frozen from the prio
 probabilities and limits that widen when a month has little data. Thirteen site KRIs compare each site with the other
 sites (leave-one-out), using beta-binomial or Poisson / negative binomial models that allow for genuine site-to-site
 spread, with Benjamini-Hochberg q-values to control for testing 40 sites at once. Details are in
-[Methodology](docs/methodology.md).
+[Methodology](docs/article.md#monitoring-design).
 
 ## What the method caught
 
@@ -60,17 +60,14 @@ spread, with Benjamini-Hochberg q-values to control for testing 40 sites at once
 | S3     | Site 204 under-reports adverse events                     | KRI-06          | Aug 2025           |
 | S4     | Site 303 loses its coordinator                            | KRI-09, KRI-08  | Apr 2026 (+1)      |
 
-The false alarms and the caveats are in [Results](docs/results.md).
+The false alarms and the caveats are in the [article](docs/article.md#false-alarms).
 
-## Get started
+## Explore on your own
 
-- [Quick path](docs/getting-started/quick-path.md) (1–2 hours, Excel): understand the method from the CSVs.
-- [QTL case study](case_studies/qtl_follow_through.md): worked Step 3 walk-through with charts.
-- [KRI case study](case_studies/kri_follow_through.md): worked Steps 4 and 5 (site 107, KRI-01 by hand, the false
-  alarms) and the check-your-understanding questions with answers.
-- [Limits and power](case_studies/limits_and_power.md): detection limits and power curves for any n, m and ρ.
-- [Organization path](docs/getting-started/organization-path.md) (half a day, PostgreSQL): run RBQM as a sponsor or
-  CRO would, with a data warehouse and monthly risk reviews.
+- [Example](case_studies/example/README.md) (1–2 hours, Excel): review the overall process by walking through the
+  completed [case study](case_studies/example/study.md) and/or explore the data directly. Power BI Desktop is optional.
+- [Production-like](case_studies/production_like/README.md) (half a day, PostgreSQL): run RBQM as a sponsor or CRO
+  would, with a clinical data warehouse, roles, reconciliation, and a monthly risk review. Do the example first.
 
 The CSVs in `data/` are already generated. To regenerate or verify them:
 
@@ -82,9 +79,7 @@ uv run --with numpy --with scipy python generate.py --check    # verifies the fi
 ## Documentation
 
 - [Documentation index](docs/README.md)
-- [Study design](docs/study-design.md)
-- [Methodology](docs/methodology.md)
-- [Results](docs/results.md)
+- [Article](docs/article.md): study design, methodology, and results
 - [Data model, files and regeneration](docs/data-model.md)
 - [Dashboard specification](docs/dashboard-spec.md) (Power BI and Spotfire)
 - [SQL practice guide](docs/sql_guide/README.md) (PostgreSQL)

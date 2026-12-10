@@ -2,8 +2,8 @@
 
 Run from anywhere; paths are relative to the repository root:
 
-    uv run --with pandas --with matplotlib --with statsmodels python case_studies/build_qtl_case_study.py
-    uv run --with pandas --with matplotlib --with statsmodels python case_studies/build_qtl_case_study.py --check
+    uv run --with pandas --with matplotlib --with statsmodels python case_studies/example/scripts/build_qtl_case_study.py
+    uv run --with pandas --with matplotlib --with statsmodels python case_studies/example/scripts/build_qtl_case_study.py --check
 """
 
 from __future__ import annotations
@@ -20,10 +20,11 @@ from statsmodels.stats.proportion import proportion_confint
 import qtl_review_content as content
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parent
+EXAMPLE = HERE.parent
+REPO = HERE.parents[2]
 DATA = REPO / "data"
-FIGURES = HERE / "figures"
-OUTPUT_MD = HERE / "qtl_follow_through.md"
+FIGURES = EXAMPLE / "figures"
+OUTPUT_MD = EXAMPLE / "study.md"
 
 STATUS_COLORS = {"OK": "green", "Warning": "orange", "Action": "red", "Insufficient": "lightgray"}
 AMENDMENT = pd.Timestamp("2025-11-01")
@@ -243,8 +244,6 @@ def build_markdown(qtl: pd.DataFrame, s2_key: pd.Series, s2_det: pd.Series) -> s
     )
 
     parts = [
-        content.DISCLAIMER,
-        "",
         content.INTRO,
         "",
         content.section_s2_context(
@@ -307,7 +306,7 @@ def main() -> int:
     parser.add_argument(
         "--check",
         action="store_true",
-        help="Verify qtl_follow_through.md and figures match a fresh build (no writes).",
+        help="Verify the QTL region of study.md and its figures match a fresh build (no writes).",
     )
     args = parser.parse_args()
 
@@ -318,8 +317,9 @@ def main() -> int:
         import tempfile
 
         errors = 0
-        if not OUTPUT_MD.exists() or OUTPUT_MD.read_text(encoding="utf-8") != md:
-            print("qtl_follow_through.md is out of date.", file=sys.stderr)
+        current = OUTPUT_MD.read_text(encoding="utf-8") if OUTPUT_MD.exists() else ""
+        if content.region_body(current, content.QTL_START, content.QTL_END) != md.strip("\n"):
+            print("QTL region of study.md is out of date.", file=sys.stderr)
             errors += 1
         with tempfile.TemporaryDirectory() as tmp:
             built = write_figures(qtl, Path(tmp))
@@ -331,8 +331,13 @@ def main() -> int:
         return errors
 
     fig_paths = write_figures(qtl)
-    OUTPUT_MD.write_text(md, encoding="utf-8", newline="\n")
-    print(f"Wrote {OUTPUT_MD.relative_to(REPO)}")
+    current = OUTPUT_MD.read_text(encoding="utf-8") if OUTPUT_MD.exists() else content.SKELETON
+    OUTPUT_MD.write_text(
+        content.splice(current, content.QTL_START, content.QTL_END, md),
+        encoding="utf-8",
+        newline="\n",
+    )
+    print(f"Wrote QTL region of {OUTPUT_MD.relative_to(REPO)}")
     for p in fig_paths:
         print(f"Wrote {p.relative_to(REPO)}")
     return 0

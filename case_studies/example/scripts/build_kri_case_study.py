@@ -2,8 +2,8 @@
 
 Run from anywhere; paths are relative to the repository root:
 
-    uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/build_kri_case_study.py
-    uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/build_kri_case_study.py --check
+    uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/example/scripts/build_kri_case_study.py
+    uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/example/scripts/build_kri_case_study.py --check
 """
 
 from __future__ import annotations
@@ -23,7 +23,8 @@ import pandas as pd  # noqa: E402
 from scipy import stats  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parent
+EXAMPLE = HERE.parent
+REPO = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(REPO))
 
@@ -32,9 +33,8 @@ import limits_power as lp  # noqa: E402
 import rbqm_stats as st  # noqa: E402
 
 DATA = REPO / "data"
-FIGURES = HERE / "figures"
-OUTPUT_KRI = HERE / "kri_follow_through.md"
-OUTPUT_LIMITS = HERE / "limits_and_power.md"
+FIGURES = EXAMPLE / "figures"
+OUTPUT_MD = EXAMPLE / "study.md"
 
 RAG_COLORS = {"Green": "green", "Amber": "orange", "Red": "red", "Insufficient": "lightgray"}
 DPI = 150
@@ -418,7 +418,6 @@ def build_markdown(frames: dict) -> tuple[str, str, pd.Timestamp, pd.DataFrame]:
     lt = limits_tables()
 
     parts = [
-        content.DISCLAIMER, "",
         content.INTRO,
         content.section_context(
             story=str(s1_key.story), mechanism=str(s1_key.mechanism), effect=str(s1_key.effect_size),
@@ -449,20 +448,26 @@ def file_digest(path: Path) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true",
-                        help="Verify kri_follow_through.md, limits_and_power.md and figures match a fresh build.")
+                        help="Verify the KRI and appendix regions of study.md and their figures match a fresh build.")
     args = parser.parse_args()
 
     frames = load_frames()
     kri_md, limits_md, month_red, per = build_markdown(frames)
 
+    def regions_match(text: str) -> bool:
+        return (
+            content.region_body(text, content.KRI_START, content.KRI_END) == kri_md.strip("\n")
+            and content.region_body(text, content.APPENDIX_START, content.APPENDIX_END) == limits_md.strip("\n")
+        )
+
     if args.check:
         import tempfile
 
         errors = 0
-        for out, text in ((OUTPUT_KRI, kri_md), (OUTPUT_LIMITS, limits_md)):
-            if not out.exists() or out.read_text(encoding="utf-8") != text:
-                print(f"{out.name} is out of date.", file=sys.stderr)
-                errors += 1
+        current = OUTPUT_MD.read_text(encoding="utf-8") if OUTPUT_MD.exists() else ""
+        if not regions_match(current):
+            print("KRI or appendix region of study.md is out of date.", file=sys.stderr)
+            errors += 1
         with tempfile.TemporaryDirectory() as tmp:
             for built in write_figures(frames, month_red, per, Path(tmp)):
                 committed = FIGURES / built.name
@@ -471,10 +476,11 @@ def main() -> int:
                     errors += 1
         return errors
 
-    OUTPUT_KRI.write_text(kri_md, encoding="utf-8", newline="\n")
-    OUTPUT_LIMITS.write_text(limits_md, encoding="utf-8", newline="\n")
-    print(f"Wrote {OUTPUT_KRI.relative_to(REPO)}")
-    print(f"Wrote {OUTPUT_LIMITS.relative_to(REPO)}")
+    current = OUTPUT_MD.read_text(encoding="utf-8") if OUTPUT_MD.exists() else content.SKELETON
+    current = content.splice(current, content.KRI_START, content.KRI_END, kri_md)
+    current = content.splice(current, content.APPENDIX_START, content.APPENDIX_END, limits_md)
+    OUTPUT_MD.write_text(current, encoding="utf-8", newline="\n")
+    print(f"Wrote KRI and appendix regions of {OUTPUT_MD.relative_to(REPO)}")
     for p in write_figures(frames, month_red, per):
         print(f"Wrote {p.relative_to(REPO)}")
     return 0

@@ -5,19 +5,28 @@ Filled in by build_kri_case_study.py with numbers computed from data/ and rbqm_s
 
 from __future__ import annotations
 
-from qtl_review_content import DISCLAIMER, md_table  # noqa: F401  (re-exported for the builder)
+from qtl_review_content import (  # noqa: F401  (re-exported for the builder)
+    APPENDIX_END,
+    APPENDIX_START,
+    KRI_END,
+    KRI_START,
+    SKELETON,
+    md_table,
+    region_body,
+    splice,
+)
 
-INTRO = """# Worked case study: follow one site KRI through time
+INTRO = """## Follow one site KRI through time
 
-This walk-through expands [Quick path Steps 4 and 5](../docs/getting-started/quick-path.md) and ends with the
-*Check your understanding* questions. It continues the [QTL follow-through](qtl_follow_through.md) (Step 3).
+This walk-through expands [example Steps 4 and 5](README.md#step-4-follow-one-site-kri-through-time-20-min) and ends with the
+*Check your understanding* questions. It continues the [QTL follow-through](#follow-one-qtl-through-time) (Step 3).
 **Time:** about 40 minutes. **Source data:** `data/kri_site_monthly.csv`, `data/subjects.csv`,
 `data/signals_answer_key.csv` and `data/signal_detection.csv`.
 
 Rebuild this file (and the figures) from the repo root:
 
 ```powershell
-uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/build_kri_case_study.py
+uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/example/scripts/build_kri_case_study.py
 ```
 """
 
@@ -187,7 +196,7 @@ small counts are conservative. The flags that are *not* planted are the false al
 
 ![Amber and Red flags per KRI over all months](figures/kri_flags_by_kri.png)
 
-Read [False alarms](../docs/results.md#false-alarms) in the results. The lesson is that KRIs are a **screening
+Read [False alarms](../../docs/article.md#false-alarms) in the results. The lesson is that KRIs are a **screening
 tool**: with 13 KRIs and 40 sites you expect flags by chance, KRI-11 flags against a fixed operational target
 rather than a statistical test, and people decide what is real. Use `q_value`, persistence across months and
 agreement between related KRIs to decide where to look first.
@@ -224,7 +233,7 @@ site has only a few outcomes per month.
 
 Consecutive Monthly points use different data, so two Warnings in a row are two separate pieces of evidence.
 Consecutive Cumulative points share most of their data (the later one contains the earlier one), so a second
-Warning is not independent confirmation. See [Methodology](../docs/methodology.md#study-qtls).
+Warning is not independent confirmation. See [Methodology](../../docs/article.md#study-qtls).
 </details>
 
 **4. A site is Amber on one KRI this month. What should the study team do?**
@@ -245,7 +254,7 @@ well powered?**
 The minimum denominator (`dim_metric.min_denominator`, 10 for KRI-01) is a data-sufficiency floor. Below it no
 rate is computed, so the status is Insufficient and never OK. It is not derived from a power calculation: at
 n = 10 the site needs 7 of 10 screen failures (70 %) for Amber and 8 of 10 for Red against a reference of about
-31 %. See [Limits and power](limits_and_power.md).
+31 %. See [Limits and power](#limits-and-power).
 </details>
 
 **6. In Mar 2026 site 107 has `tail_p` = 0.0005 and `q_value` = 0.0095. In Feb 2026 it has `tail_p` = 0.019 and
@@ -265,36 +274,36 @@ window of n = 12?**
 
 No. With n = 12 the Amber limit is 8 failures (66.7 %), and a true 50 % site reaches it only about 19 % of the
 time. To flag a 31 % to 50 % shift 80 % of the time you need more than 50 outcomes in the window. A 31 % to 73 %
-shift (the size of S1) needs only about 13. See [Limits and power](limits_and_power.md).
+shift (the size of S1) needs only about 13. See [Limits and power](#limits-and-power).
 </details>
 """
 
 LINKS_FOOTER = """## Further reading
 
-- [Site KRIs](../docs/methodology.md#site-kris): models, leave-one-out reference and BH q-values.
-- [`kri_site_monthly.csv`](../data_dictionary.md): column definitions.
-- [False alarms and caveats](../docs/results.md#false-alarms).
-- [Limits and power](limits_and_power.md): detection limits and power curves for any n, m and ρ.
-- [QTL follow-through](qtl_follow_through.md): Step 3 of the quick path.
-- [Quick path](../docs/getting-started/quick-path.md): full 1–2 hour method tour.
+- [Site KRIs](../../docs/article.md#site-kris): models, leave-one-out reference and BH q-values.
+- [`kri_site_monthly.csv`](../../data_dictionary.md): column definitions.
+- [False alarms and caveats](../../docs/article.md#false-alarms).
+- [Limits and power](#limits-and-power): detection limits and power curves for any n, m and ρ.
+- [QTL follow-through](#follow-one-qtl-through-time): Step 3 of the example.
+- [Example](README.md): full 1–2 hour method tour.
 """
 
 
 def limits_guide(limits_table_md: str, example_md: str, min_n_rows_md: str, amber12: int, red12: int) -> str:
-    return f"""{DISCLAIMER}
+    return f"""<a id="limits-and-power"></a>
 
-# Detection limits and power curves for any n, m and ρ
+## Appendix. Detection limits and power curves for any n, m and ρ
 
 How large must a site's count be before the project flags it, and how often will a real shift be caught? Both are
 functions of the denominator **n**, the reference rate **m** and the over-dispersion **ρ**. This guide shows how to
-compute them by hand and with the helper module [`limits_power.py`](limits_power.py). It extends
-[Quick path Step 4](../docs/getting-started/quick-path.md) and the
-[KRI follow-through](kri_follow_through.md).
+compute them by hand and with the helper module [`limits_power.py`](scripts/limits_power.py). It extends
+[example Step 4](README.md#step-4-follow-one-site-kri-through-time-20-min) and the
+[KRI follow-through](#step-4-follow-kri-01-for-site-107).
 
 Rebuild this file from the repo root:
 
 ```powershell
-uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/build_kri_case_study.py
+uv run --with numpy --with scipy --with pandas --with matplotlib python case_studies/example/scripts/build_kri_case_study.py
 ```
 
 ## The model
@@ -339,7 +348,7 @@ A higher m raises the limit, and a larger ρ fattens the tail, so it also raises
 3. Add terms starting at j = n until the running sum reaches the threshold. The smallest j whose cumulative upper
    tail `P(X ≥ j)` is still below the threshold is the limit.
 
-The [KRI follow-through](kri_follow_through.md#how-the-red-in-mar-2026-is-calculated-by-hand) works one such tail through
+The [KRI follow-through](#how-the-red-in-2026-03-is-calculated-by-hand) works one such tail through
 completely.
 
 ## Power: how often is a real shift caught?
@@ -376,7 +385,7 @@ as "80 % power to detect a rise from m to p₁ at α = 0.05" and solve for n wit
 
 ```python
 import sys
-sys.path.insert(0, "case_studies")
+sys.path.insert(0, "case_studies/example/scripts")
 from limits_power import limit_count, limit_pct, power, power_curve, limits_table, min_n_for_power
 
 m, rho = 0.313, 0.0066
@@ -390,5 +399,5 @@ limits_table(range(5, 101, 5), m, rho)                # the limit table for any 
 power_curve(range(5, 61), m, rho, true_rate=0.5)      # the power curve for any n
 ```
 
-Run `python case_studies/limits_power.py` for a printed table.
+Run `python case_studies/example/scripts/limits_power.py` for a printed table.
 """

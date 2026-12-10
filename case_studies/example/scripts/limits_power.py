@@ -7,7 +7,7 @@ Thin wrappers over ``rbqm_stats`` so the numbers match the limits the project co
     limit_count(12, 0.313, 0.0066, 0.05)          # smallest x that gives an Amber / Warning
     power(12, 0.313, 0.0066, true_rate=0.73)      # chance that a true 73 % site is flagged
 
-Run ``python case_studies/limits_power.py`` for a printed example table.
+Run ``python case_studies/example/scripts/limits_power.py`` for a printed example table.
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
 import rbqm_stats as st  # noqa: E402
 

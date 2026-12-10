@@ -83,7 +83,7 @@ Column definitions are in the [data dictionary](../data_dictionary.md).
 
 ### 7. Methodology
 
-- Text: how the study QTLs and site KRIs work, and the rules (copy from [Monitoring design](methodology.md#monitoring-design)).
+- Text: how the study QTLs and site KRIs work, and the rules (copy from [Monitoring design](article.md#monitoring-design)).
 - Table: `dim_metric` (id, level, name, numerator, denominator, method, warning rule, action rule, method rationale).
 
 ## Power BI (built)
