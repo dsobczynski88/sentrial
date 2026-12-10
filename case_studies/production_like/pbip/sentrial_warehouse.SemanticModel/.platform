@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "sentrial_warehouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ef81535c-1ff2-5833-b599-9409af171cc9"
+  }
+}

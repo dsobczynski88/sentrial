@@ -2,7 +2,8 @@
 
     python generate.py [--seed 301] [--out .] [--check] [--no-pbip]
 
-Writes ``data/*.csv``, ``manifest.json``, ``data_dictionary.csv`` / ``.md`` and ``pbip/`` (Power BI starter report).
+Writes ``data/*.csv``, ``manifest.json``, ``data_dictionary.csv`` / ``.md`` and
+``case_studies/example/pbip/`` (Power BI starter report).
 The same seed always produces byte-identical CSV files. ``--check`` regenerates in memory and verifies determinism,
 keys, dates, recomputed results and the Power BI field references.
 
@@ -956,7 +957,7 @@ def write(out: Path, seed: int, with_pbip: bool) -> dict[str, Any]:
     }
     if with_pbip:
         import pbip_writer
-        manifest["pbip"] = pbip_writer.write_pbip(out / "pbip")
+        manifest["pbip"] = pbip_writer.write_pbip(out / "case_studies" / "example" / "pbip")
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2, default=str) + "\n", encoding="utf-8")
     return manifest
 
@@ -1024,9 +1025,10 @@ def check(out: Path, seed: int) -> list[str]:
         if pds != r["numerator"]:
             problems.append(f"results: KRI-02 site {r['site_id']} numerator does not match protocol_deviations")
             break
-    if (out / "pbip").is_dir():
+    pbip = out / "case_studies" / "example" / "pbip"
+    if pbip.is_dir():
         import pbip_writer
-        problems += pbip_writer.check_pbip(out / "pbip")
+        problems += pbip_writer.check_pbip(pbip)
     return problems
 
 

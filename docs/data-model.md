@@ -31,12 +31,12 @@ Paths are relative to the project root.
 | `data/*.csv`                  | 18 tables (UTF-8, ISO dates, `Y`/`N` flags, blank = not applicable or unknown at the data cut).                                                  |
 | `data_dictionary.md` / `.csv` | Every column of every table, plus the metric definitions.                                                                                        |
 | `manifest.json`               | Seed, data cut, row counts, SHA-256 of each CSV, headline results. `"synthetic": true`.                                                          |
-| `pbip/sentrial.pbip`          | Power BI starter report: 7 pages over the CSVs (PBIP, TMDL + PBIR).                                                                              |
+| `case_studies/example/pbip/sentrial.pbip` | Power BI starter report: 7 pages over the CSVs (PBIP, TMDL + PBIR). `generate.py` writes it, and a later run replaces it. |
 | `generate.py`                 | Simulator, QTL/KRI computation, CSV writer and `--check`.                                                                                        |
 | `rbqm_stats.py`               | The QTL and KRI statistics (needs only numpy and scipy).                                                                                         |
 | `schema.py`                   | Column definitions and relationships. The CSVs, the dictionary and the Power BI model all come from it.                                          |
 | `pbip_writer.py`              | Writes the Power BI project.                                                                                                                     |
-| `theme/CY24SU10.json`         | Power BI base theme copied into the report.                                                                                                      |
+| `case_studies/shared/theme/CY24SU10.json` | Shared Power BI base theme. Each report keeps its own copy under `BaseThemes/`. `generate.py` rewrites the example copy; the warehouse copy stays until `scaffold_pbip.py` is run again. |
 | `docs/dashboard-spec.md`      | Page-by-page dashboard specification for Power BI **and** Spotfire. See [dashboard-spec.md](dashboard-spec.md).                                  |
 | `docs/sql_guide/`             | PostgreSQL practice guide (PDF): build the database from the CSVs, then joins, subqueries, CTEs, window functions and a practice exam. See [sql_guide/README.md](sql_guide/README.md). |
 
@@ -45,7 +45,7 @@ Paths are relative to the project root.
 Run from the project root:
 
 ```powershell
-uv run --with numpy --with scipy python generate.py            # writes data/, dictionary, manifest, pbip/
+uv run --with numpy --with scipy python generate.py            # writes data/, dictionary, manifest, case_studies/example/pbip/
 uv run --with numpy --with scipy python generate.py --check    # verifies the files on disk
 ```
 
@@ -61,7 +61,7 @@ uv run --with numpy --with scipy python generate.py --check    # verifies the fi
 
 ## Power BI
 
-1. Open `pbip/sentrial.pbip` in Power BI Desktop (PBIP enabled).
+1. Open `case_studies/example/pbip/sentrial.pbip` in Power BI Desktop (PBIP enabled).
 2. Set the `DataFolder` parameter (*Transform data → Edit parameters*) to the absolute path of the project's `data`
    folder. It ships with the placeholder `C:\path\to\sentrial\data`, so no machine-specific path is written.
 3. Select **Refresh**.

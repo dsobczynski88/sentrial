@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ff5793a9f8df53b789d6",
+  "displayName": "Site drill-down",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "2e3a312732355303a35a",
+      "target": "72f35227c0105e3bb36b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b6530f65a21d5646bdc0",
+      "target": "e91d312c7a375bcbbe02",
+      "type": "NoFilter"
+    }
+  ]
+}

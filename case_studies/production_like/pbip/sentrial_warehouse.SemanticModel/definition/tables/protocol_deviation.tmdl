@@ -1,0 +1,119 @@
+table protocol_deviation
+	lineageTag: 8932125d-62df-5488-b8f3-5dd393c57770
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c5edfa9-3e26-5b92-b1fb-c8810f0ada82
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Business deviation code.
+	column deviation_code
+		dataType: string
+		lineageTag: a19ab836-f434-5980-84d5-f1a3b3561778
+		summarizeBy: none
+		sourceColumn: deviation_code
+
+		annotation SummarizationSetBy = User
+
+	/// Site of the subject.
+	column site_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 38179523-0243-5d1c-8432-7cf2c5688db5
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Subject.
+	column subject_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 746d4fe0-82fe-590c-90f6-8fe8cfb152e3
+		summarizeBy: none
+		sourceColumn: subject_id
+
+		annotation SummarizationSetBy = User
+
+	/// Visit, when the deviation is visit-related.
+	column visit_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 13b49119-0d75-5280-a94b-df6a614d1677
+		summarizeBy: none
+		sourceColumn: visit_id
+
+		annotation SummarizationSetBy = User
+
+	/// Date of the deviation.
+	column deviation_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d1cb2f0d-2b15-52ca-95cb-50eefee4da97
+		summarizeBy: none
+		sourceColumn: deviation_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Deviation category.
+	column category
+		dataType: string
+		lineageTag: 9bf202f3-a949-51c9-a0db-0a092c2acbb0
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	/// Deviation description.
+	column description
+		dataType: string
+		lineageTag: 3b502b10-2d25-50df-bc04-af36824ed461
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = User
+
+	/// True for an important protocol deviation.
+	column is_important
+		dataType: boolean
+		lineageTag: 69976b40-d51e-5d9f-bc36-557c1d8faa20
+		summarizeBy: none
+		sourceColumn: is_important
+
+		annotation SummarizationSetBy = User
+
+	/// True when the deviation concerns informed consent.
+	column is_informed_consent
+		dataType: boolean
+		lineageTag: d05daf57-2eab-5cef-9919-5fa08dff7d61
+		summarizeBy: none
+		sourceColumn: is_informed_consent
+
+		annotation SummarizationSetBy = User
+
+	/// Protocol period.
+	column amendment_period
+		dataType: string
+		lineageTag: 6374ce20-9a74-5ec3-b22a-ed9fa42dfc27
+		summarizeBy: none
+		sourceColumn: amendment_period
+
+		annotation SummarizationSetBy = User
+
+	partition protocol_deviation = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="protocol_deviation"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

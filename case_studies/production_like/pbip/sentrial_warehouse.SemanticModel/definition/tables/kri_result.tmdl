@@ -1,0 +1,162 @@
+table kri_result
+	lineageTag: 5cc19a62-a0c1-5dbb-a2cf-3ff856134c09
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: cbf25e70-d0cb-579a-88d2-33523fdb73e6
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Site.
+	column site_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 788df327-a34e-5553-b44c-f1c95701285a
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Site KRI.
+	column metric_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ccc133ef-b776-5740-91cf-3c6a5f27c3eb
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Month.
+	column calendar_month_id
+		dataType: int64
+		formatString: 0
+		lineageTag: f00a090f-2b9f-5395-985f-e7da464b8f49
+		summarizeBy: none
+		sourceColumn: calendar_month_id
+
+		annotation SummarizationSetBy = User
+
+	/// True for the data-cut month.
+	column is_latest
+		dataType: boolean
+		lineageTag: 57fec733-6ab2-5086-996e-043caaacf5a3
+		summarizeBy: none
+		sourceColumn: is_latest
+
+		annotation SummarizationSetBy = User
+
+	/// Numerator.
+	column numerator_value
+		dataType: double
+		lineageTag: 4cff18da-cc80-59bf-98c9-7bd2971482c6
+		summarizeBy: none
+		sourceColumn: numerator_value
+
+		annotation SummarizationSetBy = User
+
+	/// Denominator.
+	column denominator_value
+		dataType: double
+		lineageTag: 2e33765d-40e2-5528-a030-37d4ac3786ae
+		summarizeBy: none
+		sourceColumn: denominator_value
+
+		annotation SummarizationSetBy = User
+
+	/// Site rate or count.
+	column site_value
+		dataType: double
+		lineageTag: 555991fc-88da-51c6-bde0-8a074535cf5f
+		summarizeBy: none
+		sourceColumn: site_value
+
+		annotation SummarizationSetBy = User
+
+	/// Leave-one-out reference.
+	column reference_value
+		dataType: double
+		lineageTag: 021947cd-aaff-5690-99c8-3a81c6deeb6f
+		summarizeBy: none
+		sourceColumn: reference_value
+
+		annotation SummarizationSetBy = User
+
+	/// Expected value under the reference.
+	column expected_value
+		dataType: double
+		lineageTag: 3f01b49d-0098-5951-901e-0b570001af1b
+		summarizeBy: none
+		sourceColumn: expected_value
+
+		annotation SummarizationSetBy = User
+
+	/// Observed divided by expected.
+	column observed_to_expected
+		dataType: double
+		lineageTag: fb4132d7-d86d-5db6-8a58-fcbb3cc537ed
+		summarizeBy: none
+		sourceColumn: observed_to_expected
+
+		annotation SummarizationSetBy = User
+
+	/// Standardized residual.
+	column z_score
+		dataType: double
+		lineageTag: bef79564-55c6-55ad-ae88-9ad81d4d8407
+		summarizeBy: none
+		sourceColumn: z_score
+
+		annotation SummarizationSetBy = User
+
+	/// Tail probability.
+	column tail_p
+		dataType: double
+		lineageTag: c97085f0-48f9-5ab5-b715-49173d245457
+		summarizeBy: none
+		sourceColumn: tail_p
+
+		annotation SummarizationSetBy = User
+
+	/// Benjamini-Hochberg q-value.
+	column q_value
+		dataType: double
+		lineageTag: 7169abf9-6b22-5563-ba57-65df82df670b
+		summarizeBy: none
+		sourceColumn: q_value
+
+		annotation SummarizationSetBy = User
+
+	/// Red, Amber, Green, or Insufficient.
+	column rag
+		dataType: string
+		lineageTag: 9d124b84-d13b-54c6-bcfb-0897093e4d3d
+		summarizeBy: none
+		sourceColumn: rag
+
+		annotation SummarizationSetBy = User
+
+	/// 2 Red, 1 Amber, 0 Green, -1 Insufficient.
+	column rag_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e19b537-ee10-5cb8-9808-32277faf30d8
+		summarizeBy: none
+		sourceColumn: rag_score
+
+		annotation SummarizationSetBy = User
+
+	partition kri_result = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="kri_result"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

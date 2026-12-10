@@ -110,42 +110,25 @@ Analysts get read-only access, and only the owner can change data. Run as the su
 
 ```sql
 CREATE ROLE rbqm_reader NOLOGIN;
-GRANT USAGE ON SCHEMA rbqm TO rbqm_reader;
-GRANT SELECT ON ALL TABLES IN SCHEMA rbqm TO rbqm_reader;
-
 CREATE ROLE central_monitor LOGIN PASSWORD 'choose-another-password' IN ROLE rbqm_reader;
 ```
 
-From here on, work as `central_monitor` (`psql -U central_monitor -d rbqm`). Try an `UPDATE` to confirm it is
-refused.
+Then, as `rbqm_owner`, build the mart the Power BI report reads and create the action log:
 
-`01_schema.sql` drops the schema, so rerun the `GRANT` statements after every reload.
-
-Then create an action log in its own schema, `ops`, as the superuser:
-
-```sql
-CREATE SCHEMA ops AUTHORIZATION rbqm_owner;
-
-CREATE TABLE ops.risk_action (
-    id             INTEGER GENERATED ALWAYS AS IDENTITY,
-    review_month   DATE        NOT NULL,
-    site_code      VARCHAR(10),
-    metric_code    VARCHAR(10) NOT NULL,
-    finding        TEXT        NOT NULL,
-    decision       VARCHAR(20) NOT NULL,
-    owner_role     VARCHAR(30) NOT NULL,
-    due_date       DATE,
-    closed_date    DATE,
-    CONSTRAINT pk_risk_action PRIMARY KEY (id),
-    CONSTRAINT cc_risk_action_decision CHECK (decision IN ('No action', 'Monitor', 'Investigate', 'CAPA'))
-);
-
-GRANT USAGE ON SCHEMA ops TO central_monitor;
-GRANT SELECT, INSERT, UPDATE ON ops.risk_action TO central_monitor;
+```powershell
+psql -U rbqm_owner -d rbqm -f case_studies/production_like/sql/01_mart.sql
 ```
 
-The log stores business codes instead of foreign keys into `rbqm`. A foreign key would be silently dropped by
-`DROP SCHEMA rbqm CASCADE` the next time the warehouse is reloaded.
+`01_mart.sql` creates schema `mart` (a star of views over `rbqm`), schema `ops` with `ops.risk_action`, and the
+grants. `rbqm_reader` can select from `rbqm` and `mart`. `central_monitor` can also select, insert, and update
+the action log. The log stores business codes instead of foreign keys into `rbqm`. A foreign key would be
+silently dropped by `DROP SCHEMA rbqm CASCADE` the next time the warehouse is reloaded.
+
+From here on, work as `central_monitor` (`psql -U central_monitor -d rbqm`). Try an `UPDATE` on a table in
+`rbqm` to confirm it is refused. Inserting into `ops.risk_action` is allowed.
+
+`01_schema.sql` drops schema `rbqm`. After every reload, run `01_mart.sql` again. That rebuilds the views and
+reapplies the grants. It does not drop schema `ops`, so the action-log rows stay.
 
 ## Step 6. Reconcile the KRIs (trust, but verify)
 
@@ -305,21 +288,27 @@ A suggested schedule:
 At each review, also decide which flags you will *not* act on and why, such as a single Amber with a high q-value
 and no trend. Use the decision `No action` or `Monitor` for those. A good risk review is selective.
 
-At the end, compare your action log with `signal_detection`. Did you act on all four signals, and how many
-chance flags did you chase?
+At the end, compare your action log with `signal_detection` in SQL. Did you act on all four signals, and how
+many chance flags did you chase? The Power BI model does not include `quality_signal` or `signal_detection`, so
+this comparison stays in SQL.
 
-## Step 8. Point the dashboards at the warehouse (optional)
+## Step 8. Open the warehouse report (optional)
 
-The shipped Power BI report reads the CSVs. To see the organizational setup end to end, build a small new report
-in Power BI Desktop with **Get data → PostgreSQL database**, server `localhost`, database `rbqm`, signed in as
-`central_monitor`. Two or three visuals are enough:
+The report for this path is [`sentrial_warehouse.pbip`](pbip/sentrial_warehouse.pbip). It reads the `mart` views.
+The CSV starter at `case_studies/example/pbip/sentrial.pbip` is a separate project, and `generate.py` does not rewrite this one.
 
-- The site-flag query from Step 7 as a table.
-- `kri_result` joined to `site` and `metric` as a site × KRI matrix coloured by `rag_score`.
-- `qtl_result` for one QTL as a line chart.
+1. Open `case_studies/production_like/pbip/sentrial_warehouse.pbip` in Power BI Desktop, with the Power BI project,
+   TMDL, and PBIR save options enabled.
+2. Set `DbServer` and `DbName` (*Transform data → Edit parameters*) if they are not `localhost` and `rbqm`.
+3. Select **Refresh**, and sign in as `central_monitor` when Desktop asks. The password is not stored in the project.
+4. Edit measures, relationships, or pages in Desktop, then commit the TMDL and PBIR files.
 
-Switching the shipped report itself to PostgreSQL would mean editing every table's Power Query source in
-`pbip/sentrial.SemanticModel`, so a new report is the easier exercise.
+Keep this report pointed at the mart. Rerun `scaffold_pbip.py` only when you mean to discard Desktop edits and
+restore the original scaffold. From here on, the committed TMDL and PBIR files are the source of truth.
+
+The report has the same seven pages as the CSV starter. The signals page shows the action log and the volume of
+Red and Amber KRI flags. It does not show the injected-signal answer key. The overview card **Open actions** stays
+at 0 until you insert rows in Step 7 and refresh.
 
 ## Step 9. Build SQL depth with the practice guide
 

@@ -1,6 +1,6 @@
 """Power BI starter report (PBIP: TMDL semantic model + PBIR report) over the SYNTHETIC RBQM CSV files.
 
-Open ``pbip/sentrial.pbip`` in Power BI Desktop (PBIP / PBIR preview features on), set the ``DataFolder``
+Open ``case_studies/example/pbip/sentrial.pbip`` in Power BI Desktop (PBIP / PBIR preview features on), set the ``DataFolder``
 parameter (Transform data > Edit parameters) to the absolute path of the ``data`` folder, then refresh. The
 generated value is the neutral placeholder ``DATA_FOLDER`` so that no machine-specific path is written.
 Formats: definition.pbir 4.0, report 3.3.0, page 2.1.0, visualContainer
@@ -706,7 +706,7 @@ def write_pbip(out: Path) -> dict[str, int]:
             _json(rdef / "pages" / page["name"] / "visuals" / v["name"] / "visual.json", v)
             n_visuals += 1
     theme = rp / "StaticResources" / "SharedResources" / "BaseThemes" / f"{THEME}.json"
-    _text(theme, (HERE / "theme" / f"{THEME}.json").read_text(encoding="utf-8"))
+    _text(theme, (HERE / "case_studies" / "shared" / "theme" / f"{THEME}.json").read_text(encoding="utf-8"))
     _prune(out)
     return {"tables": len(TABLES) + 1, "relationships": len(RELATIONSHIPS), "measures": len(MEASURE_LIST),
             "pages": len(built), "visuals": n_visuals}

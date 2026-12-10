@@ -1,0 +1,214 @@
+table subject
+	lineageTag: bc785209-c4d1-5a86-aa2c-eada09d558ba
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 72df482c-e729-52c6-b843-c8cdd1fe4143
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Business subject code.
+	column subject_code
+		dataType: string
+		lineageTag: 9db6f5f2-77cb-57f9-8437-6b9c97a5ae0f
+		summarizeBy: none
+		sourceColumn: subject_code
+
+		annotation SummarizationSetBy = User
+
+	/// Site that screened the subject.
+	column site_id
+		dataType: int64
+		formatString: 0
+		lineageTag: f4b027ac-302c-5b5c-b09a-11f4a294d3ee
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Calendar month of the screening date.
+	column screening_calendar_month_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a72ec4c-84f1-5445-9bc6-20f7ba735b00
+		summarizeBy: none
+		sourceColumn: screening_calendar_month_id
+
+		annotation SummarizationSetBy = User
+
+	/// Date of consent.
+	column consent_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 635d95d5-897f-5cbf-b502-fc99b8357c9c
+		summarizeBy: none
+		sourceColumn: consent_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Informed-consent version.
+	column icf_version
+		dataType: string
+		lineageTag: 1b417174-ab89-58aa-95a9-084a37398e4b
+		summarizeBy: none
+		sourceColumn: icf_version
+
+		annotation SummarizationSetBy = User
+
+	/// Screening date.
+	column screening_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 97980d16-a6f3-52a1-941c-62febf713617
+		summarizeBy: none
+		sourceColumn: screening_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Date the screening outcome was known.
+	column screening_outcome_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 3270c337-a9fb-5d99-b38e-ab7c1949932b
+		summarizeBy: none
+		sourceColumn: screening_outcome_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Randomized or Screen failure.
+	column screening_outcome
+		dataType: string
+		lineageTag: a1bff682-c884-5e05-8986-f0edb902d7b1
+		summarizeBy: none
+		sourceColumn: screening_outcome
+
+		annotation SummarizationSetBy = User
+
+	/// Reason for screen failure.
+	column screen_fail_reason
+		dataType: string
+		lineageTag: 60ccabef-cd25-53f8-8dc8-083bb259744f
+		summarizeBy: none
+		sourceColumn: screen_fail_reason
+
+		annotation SummarizationSetBy = User
+
+	/// Screen-failure criterion.
+	column screen_fail_criterion
+		dataType: string
+		lineageTag: f40a5920-0798-5673-b00f-24f46bae5360
+		summarizeBy: none
+		sourceColumn: screen_fail_criterion
+
+		annotation SummarizationSetBy = User
+
+	/// True when the subject was randomized.
+	column is_randomized
+		dataType: boolean
+		lineageTag: fb88ad3e-1985-5b3d-bdf4-9ab323b0cf13
+		summarizeBy: none
+		sourceColumn: is_randomized
+
+		annotation SummarizationSetBy = User
+
+	/// Randomization date.
+	column randomization_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 4e7a1305-008e-5d0f-9504-d733df83e22c
+		summarizeBy: none
+		sourceColumn: randomization_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Treatment arm.
+	column arm
+		dataType: string
+		lineageTag: 44b8394b-46c1-5b53-a3f0-a98cee8ccd74
+		summarizeBy: none
+		sourceColumn: arm
+
+		annotation SummarizationSetBy = User
+
+	/// Dialysis modality.
+	column dialysis_modality
+		dataType: string
+		lineageTag: f5a0f44c-f574-5765-a98c-b250ccdbd2a3
+		summarizeBy: none
+		sourceColumn: dialysis_modality
+
+		annotation SummarizationSetBy = User
+
+	/// Subject status at the data cut.
+	column subject_status
+		dataType: string
+		lineageTag: 9ae966e6-1c58-5296-8ed9-5b6656ac9082
+		summarizeBy: none
+		sourceColumn: subject_status
+
+		annotation SummarizationSetBy = User
+
+	/// Discontinuation date.
+	column discontinuation_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 4a10fc79-3aa8-57ee-b1d3-b81a6d9104a0
+		summarizeBy: none
+		sourceColumn: discontinuation_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Discontinuation reason.
+	column discontinuation_reason
+		dataType: string
+		lineageTag: c755c663-13cc-5bd7-b2e3-0193c92e5d4f
+		summarizeBy: none
+		sourceColumn: discontinuation_reason
+
+		annotation SummarizationSetBy = User
+
+	/// Completion date.
+	column completion_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 73a67c2f-9c37-5496-a90b-470b5039e4d3
+		summarizeBy: none
+		sourceColumn: completion_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Furthest stage reached.
+	column funnel_stage
+		dataType: string
+		lineageTag: 0284b026-a9d4-5952-9cb8-85bf04af722d
+		summarizeBy: none
+		sourceColumn: funnel_stage
+
+		annotation SummarizationSetBy = User
+
+	partition subject = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="subject"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

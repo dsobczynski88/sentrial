@@ -1,0 +1,91 @@
+table site
+	lineageTag: e31e5a34-571e-5eb9-9a16-6179d43edf2b
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: ae0504c5-ae11-5140-9312-72e1df6e330e
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Business site code, such as 107.
+	column site_code
+		dataType: string
+		lineageTag: 08173cac-8e1a-5f08-ac21-5f489029badd
+		summarizeBy: none
+		sourceColumn: site_code
+
+		annotation SummarizationSetBy = User
+
+	/// Site label used on the report.
+	column site_label
+		dataType: string
+		lineageTag: 4ccd3b42-32ca-58af-aa34-4035b5de0e99
+		summarizeBy: none
+		sourceColumn: site_label
+
+		annotation SummarizationSetBy = User
+
+	/// Country of the site.
+	column country_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b7f8e48-9471-5e1b-b484-5dd80be18205
+		summarizeBy: none
+		sourceColumn: country_id
+
+		annotation SummarizationSetBy = User
+
+	/// Investigator code.
+	column investigator_code
+		dataType: string
+		lineageTag: 1604fac1-990e-5ae6-aeb0-723c3c499b16
+		summarizeBy: none
+		sourceColumn: investigator_code
+
+		annotation SummarizationSetBy = User
+
+	/// Site type.
+	column site_type
+		dataType: string
+		lineageTag: c082f8e8-7baf-551a-a182-4b6ecbd2406f
+		summarizeBy: none
+		sourceColumn: site_type
+
+		annotation SummarizationSetBy = User
+
+	/// Date the site was activated.
+	column activation_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: cb2dbcbf-a6ee-5f96-a491-0d6daf12c0a8
+		summarizeBy: none
+		sourceColumn: activation_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Planned number of randomized subjects.
+	column planned_randomized_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b24df63-e0c2-56f4-9804-a18533620a1c
+		summarizeBy: none
+		sourceColumn: planned_randomized_count
+
+		annotation SummarizationSetBy = User
+
+	partition site = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="site"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

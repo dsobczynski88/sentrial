@@ -1,0 +1,50 @@
+table country
+	lineageTag: 033e27e1-a1e1-57e9-a837-850805d7a47b
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b9596e2-56a7-53ce-af34-01319ecffca9
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// ISO country code.
+	column country_code
+		dataType: string
+		lineageTag: 249b7faa-8d4c-5003-a96c-ba6966036dd9
+		summarizeBy: none
+		sourceColumn: country_code
+
+		annotation SummarizationSetBy = User
+
+	/// Country name.
+	column country_name
+		dataType: string
+		lineageTag: 52367ac7-d354-5253-9993-b8b6b9fe82ae
+		summarizeBy: none
+		sourceColumn: country_name
+
+		annotation SummarizationSetBy = User
+
+	/// Region.
+	column region_name
+		dataType: string
+		lineageTag: 1086f176-4104-58ef-9310-ba7621e68166
+		summarizeBy: none
+		sourceColumn: region_name
+
+		annotation SummarizationSetBy = User
+
+	partition country = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="country"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

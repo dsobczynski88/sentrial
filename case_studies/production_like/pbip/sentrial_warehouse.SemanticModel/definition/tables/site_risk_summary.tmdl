@@ -1,0 +1,92 @@
+table site_risk_summary
+	lineageTag: 9a8efab4-fe0f-558e-b9a7-bd90d3622535
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: ac4c065b-0e44-51b1-9c0a-dcf60ff104e0
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Site.
+	column site_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 97241fd8-0e3d-52d9-a313-a9c33ea6f9fb
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Red KRIs at the data cut.
+	column red_kri_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 9054c054-cb13-505e-8e91-aa0c919c0a4b
+		summarizeBy: none
+		sourceColumn: red_kri_count
+
+		annotation SummarizationSetBy = User
+
+	/// Amber KRIs at the data cut.
+	column amber_kri_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 64999dc4-37bc-5aed-9cf4-5c38537f7813
+		summarizeBy: none
+		sourceColumn: amber_kri_count
+
+		annotation SummarizationSetBy = User
+
+	/// 3 times Red plus Amber.
+	column risk_score
+		dataType: int64
+		formatString: 0
+		lineageTag: c6be9de2-c7d4-52ff-b857-1ba2a6eb570b
+		summarizeBy: none
+		sourceColumn: risk_score
+
+		annotation SummarizationSetBy = User
+
+	/// Rank of the risk score.
+	column risk_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: a62a90a4-0098-5d65-9259-b72f180d95e3
+		summarizeBy: none
+		sourceColumn: risk_rank
+
+		annotation SummarizationSetBy = User
+
+	/// Overall site RAG.
+	column overall_rag
+		dataType: string
+		lineageTag: 7696ab44-7501-579e-bfc4-e12e08f9e860
+		summarizeBy: none
+		sourceColumn: overall_rag
+
+		annotation SummarizationSetBy = User
+
+	/// KRI that contributes most to the score.
+	column top_metric_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 93faaa3a-1a92-55ba-ad21-c6c5d8add458
+		summarizeBy: none
+		sourceColumn: top_metric_id
+
+		annotation SummarizationSetBy = User
+
+	partition site_risk_summary = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="site_risk_summary"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

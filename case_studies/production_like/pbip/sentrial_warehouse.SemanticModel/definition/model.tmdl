@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DbServer","DbName","country","site","calendar_month","metric","subject","protocol_deviation","site_enrollment_month","qtl_baseline","qtl_result","kri_result","site_risk_summary","risk_action","_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table country
+ref table site
+ref table calendar_month
+ref table metric
+ref table subject
+ref table protocol_deviation
+ref table site_enrollment_month
+ref table qtl_baseline
+ref table qtl_result
+ref table kri_result
+ref table site_risk_summary
+ref table risk_action
+ref table _Measures

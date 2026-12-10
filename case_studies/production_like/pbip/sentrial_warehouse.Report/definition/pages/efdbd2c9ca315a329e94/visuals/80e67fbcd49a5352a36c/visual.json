@@ -1,0 +1,231 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "80e67fbcd49a5352a36c",
+  "position": {
+    "x": 16,
+    "y": 72,
+    "z": 2000,
+    "height": 360,
+    "width": 1248,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "review_month"
+                }
+              },
+              "queryRef": "risk_action.review_month",
+              "nativeQueryRef": "review_month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "site_code"
+                }
+              },
+              "queryRef": "risk_action.site_code",
+              "nativeQueryRef": "site_code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "metric_code"
+                }
+              },
+              "queryRef": "risk_action.metric_code",
+              "nativeQueryRef": "metric_code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "finding"
+                }
+              },
+              "queryRef": "risk_action.finding",
+              "nativeQueryRef": "finding"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "decision"
+                }
+              },
+              "queryRef": "risk_action.decision",
+              "nativeQueryRef": "decision"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "owner_role"
+                }
+              },
+              "queryRef": "risk_action.owner_role",
+              "nativeQueryRef": "owner_role"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "due_date"
+                }
+              },
+              "queryRef": "risk_action.due_date",
+              "nativeQueryRef": "due_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_action"
+                    }
+                  },
+                  "Property": "closed_date"
+                }
+              },
+              "queryRef": "risk_action.closed_date",
+              "nativeQueryRef": "closed_date"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "risk_action"
+                  }
+                },
+                "Property": "review_month"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actions recorded at the monthly review'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
