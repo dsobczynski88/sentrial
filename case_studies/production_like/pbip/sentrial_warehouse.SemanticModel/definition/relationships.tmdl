@@ -1,0 +1,63 @@
+relationship f8f16484-64bc-5eae-bcdf-e293a144ce0a
+	fromColumn: site.country_id
+	toColumn: country.id
+
+relationship 9bcb1d19-5415-56e4-b402-a772b570065c
+	fromColumn: subject.site_id
+	toColumn: site.id
+
+relationship 1d1eb918-60dc-58b2-a5c1-a8bce7f51151
+	fromColumn: subject.screening_calendar_month_id
+	toColumn: calendar_month.id
+
+relationship 6ca11717-e751-5d73-a2c4-143b71787736
+	fromColumn: protocol_deviation.site_id
+	toColumn: site.id
+
+relationship 7a0bca49-ee36-55d2-8287-68fdcbbfc5d9
+	fromColumn: site_enrollment_month.site_id
+	toColumn: site.id
+
+relationship d1973ae7-bb2c-564f-969a-85fd9a29dfb9
+	fromColumn: site_enrollment_month.calendar_month_id
+	toColumn: calendar_month.id
+
+relationship abd509e6-b595-5427-aaa8-03166c5d9da0
+	fromColumn: qtl_result.metric_id
+	toColumn: metric.id
+
+relationship d4b723aa-03e6-593c-a379-3660431a10a0
+	fromColumn: qtl_result.calendar_month_id
+	toColumn: calendar_month.id
+
+relationship 74c84945-a0e8-5efb-94ed-871dc9ba6432
+	fromColumn: qtl_baseline.metric_id
+	toColumn: metric.id
+
+relationship d844cd83-add4-5fc4-9e07-53d8abbb8eef
+	fromColumn: kri_result.site_id
+	toColumn: site.id
+
+relationship 7365a197-18c2-55fb-9290-5cac8c2db9cd
+	fromColumn: kri_result.metric_id
+	toColumn: metric.id
+
+relationship 1855da86-72c3-5ac3-9b95-4757ef983a20
+	fromColumn: kri_result.calendar_month_id
+	toColumn: calendar_month.id
+
+relationship a8543cb7-50f6-50ac-a32c-4218d06261aa
+	fromColumn: site_risk_summary.site_id
+	toColumn: site.id
+
+relationship f1f4aaee-cb10-57de-b5b5-ca94ecff8650
+	fromColumn: site_risk_summary.top_metric_id
+	toColumn: metric.id
+
+relationship bb20c5d2-38ca-5f14-8f3d-f275799dc94e
+	fromColumn: risk_action.site_id
+	toColumn: site.id
+
+relationship bdc32fec-a6d7-5603-b676-07750f0445dd
+	fromColumn: risk_action.metric_id
+	toColumn: metric.id

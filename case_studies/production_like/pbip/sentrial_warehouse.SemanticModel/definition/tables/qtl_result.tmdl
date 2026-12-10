@@ -1,0 +1,209 @@
+table qtl_result
+	lineageTag: aad5ed22-3448-53d3-8fbf-d9fa1977ae5a
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 7b142b92-a8a9-5a80-a862-7b2de7fc1d71
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Study.
+	column study_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 307d124f-62b3-5a8c-a442-2fd5170f3128
+		summarizeBy: none
+		sourceColumn: study_id
+
+		annotation SummarizationSetBy = User
+
+	/// Study QTL.
+	column metric_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 34ff892d-4aee-514d-a09f-86f7dd662118
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Month.
+	column calendar_month_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 005708e8-e367-5e2b-b6bd-dceabbb034e7
+		summarizeBy: none
+		sourceColumn: calendar_month_id
+
+		annotation SummarizationSetBy = User
+
+	/// True for the data-cut month.
+	column is_latest
+		dataType: boolean
+		lineageTag: b05e4c11-a450-50b5-8115-b238442c18f2
+		summarizeBy: none
+		sourceColumn: is_latest
+
+		annotation SummarizationSetBy = User
+
+	/// Monthly or Cumulative.
+	column series
+		dataType: string
+		lineageTag: 49270b6c-e76c-5644-b933-9a8caa35e9a6
+		summarizeBy: none
+		sourceColumn: series
+
+		annotation SummarizationSetBy = User
+
+	/// Numerator.
+	column numerator_count
+		dataType: int64
+		formatString: 0
+		lineageTag: ff156983-8d82-5934-ab5f-835801aac197
+		summarizeBy: none
+		sourceColumn: numerator_count
+
+		annotation SummarizationSetBy = User
+
+	/// Denominator.
+	column denominator_count
+		dataType: int64
+		formatString: 0
+		lineageTag: ab63fcd9-0f6f-5cc3-9601-4af19c84a234
+		summarizeBy: none
+		sourceColumn: denominator_count
+
+		annotation SummarizationSetBy = User
+
+	/// Observed rate, percent.
+	column rate_pct
+		dataType: double
+		lineageTag: 69797d33-0250-55cd-8781-1c9b58f44ea0
+		summarizeBy: none
+		sourceColumn: rate_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Frozen baseline, percent.
+	column baseline_pct
+		dataType: double
+		lineageTag: ca6dacac-4fa1-5305-a8d6-1dca29696fed
+		summarizeBy: none
+		sourceColumn: baseline_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Observed rate divided by the baseline.
+	column ratio_to_baseline
+		dataType: double
+		lineageTag: 4818d9c2-e03c-5279-8f25-5f1e69a6c274
+		summarizeBy: none
+		sourceColumn: ratio_to_baseline
+
+		annotation SummarizationSetBy = User
+
+	/// Warning limit, percent.
+	column warning_limit_pct
+		dataType: double
+		lineageTag: a6fa9b71-7412-5775-a2ed-938b43ddd201
+		summarizeBy: none
+		sourceColumn: warning_limit_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Action limit, percent.
+	column action_limit_pct
+		dataType: double
+		lineageTag: f3deb341-6f58-59bc-bbab-d49f3a831746
+		summarizeBy: none
+		sourceColumn: action_limit_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Exact tail probability.
+	column tail_p
+		dataType: double
+		lineageTag: 5fcfe761-a0ba-53cb-bf76-9b124dcababd
+		summarizeBy: none
+		sourceColumn: tail_p
+
+		annotation SummarizationSetBy = User
+
+	/// OK, Warning, Action, or Insufficient.
+	column status
+		dataType: string
+		lineageTag: 86c1f005-79de-55f7-98ac-564c1fd0a03e
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	/// Rule that set the status.
+	column status_rule
+		dataType: string
+		lineageTag: b062fc02-e239-5422-9bf2-52ec9d81bc1c
+		summarizeBy: none
+		sourceColumn: status_rule
+
+		annotation SummarizationSetBy = User
+
+	/// 2 Action, 1 Warning, 0 OK, -1 Insufficient.
+	column status_score
+		dataType: int64
+		formatString: 0
+		lineageTag: b52a18ac-4b1b-54f4-a7ff-2ed172e969c8
+		summarizeBy: none
+		sourceColumn: status_score
+
+		annotation SummarizationSetBy = User
+
+	/// EWMA percent. Advisory.
+	column ewma_pct
+		dataType: double
+		lineageTag: 80f87d84-cd1b-503f-92bb-f8e65bfb9d72
+		summarizeBy: none
+		sourceColumn: ewma_pct
+
+		annotation SummarizationSetBy = User
+
+	/// EWMA 2-sigma limit, percent.
+	column ewma_limit2_pct
+		dataType: double
+		lineageTag: 5c32e116-1776-5bd8-b1c2-daa8d643e515
+		summarizeBy: none
+		sourceColumn: ewma_limit2_pct
+
+		annotation SummarizationSetBy = User
+
+	/// EWMA 3-sigma limit, percent.
+	column ewma_limit3_pct
+		dataType: double
+		lineageTag: 375ad17d-aa91-5f2b-ab53-c548810c6491
+		summarizeBy: none
+		sourceColumn: ewma_limit3_pct
+
+		annotation SummarizationSetBy = User
+
+	/// True when the EWMA is past its limit.
+	column is_ewma_signal
+		dataType: boolean
+		lineageTag: e45ade8b-0ab2-50e8-857f-d1d566f273c7
+		summarizeBy: none
+		sourceColumn: is_ewma_signal
+
+		annotation SummarizationSetBy = User
+
+	partition qtl_result = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="qtl_result"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

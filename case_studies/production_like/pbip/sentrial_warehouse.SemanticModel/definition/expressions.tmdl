@@ -1,0 +1,13 @@
+expression DbServer = "localhost" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 36e762c2-431d-50f8-ac12-360a9f720c75
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression DbName = "rbqm" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 56ea59e4-ace2-5eae-869a-454ca5fe0671
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

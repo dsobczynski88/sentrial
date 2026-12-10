@@ -5,7 +5,7 @@
 > **SYNTHETIC DATA.** All studies, sites, subjects and events are fictitious (see the [project README](../README.md)).
 
 This spec describes the 7-page RBQM dashboard.
-- The Power BI version is already built in `pbip/sentrial.pbip`.
+- The Power BI version is already built in `case_studies/example/pbip/sentrial.pbip`.
 - The Spotfire section shows how to build the same dashboard in TIBCO/Cloud Spotfire from the CSVs in `data/`.
 
 Column definitions are in the [data dictionary](../data_dictionary.md).
@@ -88,7 +88,7 @@ Column definitions are in the [data dictionary](../data_dictionary.md).
 
 ## Power BI (built)
 
-`pbip/sentrial.pbip`: 19 tables, 22 single-direction relationships (facts → dimensions only) and 7 pages.
+`case_studies/example/pbip/sentrial.pbip`: 19 tables, 22 single-direction relationships (facts → dimensions only) and 7 pages.
 
 To open:
 1. Open the file.

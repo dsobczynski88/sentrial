@@ -1,0 +1,134 @@
+table qtl_baseline
+	lineageTag: b32fde8d-8ddf-55fe-9655-17b392feb4f5
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 18080b48-cff1-5d33-9309-f118f1e4b099
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Study.
+	column study_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 610c48ff-6f6f-5f3c-8570-32ada362c37c
+		summarizeBy: none
+		sourceColumn: study_id
+
+		annotation SummarizationSetBy = User
+
+	/// Study QTL.
+	column metric_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1cf3c415-e66f-5680-8984-54133bc2426a
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// Historical months in the frozen baseline.
+	column point_count
+		dataType: int64
+		formatString: 0
+		lineageTag: b469fd88-6531-5084-988f-a868e2e83261
+		summarizeBy: none
+		sourceColumn: point_count
+
+		annotation SummarizationSetBy = User
+
+	/// Frozen baseline rate, percent.
+	column baseline_pct
+		dataType: double
+		lineageTag: add52727-91d0-5418-9922-a170ee6b04b9
+		summarizeBy: none
+		sourceColumn: baseline_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Over-dispersion.
+	column phi
+		dataType: double
+		lineageTag: 8bec81a7-792d-54fc-bad0-9f9ae3914d9c
+		summarizeBy: none
+		sourceColumn: phi
+
+		annotation SummarizationSetBy = User
+
+	/// Lower confidence limit of phi.
+	column phi_ci_low
+		dataType: double
+		lineageTag: 69e2217f-67b7-5791-92a9-fd9482f7f3ab
+		summarizeBy: none
+		sourceColumn: phi_ci_low
+
+		annotation SummarizationSetBy = User
+
+	/// Upper confidence limit of phi.
+	column phi_ci_high
+		dataType: double
+		lineageTag: 286f05a5-1bbe-5175-ae40-61d3c15f0047
+		summarizeBy: none
+		sourceColumn: phi_ci_high
+
+		annotation SummarizationSetBy = User
+
+	/// Over-dispersion p-value.
+	column p_overdispersion
+		dataType: double
+		lineageTag: c42ef1cf-c71e-558d-aca1-3e0d83c25c5f
+		summarizeBy: none
+		sourceColumn: p_overdispersion
+
+		annotation SummarizationSetBy = User
+
+	/// Intra-study correlation.
+	column rho
+		dataType: double
+		lineageTag: 1f4192ff-0e81-5da3-893e-81af2fe59e8c
+		summarizeBy: none
+		sourceColumn: rho
+
+		annotation SummarizationSetBy = User
+
+	/// Standard error of the baseline percent.
+	column se_baseline_pct
+		dataType: double
+		lineageTag: 9b59be54-3a0f-54c7-bb87-bdf2adf00b64
+		summarizeBy: none
+		sourceColumn: se_baseline_pct
+
+		annotation SummarizationSetBy = User
+
+	/// Drift p-value across the historical studies.
+	column drift_p
+		dataType: double
+		lineageTag: 9b24bd56-6142-5530-b758-6891c2a550c2
+		summarizeBy: none
+		sourceColumn: drift_p
+
+		annotation SummarizationSetBy = User
+
+	/// Note on the baseline.
+	column baseline_note
+		dataType: string
+		lineageTag: 60912c9d-7d9d-5536-a2cf-c4f3ed149276
+		summarizeBy: none
+		sourceColumn: baseline_note
+
+		annotation SummarizationSetBy = User
+
+	partition qtl_baseline = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="qtl_baseline"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

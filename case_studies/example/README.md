@@ -22,6 +22,7 @@ The CSVs in `data/` are already generated, so you don't need to run anything to 
 | [`notebooks/qtl_follow_through.ipynb`](notebooks/qtl_follow_through.ipynb) | Interactive version of the QTL section. |
 | `figures/` | Charts embedded in `study.md`. |
 | `scripts/` | Builders. `build_qtl_case_study.py`, `build_kri_case_study.py`, `kri_review_content.py`, `qtl_review_content.py`, `limits_power.py`. |
+| [`pbip/sentrial.pbip`](pbip/sentrial.pbip) | Power BI starter over the CSVs. `generate.py` writes it, and a later run replaces it. |
 
 ## Regenerate
 
@@ -141,7 +142,7 @@ one month and shows which survive `q_value`.
 
 ### Step 6. See it as a dashboard (optional, 20 min)
 
-1. Open `pbip/sentrial.pbip` in Power BI Desktop.
+1. Open `case_studies/example/pbip/sentrial.pbip` in Power BI Desktop.
 2. Go to **Transform data → Edit parameters** and set `DataFolder` to the absolute path of this project's `data`
    folder (for example `C:\Users\<you>\Desktop\sentrial\data`).
 3. Select **Refresh**.

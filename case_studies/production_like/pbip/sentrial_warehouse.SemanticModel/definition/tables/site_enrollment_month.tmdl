@@ -1,0 +1,91 @@
+table site_enrollment_month
+	lineageTag: a91f5801-ee9f-51d5-b2fe-e1d0ef91db6c
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 28676441-a295-5364-9854-1b7e857d9fc7
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Site.
+	column site_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e12a766-c700-5e0b-993a-159672f3e61e
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Month.
+	column calendar_month_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f1b00ea-4ae5-56c8-9428-d81226030314
+		summarizeBy: none
+		sourceColumn: calendar_month_id
+
+		annotation SummarizationSetBy = User
+
+	/// Subjects screened in the month.
+	column screened_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 57edd437-b4c2-5e41-ae7b-c0abecda7126
+		summarizeBy: none
+		sourceColumn: screened_count
+
+		annotation SummarizationSetBy = User
+
+	/// Subjects randomized in the month.
+	column randomized_count
+		dataType: int64
+		formatString: 0
+		lineageTag: d1d3fc66-cf20-5943-b2dc-b818efe7caa5
+		summarizeBy: none
+		sourceColumn: randomized_count
+
+		annotation SummarizationSetBy = User
+
+	/// Cumulative planned randomized subjects.
+	column planned_randomized_cum
+		dataType: double
+		lineageTag: 3599f0b7-085d-58d0-8440-fb6cbd1403ce
+		summarizeBy: none
+		sourceColumn: planned_randomized_cum
+
+		annotation SummarizationSetBy = User
+
+	/// Cumulative randomized subjects.
+	column actual_randomized_cum
+		dataType: int64
+		formatString: 0
+		lineageTag: 22210412-5d7d-58a2-8225-dad22b3ead77
+		summarizeBy: none
+		sourceColumn: actual_randomized_cum
+
+		annotation SummarizationSetBy = User
+
+	/// Actual cumulative divided by plan.
+	column actual_vs_plan_ratio
+		dataType: double
+		lineageTag: 11773112-45d9-5296-84f3-4eda40072a5d
+		summarizeBy: none
+		sourceColumn: actual_vs_plan_ratio
+
+		annotation SummarizationSetBy = User
+
+	partition site_enrollment_month = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="site_enrollment_month"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

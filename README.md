@@ -72,7 +72,7 @@ The false alarms and the caveats are in the [article](docs/article.md#false-alar
 The CSVs in `data/` are already generated. To regenerate or verify them:
 
 ```powershell
-uv run --with numpy --with scipy python generate.py            # writes data/, dictionary, manifest, pbip/
+uv run --with numpy --with scipy python generate.py            # writes data/, dictionary, manifest, case_studies/example/pbip/
 uv run --with numpy --with scipy python generate.py --check    # verifies the files on disk
 ```
 

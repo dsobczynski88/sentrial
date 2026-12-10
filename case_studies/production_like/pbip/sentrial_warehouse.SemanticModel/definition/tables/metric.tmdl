@@ -1,0 +1,165 @@
+table metric
+	lineageTag: 8ba8bc5a-49cf-568a-a7d1-4dab96064366
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: ad558ff2-877e-5aba-bb68-fa4b7ebe2de6
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Business metric code, such as KRI-01.
+	column metric_code
+		dataType: string
+		lineageTag: 3d859e7c-79aa-574a-bd00-1e2a2125d3f0
+		summarizeBy: none
+		sourceColumn: metric_code
+
+		annotation SummarizationSetBy = User
+
+	/// Study QTL or Site KRI.
+	column metric_level
+		dataType: string
+		lineageTag: 15fc1c46-ad4d-5377-903d-2061ed54565b
+		summarizeBy: none
+		sourceColumn: metric_level
+
+		annotation SummarizationSetBy = User
+
+	/// Display name.
+	column metric_name
+		dataType: string
+		lineageTag: ba59081e-1765-5d7d-90e8-1ee9fbc4231f
+		summarizeBy: none
+		sourceColumn: metric_name
+
+		annotation SummarizationSetBy = User
+
+	/// Short name used in the metric label.
+	column short_name
+		dataType: string
+		lineageTag: 14210beb-356b-596a-9cbf-b986c1ac23a5
+		summarizeBy: none
+		sourceColumn: short_name
+
+		annotation SummarizationSetBy = User
+
+	/// RBQM category.
+	column rbqm_category
+		dataType: string
+		lineageTag: f74930f8-d11e-534b-b08d-1b9b006bf2eb
+		summarizeBy: none
+		sourceColumn: rbqm_category
+
+		annotation SummarizationSetBy = User
+
+	/// What the numerator counts.
+	column numerator_definition
+		dataType: string
+		lineageTag: 283c81cb-7ab1-545d-aada-c334ae2e8b13
+		summarizeBy: none
+		sourceColumn: numerator_definition
+
+		annotation SummarizationSetBy = User
+
+	/// What the denominator counts.
+	column denominator_definition
+		dataType: string
+		lineageTag: 6ea7f8dc-21ec-5e53-a6d6-a28f37ba2b43
+		summarizeBy: none
+		sourceColumn: denominator_definition
+
+		annotation SummarizationSetBy = User
+
+	/// Unit of the rate.
+	column unit
+		dataType: string
+		lineageTag: 6e55db1b-dd3e-552a-8f32-e40ad0ce5695
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = User
+
+	/// Whether a higher rate is worse.
+	column risk_direction
+		dataType: string
+		lineageTag: 25fe67b8-51f6-5e70-8cfc-176a8630fd41
+		summarizeBy: none
+		sourceColumn: risk_direction
+
+		annotation SummarizationSetBy = User
+
+	/// Time window.
+	column window_definition
+		dataType: string
+		lineageTag: cedb871e-125c-5e7c-9b85-91d9ce96b347
+		summarizeBy: none
+		sourceColumn: window_definition
+
+		annotation SummarizationSetBy = User
+
+	/// Statistical method.
+	column method
+		dataType: string
+		lineageTag: 620f65f6-20f9-50ce-ba9d-961e714ab776
+		summarizeBy: none
+		sourceColumn: method
+
+		annotation SummarizationSetBy = User
+
+	/// Smaller denominators are Insufficient.
+	column min_denominator
+		dataType: int64
+		formatString: 0
+		lineageTag: 051df325-a65a-5e71-8c38-bcb7be8b5492
+		summarizeBy: none
+		sourceColumn: min_denominator
+
+		annotation SummarizationSetBy = User
+
+	/// Warning rule.
+	column warning_rule
+		dataType: string
+		lineageTag: ce20609a-1d0a-5961-bff0-4cec1b381e26
+		summarizeBy: none
+		sourceColumn: warning_rule
+
+		annotation SummarizationSetBy = User
+
+	/// Action rule.
+	column action_rule
+		dataType: string
+		lineageTag: 52ec8531-0d6f-5f35-afa8-82537878b2b9
+		summarizeBy: none
+		sourceColumn: action_rule
+
+		annotation SummarizationSetBy = User
+
+	/// Why this method is used.
+	column method_rationale
+		dataType: string
+		lineageTag: 1dc7bfda-3cc2-51ab-af9b-8d70465e52fe
+		summarizeBy: none
+		sourceColumn: method_rationale
+
+		annotation SummarizationSetBy = User
+
+	column metric_label = metric[metric_code] & " " & metric[short_name]
+		lineageTag: 3a43abe4-0914-51bc-a8d2-f15550968435
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition metric = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="metric"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

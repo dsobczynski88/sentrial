@@ -1,0 +1,124 @@
+table risk_action
+	lineageTag: 79240470-a235-527a-8938-c1750a027022
+
+	/// Surrogate key.
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: f073ccd6-1316-5fae-9d2e-8e8f75ea21c3
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = User
+
+	/// Review month.
+	column review_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 5f774d33-648b-5a56-8c09-561bfe8f6e8f
+		summarizeBy: none
+		sourceColumn: review_month
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Site code stored on the action. Blank for a study-wide action.
+	column site_code
+		dataType: string
+		lineageTag: 9b2ffcad-04e1-585f-8ba7-dd84228cfc9c
+		summarizeBy: none
+		sourceColumn: site_code
+
+		annotation SummarizationSetBy = User
+
+	/// Site resolved from site_code. Blank when the code is blank or unknown.
+	column site_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ac3a8157-ebba-575e-8181-e9e56c848afa
+		summarizeBy: none
+		sourceColumn: site_id
+
+		annotation SummarizationSetBy = User
+
+	/// Metric code stored on the action.
+	column metric_code
+		dataType: string
+		lineageTag: 95d2a4f9-3e83-55f9-921b-aba02ec61971
+		summarizeBy: none
+		sourceColumn: metric_code
+
+		annotation SummarizationSetBy = User
+
+	/// Metric resolved from metric_code. Blank when the code is unknown.
+	column metric_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 84b46ec9-0f96-5a09-b9e4-c7ade716f1ec
+		summarizeBy: none
+		sourceColumn: metric_id
+
+		annotation SummarizationSetBy = User
+
+	/// What the review found.
+	column finding
+		dataType: string
+		lineageTag: 9b73159c-2821-5e99-9466-e9eee98109f3
+		summarizeBy: none
+		sourceColumn: finding
+
+		annotation SummarizationSetBy = User
+
+	/// No action, Monitor, Investigate, or CAPA.
+	column decision
+		dataType: string
+		lineageTag: 00a99e7b-95fc-5e32-85ee-0e2185303180
+		summarizeBy: none
+		sourceColumn: decision
+
+		annotation SummarizationSetBy = User
+
+	/// Role that owns the action.
+	column owner_role
+		dataType: string
+		lineageTag: 8a389dc7-4fa0-59c7-9a12-3fe33ffbf7cc
+		summarizeBy: none
+		sourceColumn: owner_role
+
+		annotation SummarizationSetBy = User
+
+	/// Due date.
+	column due_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f113f8d6-b820-5dad-b56e-dfd047ae0255
+		summarizeBy: none
+		sourceColumn: due_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Date the action was closed. Blank while it is open.
+	column closed_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d03a28f7-0839-5bf7-92b8-f5866f68c17e
+		summarizeBy: none
+		sourceColumn: closed_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition risk_action = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(DbServer, DbName, [HierarchicalNavigation=true]),
+				    Navigation = Source{[Schema="mart", Item="risk_action"]}[Data]
+				in
+				    Navigation
+
+	annotation PBI_ResultType = Table

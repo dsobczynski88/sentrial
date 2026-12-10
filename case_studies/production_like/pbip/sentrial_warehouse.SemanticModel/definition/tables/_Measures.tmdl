@@ -1,0 +1,90 @@
+table _Measures
+	lineageTag: 9d310409-eae4-509c-9104-9c9d332e8943
+
+	measure 'Subjects Screened' = COUNTROWS(subject)
+		formatString: #,0
+		displayFolder: Enrollment
+		lineageTag: 097cc3c5-4632-591f-88bc-9a89fc4a4282
+
+	measure 'Subjects Randomized' = CALCULATE(COUNTROWS(subject), subject[is_randomized] = TRUE())
+		formatString: #,0
+		displayFolder: Enrollment
+		lineageTag: a8efcb93-72cd-5f51-8d67-608e88d81be2
+
+	/// Screen failures divided by all subjects. The warehouse has no Pending outcome.
+	measure 'Screen Failure %' = DIVIDE(CALCULATE(COUNTROWS(subject), subject[screening_outcome] = "Screen failure"), COUNTROWS(subject))
+		formatString: 0.0%
+		displayFolder: Enrollment
+		lineageTag: abfc6bf4-63ce-585e-bf1b-aa8cc15743d3
+
+	measure 'Protocol Deviations' = COUNTROWS(protocol_deviation)
+		formatString: #,0
+		displayFolder: Conduct
+		lineageTag: 25af6e6c-6138-5610-b8d7-b14fe65abf13
+
+	measure 'Important PDs' = CALCULATE(COUNTROWS(protocol_deviation), protocol_deviation[is_important] = TRUE())
+		formatString: #,0
+		displayFolder: Conduct
+		lineageTag: 191676ef-fd6c-5649-b12a-bc27631f8ba7
+
+	/// Study QTLs at Action in the data-cut month.
+	measure 'QTLs at Action (latest)' = CALCULATE(DISTINCTCOUNT(qtl_result[metric_id]), qtl_result[is_latest] = TRUE(), qtl_result[status] = "Action")
+		formatString: 0
+		displayFolder: QTL
+		lineageTag: f60a6424-a2be-5e8a-93b0-f33b5a7ae83a
+
+	measure 'Red Site KRIs (latest)' = CALCULATE(COUNTROWS(kri_result), kri_result[is_latest] = TRUE(), kri_result[rag] = "Red")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: 11bdfa3b-46f0-556a-9a58-b2ceaeb9f7a8
+
+	measure 'Red KRI Flags' = CALCULATE(COUNTROWS(kri_result), kri_result[rag] = "Red")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: 1f3cd496-0aab-5d87-856b-8f9dfa23a0b3
+
+	measure 'Amber KRI Flags' = CALCULATE(COUNTROWS(kri_result), kri_result[rag] = "Amber")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: 0613bb3c-eb1a-5b83-b3eb-fb64bb7a69a9
+
+	measure 'Sites at Red' = CALCULATE(COUNTROWS(site_risk_summary), site_risk_summary[overall_rag] = "Red")
+		formatString: 0
+		displayFolder: KRI
+		lineageTag: b610b7f4-bd47-5fb9-ba29-895f691965c2
+
+	/// Site value of the KRI.
+	measure 'KRI Value' = MIN(kri_result[site_value])
+		formatString: 0.0
+		displayFolder: KRI
+		lineageTag: 29fe6905-ca15-5bc9-9ecf-85121b0fdc1e
+
+	/// Background colour of the heatmap.
+	measure 'KRI RAG Colour' = SWITCH(MAX(kri_result[rag_score]), 2, "#D64550", 1, "#F2B134", 0, "#7FBF7F", "#E6E6E6")
+		displayFolder: KRI
+		lineageTag: 8f9e6fac-802d-5984-bd78-2f8ae252ef17
+
+	/// Risk actions whose closed date is blank.
+	measure 'Open actions' = CALCULATE(COUNTROWS(risk_action), ISBLANK(risk_action[closed_date]))
+		formatString: 0
+		displayFolder: Actions
+		lineageTag: 2b7b0fde-9ef5-5373-a97b-5344fb031a00
+
+	column Column1
+		dataType: string
+		isHidden
+		lineageTag: c0744644-f957-56ce-95a4-e7b4a50f50da
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Column1 = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
